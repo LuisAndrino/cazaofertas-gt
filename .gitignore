@@ -1,0 +1,6 @@
+data/.work.db
+data/.us_meta.json
+__pycache__/
+*.pyc
+.patch*.py
+screens/

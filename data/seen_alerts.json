@@ -1,0 +1,3398 @@
+{
+ "updated": "2026-12-25T15:02:28",
+ "note": "Sembrado con lo ya enviado al usuario (alertas_4h_pc_seen.json y enviados.csv). Las claves prev: se comparan por tienda+título; las demás por URL.",
+ "items": {
+  "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi": {
+   "price": 304.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS TUF GAMING B850M-E WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 5 9600x asus rog strix b650 a gaming wifi": {
+   "price": 314.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS ROG STRIX B650-A GAMING WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 5 9600x gigabyte b650m aorus elite ax ice team 16gb ddr5": {
+   "price": 499.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + GIGABYTE B650M AORUS ELITE AX ICE + Team 16GB DDR5",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d gigabyte b650m aorus elite ax": {
+   "price": 459.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d gigabyte b850 aorus elite wifi7 ice": {
+   "price": 543.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + Gigabyte B850 AORUS ELITE WIFI7 ICE",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 7600x tuf gaming b850 plus wifi bundle": {
+   "price": 3570,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 7600X + TUF Gaming B850-PLUS WiFi Bundle",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|teamgroup t create expert ddr5 32gb 2x16 6000 cl38 negra": {
+   "price": 5335,
+   "currency": "GTQ",
+   "title": "TEAMGROUP T-Create Expert DDR5 32GB 2x16 6000 CL38 Negra",
+   "store": "Pacifiko",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|teamgroup t create expert ddr5 32gb 2x16 6000 cl38 blanca": {
+   "price": 4645,
+   "currency": "GTQ",
+   "title": "TEAMGROUP T-Create Expert DDR5 32GB 2x16 6000 CL38 Blanca",
+   "store": "Pacifiko",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|kingston fury beast ddr5 32gb 2x16 5600 cl40": {
+   "price": 7180,
+   "currency": "GTQ",
+   "title": "Kingston FURY Beast DDR5 32GB 2x16 5600 CL40",
+   "store": "Pacifiko",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|adata lancer blade ddr5 16gb 6000 rgb": {
+   "price": 3675,
+   "currency": "GTQ",
+   "title": "ADATA Lancer Blade DDR5 16GB 6000 RGB",
+   "store": "Pacifiko",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|silicon power storm rgb ddr5 16gb 2x8 6000 cl36": {
+   "price": 229.99,
+   "currency": "USD",
+   "title": "Silicon Power Storm RGB DDR5 16GB 2x8 6000 CL36",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|redragon horus mini k632 rgb ingles": {
+   "price": 345,
+   "currency": "GTQ",
+   "title": "Redragon Horus Mini K632 RGB Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g pro mecanico gx blue ingles": {
+   "price": 834,
+   "currency": "GTQ",
+   "title": "Logitech G Pro Mecanico GX Blue Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech pro x tkl rapid ingles": {
+   "price": 1325,
+   "currency": "GTQ",
+   "title": "Logitech PRO X TKL RAPID Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|rosewill neon s75 wireless mechanical": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "Rosewill Neon S75 Wireless Mechanical",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed tkl": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED TKL",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|apple mac mini m4 16 256": {
+   "price": 7040,
+   "currency": "GTQ",
+   "title": "Apple Mac mini M4 16/256",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 5 9600x": {
+   "price": 209,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d": {
+   "price": 389,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7700x": {
+   "price": 239,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7700X",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 9 9900x": {
+   "price": 369,
+   "currency": "USD",
+   "title": "AMD Ryzen 9 9900X",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus tuf gaming b650e e wifi": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "ASUS TUF GAMING B650E-E WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asrock b850m pro rs wifi white": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "ASRock B850M Pro RS WiFi White",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|corsair vanguard 96 wired qwerty us": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Corsair Vanguard 96 Wired QWERTY US",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed full size": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED Full-size",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 5800x3d 10th anniv gigabyte b550 eagle wifi6 team t force delta rgb 32gb ddr4": {
+   "price": 598.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5800X3D 10th Anniv + GIGABYTE B550 EAGLE WIFI6 + Team T-Force Delta RGB 32GB DDR4",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d msi mag x870e gaming max wifi v color manta xsky 32gb ddr5": {
+   "price": 954.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + MSI MAG X870E GAMING MAX WIFI + V-COLOR Manta XSky 32GB DDR5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d msi mag x870e team t force vulcan eco 32gb ddr5": {
+   "price": 978.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + MSI MAG X870E + Team T-Force Vulcan ECO 32GB DDR5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d asus tuf gaming x870 e plus wifi7 v color 32gb": {
+   "price": 994.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + ASUS TUF GAMING X870-E PLUS WIFI7 + V-COLOR 32GB",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d asus tuf gaming x870e plus wifi7 team vulcan eco 32gb": {
+   "price": 1028.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + ASUS TUF GAMING X870E-PLUS WIFI7 + Team Vulcan ECO 32GB",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b650e e wifi": {
+   "price": 284.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS TUF GAMING B650E-E WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|amd ryzen 5 7600x gigabyte b650 aorus elite ax bundle": {
+   "price": 300.3,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 7600X + GIGABYTE B650 AORUS ELITE AX Bundle",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|amd ryzen 5 9600x": {
+   "price": 177,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|amd ryzen 7 7800x3d": {
+   "price": 329.8,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 7600x gigabyte b650 aorus elite ax": {
+   "price": 3185,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 7600X + GIGABYTE B650 AORUS ELITE AX",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 9600x tuf gaming b850 plus wifi": {
+   "price": 3940,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 9600X + TUF Gaming B850-PLUS WiFi",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|razer blackwidow v4 mechanical gaming keyboard yellow switches": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 Mechanical Gaming Keyboard Yellow Switches",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g pro x tkl rapid": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Logitech G PRO X TKL RAPID",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g pro mechanical gaming keyboard tkl": {
+   "price": 84.99,
+   "currency": "USD",
+   "title": "Logitech G PRO Mechanical Gaming Keyboard TKL",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|rosewill neon s96 wireless mechanical": {
+   "price": 49.99,
+   "currency": "USD",
+   "title": "Rosewill Neon S96 Wireless Mechanical",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|montech mkey pro newegg 25th anniversary": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "MONTECH MKey Pro Newegg 25th Anniversary",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus b850 max gaming wifi w am5": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "ASUS B850 MAX GAMING WIFI W AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte b650m aorus elite ax am5": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "GIGABYTE B650M AORUS ELITE AX AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte b650m aorus elite ax ice am5": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "GIGABYTE B650M AORUS ELITE AX ICE AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|apple mac mini m6 16 256": {
+   "price": 7690,
+   "currency": "GTQ",
+   "title": "Apple Mac mini M6 16/256",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|apple mac mini m6 16 512": {
+   "price": 9355,
+   "currency": "GTQ",
+   "title": "Apple Mac mini M6 16/512",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple mac mini m6 16 256": {
+   "price": 779,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 16/256",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple mac mini m6 16 512": {
+   "price": 949,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 16/512",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple macbook neo 13 8 256 blush": {
+   "price": 629,
+   "currency": "USD",
+   "title": "Apple MacBook Neo 13 8/256 Blush",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple macbook neo 13 8 256 indigo": {
+   "price": 629,
+   "currency": "USD",
+   "title": "Apple MacBook Neo 13 8/256 Indigo",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple macbook neo 13 8 512 blush": {
+   "price": 719,
+   "currency": "USD",
+   "title": "Apple MacBook Neo 13 8/512 Blush",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:click|razer blackwidow v4 75 white us": {
+   "price": 1087,
+   "currency": "GTQ",
+   "title": "Razer BlackWidow V4 75% White US",
+   "store": "Click",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|logitech g413 tkl se": {
+   "price": 615,
+   "currency": "GTQ",
+   "title": "Logitech G413 TKL SE",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|logitech g513 ingles gx brown": {
+   "price": 1999,
+   "currency": "GTQ",
+   "title": "Logitech G513 Ingles GX Brown",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|logitech g713 ingles": {
+   "price": 1550,
+   "currency": "GTQ",
+   "title": "Logitech G713 Ingles",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g413 tkl se": {
+   "price": 49.99,
+   "currency": "USD",
+   "title": "Logitech G413 TKL SE",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g413 se full size": {
+   "price": 49.98,
+   "currency": "USD",
+   "title": "Logitech G413 SE Full-Size",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g pro mechanical tkl clicky": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "Logitech G PRO Mechanical TKL Clicky",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|razer blackwidow v4 x yellow": {
+   "price": 84.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 X Yellow",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|asus rog strix scope ii x": {
+   "price": 89.99,
+   "currency": "USD",
+   "title": "ASUS ROG Strix Scope II X",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g413 tkl se": {
+   "price": 59.99,
+   "currency": "USD",
+   "title": "Logitech G413 TKL SE",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|dareu ek75 wired mechanical": {
+   "price": 34.99,
+   "currency": "USD",
+   "title": "DAREU EK75 Wired Mechanical",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g515 lightspeed tkl": {
+   "price": 94.99,
+   "currency": "USD",
+   "title": "Logitech G515 LIGHTSPEED TKL",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|razer blackwidow v4 tkl wireless": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 TKL Wireless",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x full size gl red": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "Logitech G915 X Full-Size GL Red",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|mountain everest max": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "Mountain Everest Max",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g pro x 60 lightspeed gx optical tactile ingles": {
+   "price": 89.9,
+   "currency": "USD",
+   "title": "Logitech G PRO X 60 Lightspeed GX Optical Tactile Ingles",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g316 x 75 tactile mechanical white": {
+   "price": 65.99,
+   "currency": "USD",
+   "title": "Logitech G316 X 75 Tactile Mechanical White",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|corsair k70 core rgb mechanical mlx red": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "Corsair K70 CORE RGB Mechanical MLX Red",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|razer blackwidow v4 pro yellow switches": {
+   "price": 179.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 Pro Yellow Switches",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|razer blackwidow v4 pro green clicky": {
+   "price": 179.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 Pro Green Clicky",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g515 lightspeed tkl gl red": {
+   "price": 94.99,
+   "currency": "USD",
+   "title": "Logitech G515 LIGHTSPEED TKL GL Red",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|nuphy node75 low profile wireless mechanical white": {
+   "price": 84.96,
+   "currency": "USD",
+   "title": "NuPhy Node75 Low-Profile Wireless Mechanical White",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog azoth extreme 20th edition": {
+   "price": 499.99,
+   "currency": "USD",
+   "title": "ASUS ROG Azoth Extreme 20th Edition",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|gigabyte b650 aorus elite ax am5": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "GIGABYTE B650 AORUS Elite AX AM5",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|asus rog strix b650 a gaming wifi am5": {
+   "price": 149,
+   "currency": "USD",
+   "title": "ASUS ROG Strix B650-A Gaming WiFi AM5",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|gigabyte b850 aorus elite wifi7 am5": {
+   "price": 220.45,
+   "currency": "USD",
+   "title": "GIGABYTE B850 AORUS Elite WIFI7 AM5",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|asus rog strix b650 a gaming wifi am5": {
+   "price": 1595,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix B650-A Gaming WiFi AM5",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte x870 aorus elite wifi7 am5": {
+   "price": 249.99,
+   "currency": "USD",
+   "title": "GIGABYTE X870 AORUS ELITE WIFI7 AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus tuf gaming b850 plus wifi am5": {
+   "price": 209.99,
+   "currency": "USD",
+   "title": "ASUS TUF GAMING B850-PLUS WIFI AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 7 9850x3d": {
+   "price": 4245,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 9850X3D",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|asus rog falchion ace 75 he wired hall effect gaming keyboard white": {
+   "price": 1700,
+   "currency": "GTQ",
+   "title": "ASUS ROG Falchion Ace 75 HE Wired Hall Effect Gaming Keyboard White",
+   "store": "Pacifiko",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed full size gl blue": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED Full-Size GL Blue",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog azoth x m704 75 wireless": {
+   "price": 179.99,
+   "currency": "USD",
+   "title": "ASUS ROG Azoth X M704 75% Wireless",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog strix scope ii 96 wireless": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "ASUS ROG Strix Scope II 96 Wireless",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi forge gk600 tkl wireless mars edition": {
+   "price": 74.99,
+   "currency": "USD",
+   "title": "MSI FORGE GK600 TKL Wireless MARS Edition",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|dareu cool68 65 magnetic switch mechanical gaming keyboard": {
+   "price": 47.99,
+   "currency": "USD",
+   "title": "DAREU COOL68 65% Magnetic Switch Mechanical Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 9600x tuf gaming x870 plus wifi": {
+   "price": 4155,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 9600X + TUF Gaming X870-PLUS WiFi",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d gigabyte x870e aorus pro": {
+   "price": 599.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + GIGABYTE X870E AORUS PRO",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d gigabyte x870 aorus elite wifi7": {
+   "price": 563.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + GIGABYTE X870 AORUS ELITE WIFI7",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d gigabyte x870 aorus elite wifi7 ice": {
+   "price": 573.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + GIGABYTE X870 AORUS ELITE WIFI7 ICE",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d asus tuf gaming x870e plus wifi7": {
+   "price": 603.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + ASUS TUF GAMING X870E-PLUS WIFI7",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 9 9950x3d asus rog strix x870e e gaming wifi": {
+   "price": 918.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 9 9950X3D + ASUS ROG STRIX X870E-E GAMING WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 7600x": {
+   "price": 1515,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 7600X",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte x870e aorus elite wifi7 am5": {
+   "price": 289.99,
+   "currency": "USD",
+   "title": "GIGABYTE X870E AORUS ELITE WIFI7 AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi x870e gaming plus wifi am5": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "MSI X870E GAMING PLUS WIFI AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi mag x870e tomahawk wifi am5": {
+   "price": 279.99,
+   "currency": "USD",
+   "title": "MSI MAG X870E TOMAHAWK WIFI AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte x870e aorus pro ice am5": {
+   "price": 319.99,
+   "currency": "USD",
+   "title": "GIGABYTE X870E AORUS PRO ICE AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asrock x870 pro rs wifi am5": {
+   "price": 179.99,
+   "currency": "USD",
+   "title": "ASRock X870 PRO RS WiFi AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|gigabyte x870 aorus elite wifi7 ice am5": {
+   "price": 259.99,
+   "currency": "USD",
+   "title": "GIGABYTE X870 AORUS ELITE WIFI7 ICE AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus tuf gaming b850m plus wifi7 am5": {
+   "price": 201.99,
+   "currency": "USD",
+   "title": "ASUS TUF GAMING B850M-PLUS WIFI7 AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|razer huntsman v3 pro tkl analog optical": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "Razer Huntsman V3 Pro TKL Analog Optical",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog azoth extreme 75 wireless": {
+   "price": 399.99,
+   "currency": "USD",
+   "title": "ASUS ROG Azoth Extreme 75% Wireless",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|corsair vengeance ddr5 32gb 2x16 6000 cl38": {
+   "price": 484.99,
+   "currency": "USD",
+   "title": "CORSAIR Vengeance DDR5 32GB 2x16 6000 CL38",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon resale|apple mac mini m6 16 256 amazon resale": {
+   "price": 740.05,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 16/256 Amazon Resale",
+   "store": "Amazon Resale",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|apple mac mini m6 16 512 cosmetic damage offer": {
+   "price": 892.53,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 16/512 cosmetic damage offer",
+   "store": "Amazon US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 5800x3d gigabyte b550 eagle wifi6": {
+   "price": 388.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5800X3D + GIGABYTE B550 EAGLE WIFI6",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d asus rog strix x870e e gaming wifi": {
+   "price": 703.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + ASUS ROG STRIX X870E-E GAMING WIFI",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|dareu ek60 he hall effect white": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "DAREU EK60 HE Hall Effect White",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|dareu ek60 he hall effect black": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "DAREU EK60 HE Hall Effect Black",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g pro x tkl lightspeed gx brown": {
+   "price": 124.99,
+   "currency": "USD",
+   "title": "Logitech G PRO X TKL LIGHTSPEED GX Brown",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g515 tkl wired gl linear": {
+   "price": 82.99,
+   "currency": "USD",
+   "title": "Logitech G515 TKL Wired GL Linear",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g515 rapid tkl": {
+   "price": 119.99,
+   "currency": "USD",
+   "title": "Logitech G515 Rapid TKL",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g515 rapid tkl usb 2 4ghz": {
+   "price": 125.99,
+   "currency": "USD",
+   "title": "Logitech G515 Rapid TKL USB/2.4GHz",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g512 x 75 dual swap black linear": {
+   "price": 154.99,
+   "currency": "USD",
+   "title": "Logitech G512 X 75 Dual Swap Black Linear",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d gigabyte b650m aorus elite ax ice": {
+   "price": 459.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX ICE",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 5 7600x": {
+   "price": 169,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 7600X",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|amd ryzen 9 9900x3d": {
+   "price": 499.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 9 9900X3D",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|amd ryzen 5 9600x": {
+   "price": 1785,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 5 9600X",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog strix b850 a gaming wifi r2 am5": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "ASUS ROG STRIX B850-A GAMING WIFI R2 AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi pro b850 s wifi6e am5": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "MSI PRO B850-S WIFI6E AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi mag x870e tomahawk max wifi pz am5": {
+   "price": 299.99,
+   "currency": "USD",
+   "title": "MSI MAG X870E TOMAHAWK MAX WIFI PZ AM5",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed tkl white": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED TKL White",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed full size gl brown": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED Full-Size GL Brown",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|corsair vanguard 96 wireless mechanical gaming keyboard": {
+   "price": 179.99,
+   "currency": "USD",
+   "title": "Corsair VANGUARD 96 WIRELESS Mechanical Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|epomaker he68 lite hall effect": {
+   "price": 42.49,
+   "currency": "USD",
+   "title": "EPOMAKER HE68 Lite Hall Effect",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|attack shark x68 he rt": {
+   "price": 49.99,
+   "currency": "USD",
+   "title": "ATTACK SHARK X68 HE RT",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|womier l98 frog wireless mechanical": {
+   "price": 74.99,
+   "currency": "USD",
+   "title": "Womier L98 Frog Wireless Mechanical",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon resale|apple macbook neo 13 8 256 amazon resale like new": {
+   "price": 597.55,
+   "currency": "USD",
+   "title": "Apple MacBook Neo 13 8/256 Amazon Resale Like New",
+   "store": "Amazon Resale",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:pacifiko|kingston fury beast ddr5 16gb 5600": {
+   "price": 2899,
+   "currency": "GTQ",
+   "title": "Kingston FURY Beast DDR5 16GB 5600",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|abs the hunger games sunrise on the reaping edition gaming bundle a teclado mecanico 96 ingles mouse pad": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ABS The Hunger Games Sunrise on the Reaping Edition Gaming Bundle A, teclado mecanico 96% ingles + mouse + pad",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|abs the hunger games sunrise on the reaping edition gaming bundle b": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ABS The Hunger Games Sunrise on the Reaping Edition Gaming Bundle B",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|abs the hunger games sunrise on the reaping edition gaming bundle c": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ABS The Hunger Games Sunrise on the Reaping Edition Gaming Bundle C",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|abs the hunger games sunrise on the reaping edition gaming bundle d": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ABS The Hunger Games Sunrise on the Reaping Edition Gaming Bundle D",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus tuf gaming k3 gen ii hatsune miku edition optical mechanical ingles": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ASUS TUF Gaming K3 Gen II Hatsune Miku Edition Optical-Mechanical Ingles",
+   "store": "Newegg US",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|logitech g316 x 98 mechanical gaming keyboard linear white": {
+   "price": 85.71,
+   "currency": "USD",
+   "title": "Logitech G316 X 98 Mechanical Gaming Keyboard Linear White",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|epomaker x aula f75 max wireless mechanical keyboard black gradient": {
+   "price": 69.99,
+   "currency": "USD",
+   "title": "EPOMAKER X Aula F75 MAX Wireless Mechanical Keyboard Black Gradient",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|aula s75 pro wireless mechanical gaming keyboard": {
+   "price": 71.99,
+   "currency": "USD",
+   "title": "AULA S75 PRO Wireless Mechanical Gaming Keyboard",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|aula win60 he 60 wired magnetic gaming keyboard": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "Aula WIN60 HE 60% Wired Magnetic Gaming Keyboard",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g915 x lightspeed tkl gl tactile": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED TKL GL Tactile",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|magegee portable 60 mechanical gaming keyboard mk box red switch qwerty": {
+   "price": 29.99,
+   "currency": "USD",
+   "title": "MageGee Portable 60% Mechanical Gaming Keyboard MK-Box Red Switch QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|risophy mechanical gaming keyboard rgb 104 keys blue switch qwerty": {
+   "price": 28.99,
+   "currency": "USD",
+   "title": "RisoPhy Mechanical Gaming Keyboard RGB 104 Keys Blue Switch QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|nuphy node75 high profile wireless mechanical keyboard 75 ansi gray": {
+   "price": 84.96,
+   "currency": "USD",
+   "title": "NuPhy Node75 High Profile Wireless Mechanical Keyboard 75% ANSI Gray",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g515 tkl wired gl tactile blanco ingles": {
+   "price": 808,
+   "currency": "GTQ",
+   "title": "Logitech G515 TKL wired GL Tactile blanco ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g515 tkl wired gl tactile negro ingles": {
+   "price": 792,
+   "currency": "GTQ",
+   "title": "Logitech G515 TKL wired GL Tactile negro ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|primus ballista41t mecanico una mano ingles": {
+   "price": 140,
+   "currency": "GTQ",
+   "title": "Primus Ballista41T mecanico una mano ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g915 x lightspeed gl tactile negro ingles": {
+   "price": 1692,
+   "currency": "GTQ",
+   "title": "Logitech G915 X Lightspeed GL Tactile negro ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g915 x lightspeed tkl gl tactile blanco ingles": {
+   "price": 1503,
+   "currency": "GTQ",
+   "title": "Logitech G915 X Lightspeed TKL GL Tactile blanco ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:intelaf|logitech g915 x lightspeed tkl gl tactile negro ingles": {
+   "price": 1679,
+   "currency": "GTQ",
+   "title": "Logitech G915 X Lightspeed TKL GL Tactile negro ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|redragon k668 hot swap wired rgb gaming keyboard qwerty": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "Redragon K668 Hot-Swap Wired RGB Gaming Keyboard QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon resale|redragon k668 amazon resale": {
+   "price": 37.42,
+   "currency": "USD",
+   "title": "Redragon K668 Amazon Resale",
+   "store": "Amazon Resale",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|aula win68 he mechanical gaming keyboard qwerty": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "AULA WIN68 HE Mechanical Gaming Keyboard QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|redragon k580 wired rgb mechanical gaming keyboard english qwerty prime price": {
+   "price": 59.99,
+   "currency": "USD",
+   "title": "Redragon K580 Wired RGB Mechanical Gaming Keyboard English QWERTY Prime price",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|womier sk80 75 mechanical gaming keyboard qwerty": {
+   "price": 66.58,
+   "currency": "USD",
+   "title": "Womier SK80 75% Mechanical Gaming Keyboard QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|womier sk80 used like new": {
+   "price": 51.79,
+   "currency": "USD",
+   "title": "Womier SK80 Used Like New",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon resale|razer blackwidow v4 pro yellow amazon resale like new": {
+   "price": 116.99,
+   "currency": "USD",
+   "title": "Razer BlackWidow V4 Pro Yellow Amazon Resale Like New",
+   "store": "Amazon Resale",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus tuf gaming k3 gen ii optical mechanical 97 key": {
+   "price": 62.99,
+   "currency": "USD",
+   "title": "ASUS TUF Gaming K3 Gen II optical-mechanical 97-key",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|womier sk80 75 pink foundation mechanical gaming keyboard": {
+   "price": 35.99,
+   "currency": "USD",
+   "title": "Womier SK80 75% Pink Foundation Mechanical Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|womier sk80 75 white kanagawa mechanical gaming keyboard": {
+   "price": 40.99,
+   "currency": "USD",
+   "title": "Womier SK80 75% White Kanagawa Mechanical Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|epomaker galaxy100 lite qmk via ansi us": {
+   "price": 93.49,
+   "currency": "USD",
+   "title": "EPOMAKER Galaxy100 Lite QMK/VIA ANSI US",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|epomaker th108 pro full size wireless mechanical black creamy jade": {
+   "price": 84.14,
+   "currency": "USD",
+   "title": "EPOMAKER TH108 PRO Full Size Wireless Mechanical Black Creamy Jade",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|ausdom h87 75 tri mode wireless mechanical gaming keyboard black pink prime price qwerty": {
+   "price": 20.99,
+   "currency": "USD",
+   "title": "AUSDOM H87 75% Tri-Mode Wireless Mechanical Gaming Keyboard Black Pink Prime price QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|rk royal kludge rk61 wired 60 mechanical gaming keyboard qwerty english": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "RK ROYAL KLUDGE RK61 Wired 60% Mechanical Gaming Keyboard QWERTY English",
+   "store": "Amazon US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|steelseries apex pro tkl gen 3 gaming keyboard qwerty": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "SteelSeries Apex Pro TKL Gen 3 Gaming Keyboard QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|wegear wired mechanical gaming keyboard clicky 104 key qwerty": {
+   "price": 24.99,
+   "currency": "USD",
+   "title": "wegear Wired Mechanical Gaming Keyboard Clicky 104-Key QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|epomaker aula win60 he 60 wired magnetic keyboard black": {
+   "price": 36.79,
+   "currency": "USD",
+   "title": "EPOMAKER Aula WIN60 HE 60% Wired Magnetic Keyboard Black",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog azoth moonlight 75 wireless mechanical gaming keyboard white": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "ASUS ROG Azoth MOONLIGHT 75% Wireless Mechanical Gaming Keyboard White",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|asus rog azoth 96 he wireless gaming keyboard": {
+   "price": 259.99,
+   "currency": "USD",
+   "title": "ASUS ROG Azoth 96 HE Wireless Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|epomaker x aula f75 max wireless mechanical keyboard blue white purple": {
+   "price": 67.99,
+   "currency": "USD",
+   "title": "EPOMAKER X Aula F75 MAX Wireless Mechanical Keyboard Blue White Purple",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|glorious gmmk 2 96 custom keyboard black us qwerty": {
+   "price": 49.99,
+   "currency": "USD",
+   "title": "Glorious GMMK 2 96% Custom Keyboard Black US QWERTY",
+   "store": "Amazon US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|corsair k65 plus wireless 75 mechanical gaming keyboard black gray qwerty us": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "Corsair K65 Plus Wireless 75% Mechanical Gaming Keyboard Black/Gray QWERTY US",
+   "store": "Amazon US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:max yaxa|asus rog falchion ace 65 rgb mechanical gaming keyboard english ansi": {
+   "price": 930,
+   "currency": "GTQ",
+   "title": "ASUS ROG Falchion Ace 65% RGB mechanical gaming keyboard English ANSI",
+   "store": "Max (Yaxa)",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:max yaxa|cougar ultimus ex rgb mechanical gaming keyboard english": {
+   "price": 994,
+   "currency": "GTQ",
+   "title": "Cougar Ultimus EX RGB mechanical gaming keyboard English",
+   "store": "Max (Yaxa)",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:max yaxa|asus rog strix scope ii 96 wireless mechanical gaming keyboard english": {
+   "price": 1577,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix Scope II 96 wireless mechanical gaming keyboard English",
+   "store": "Max (Yaxa)",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:max yaxa|asus rog strix scope mechanical gaming keyboard english ansi": {
+   "price": 1227,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix Scope mechanical gaming keyboard English ANSI",
+   "store": "Max (Yaxa)",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|akko 5098 v5 lord of mysteries gaming keyboard": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "Akko 5098 V5 Lord of Mysteries Gaming Keyboard",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g512 x 98 dual swap linear": {
+   "price": 175.99,
+   "currency": "USD",
+   "title": "Logitech G512 X 98 Dual Swap Linear",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|logitech g512 x 98 dual swap tactile": {
+   "price": 175.99,
+   "currency": "USD",
+   "title": "Logitech G512 X 98 Dual Swap Tactile",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|nuphy halo75 v2 qmk via wireless mechanical keyboard obsidian black": {
+   "price": 109.99,
+   "currency": "USD",
+   "title": "NuPhy Halo75 V2 QMK/VIA Wireless Mechanical Keyboard Obsidian Black",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:newegg us|msi forge gk600 tkl wireless mechanical gaming keyboard white": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "MSI FORGE GK600 TKL Wireless Mechanical Gaming Keyboard White",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "alertas_4h_pc_seen.json"
+  },
+  "prev:amazon us|macbook air 13 m5 16 512 silver": {
+   "price": 999.0,
+   "currency": "USD",
+   "title": "MacBook Air 13 M5 16/512 Silver",
+   "store": "Amazon US",
+   "sent": "2026-12-09T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|ryzen 7 9800x3d": {
+   "price": 417.0,
+   "currency": "USD",
+   "title": "Ryzen 7 9800X3D",
+   "store": "Amazon US",
+   "sent": "2026-12-09T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|asrock b650m pro x3d wifi": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "ASRock B650M Pro X3D WiFi",
+   "store": "Amazon US",
+   "sent": "2026-12-09T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:digitalpc|ryzen 7 9800x3d": {
+   "price": 4190.0,
+   "currency": "GTQ",
+   "title": "Ryzen 7 9800X3D",
+   "store": "DigitalPC",
+   "sent": "2026-12-09T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:techmania gt|acer nitro v15 rtx 5050 open box": {
+   "price": 8490.0,
+   "currency": "GTQ",
+   "title": "Acer Nitro V15 RTX 5050 Open Box",
+   "store": "TechManía GT",
+   "sent": "2026-12-09T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer deathstalker v2 pro tkl": {
+   "price": 795.0,
+   "currency": "GTQ",
+   "title": "Razer DeathStalker V2 Pro TKL",
+   "store": "Intelaf",
+   "sent": "2026-12-10T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|ryzen 7 5700g am4": {
+   "price": 1910.0,
+   "currency": "GTQ",
+   "title": "Ryzen 7 5700G AM4",
+   "store": "Intelaf",
+   "sent": "2026-12-10T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:macrosistemas|razer blackwidow v4 75 phantom white": {
+   "price": 873.0,
+   "currency": "GTQ",
+   "title": "Razer BlackWidow V4 75% Phantom White",
+   "store": "Macrosistemas",
+   "sent": "2026-12-10T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:walmart|xiaomi 15t 12 512": {
+   "price": 4000.0,
+   "currency": "GTQ",
+   "title": "Xiaomi 15T 12/512",
+   "store": "Walmart",
+   "sent": "2026-12-10T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|ryzen 5 7600": {
+   "price": 2060.0,
+   "currency": "GTQ",
+   "title": "Ryzen 5 7600",
+   "store": "Intelaf",
+   "sent": "2026-12-10T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|ryzen 7 9850x3d": {
+   "price": 4338.0,
+   "currency": "GTQ",
+   "title": "Ryzen 7 9850X3D",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|rtx 5060 ti 16gb asus dual evo oc": {
+   "price": 6583.0,
+   "currency": "GTQ",
+   "title": "RTX 5060 Ti 16GB ASUS Dual EVO OC",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer huntsman mini 60 negro": {
+   "price": 760.0,
+   "currency": "GTQ",
+   "title": "Razer Huntsman Mini 60% negro",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer blackwidow v4 tkl hyperspeed": {
+   "price": 892.0,
+   "currency": "GTQ",
+   "title": "Razer BlackWidow V4 TKL HyperSpeed",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|core ultra 7 265kf": {
+   "price": 2983.0,
+   "currency": "GTQ",
+   "title": "Core Ultra 7 265KF",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:walmart|galaxy s26 12 256": {
+   "price": 6859.02,
+   "currency": "GTQ",
+   "title": "Galaxy S26+ 12/256",
+   "store": "Walmart",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:walmart|iphone 17 air 256gb": {
+   "price": 7000.0,
+   "currency": "GTQ",
+   "title": "iPhone 17 Air 256GB",
+   "store": "Walmart",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|lenovo legion go s z2 go 16 512": {
+   "price": 6999.0,
+   "currency": "GTQ",
+   "title": "Lenovo Legion Go S Z2 Go 16/512",
+   "store": "Pacifiko",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|ryzen 9 9950x3d": {
+   "price": 5923.0,
+   "currency": "GTQ",
+   "title": "Ryzen 9 9950X3D",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|ryzen 7 8700f": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "Ryzen 7 8700F",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|core ultra 7 265k": {
+   "price": 3487.0,
+   "currency": "GTQ",
+   "title": "Core Ultra 7 265K",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|ryzen 7 7800x3d": {
+   "price": 348.0,
+   "currency": "USD",
+   "title": "Ryzen 7 7800X3D",
+   "store": "Amazon US",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|macbook air 13 m5 16 512 silver": {
+   "price": 9955.0,
+   "currency": "GTQ",
+   "title": "MacBook Air 13 M5 16/512 Silver",
+   "store": "Pacifiko",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:ishop|imac 24 m4 256gb": {
+   "price": 12999.0,
+   "currency": "GTQ",
+   "title": "iMac 24 M4 256GB",
+   "store": "iShop",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer pro click mini": {
+   "price": 355.0,
+   "currency": "GTQ",
+   "title": "Razer Pro Click Mini",
+   "store": "Intelaf",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:walmart|monitor gigabyte gs24f14 23 8 144hz": {
+   "price": 810.68,
+   "currency": "GTQ",
+   "title": "Monitor Gigabyte GS24F14 23.8 144Hz",
+   "store": "Walmart",
+   "sent": "2026-12-11T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple airpods pro 3 b0fqfb8fmg": {
+   "price": 149.0,
+   "currency": "USD",
+   "title": "Apple AirPods Pro 3 (B0FQFB8FMG)",
+   "store": "Amazon US",
+   "sent": "2026-12-13T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|logitech g515 lightspeed tkl b0d1dn9gr2": {
+   "price": 74.99,
+   "currency": "USD",
+   "title": "Logitech G515 LIGHTSPEED TKL (B0D1DN9GR2)",
+   "store": "Amazon US",
+   "sent": "2026-12-13T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple mac mini m6 16 256 b0hggjz92h": {
+   "price": 779.0,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 16/256 (B0HGGJZ92H)",
+   "store": "Amazon US",
+   "sent": "2026-12-13T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|ryzen 7 9800x3d b0dkfmsmyk": {
+   "price": 406.99,
+   "currency": "USD",
+   "title": "Ryzen 7 9800X3D (B0DKFMSMYK)",
+   "store": "Amazon US",
+   "sent": "2026-12-13T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|beats studio pro anc b0c8pr4w22": {
+   "price": 149.0,
+   "currency": "USD",
+   "title": "Beats Studio Pro ANC (B0C8PR4W22)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung galaxy buds 4 b0g1pctth6": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Buds 4 (B0G1PCTTH6)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple airpods 5 anc b0hjb69gjl": {
+   "price": 89.0,
+   "currency": "USD",
+   "title": "Apple AirPods 5 ANC (B0HJB69GJL)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|fitbit versa 4 b0b4mzwcxk": {
+   "price": 119.95,
+   "currency": "USD",
+   "title": "Fitbit Versa 4 (B0B4MZWCXK)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|fitbit sense 2 b0b4n2t7gl": {
+   "price": 169.95,
+   "currency": "USD",
+   "title": "Fitbit Sense 2 (B0B4N2T7GL)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|pny ddr4 32gb 2x16 3200 b0gytd13ml": {
+   "price": 199.99,
+   "currency": "USD",
+   "title": "PNY DDR4 32GB 2x16 3200 (B0GYTD13ML)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr4 16gb 3200 cl16": {
+   "price": 1725.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR4 16GB 3200 CL16",
+   "store": "Intelaf",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple macbook neo 13 indigo b0gr6fhgxx": {
+   "price": 629.0,
+   "currency": "USD",
+   "title": "Apple MacBook Neo 13 Indigo (B0GR6FHGXX)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|ryzen 7 5800x3d b0h41d4kft": {
+   "price": 328.98,
+   "currency": "USD",
+   "title": "Ryzen 7 5800X3D (B0H41D4KFT)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|keychron k5 ultra 8k b0gv4dt54p": {
+   "price": 86.99,
+   "currency": "USD",
+   "title": "Keychron K5 Ultra 8K (B0GV4DT54P)",
+   "store": "Amazon US",
+   "sent": "2026-12-15T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:max|laptop hp 15 fc0287la ryzen 7 7730u": {
+   "price": 5996.0,
+   "currency": "GTQ",
+   "title": "Laptop HP 15-FC0287LA Ryzen 7 7730U",
+   "store": "Max",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:click|logitech g pro x superlight 2c pink": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Logitech G Pro X Superlight 2C Pink",
+   "store": "Click",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung odyssey g5 27 qhd b0glv9pml4": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Samsung Odyssey G5 27 QHD (B0GLV9PML4)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|sony wh 1000xm4c b0hfb8n519": {
+   "price": 178.0,
+   "currency": "USD",
+   "title": "Sony WH-1000XM4C (B0HFB8N519)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|sony wf 1000xm5 b0c33xxs56": {
+   "price": 198.0,
+   "currency": "USD",
+   "title": "Sony WF-1000XM5 (B0C33XXS56)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|beats solo 4 b0czplv566": {
+   "price": 99.95,
+   "currency": "USD",
+   "title": "Beats Solo 4 (B0CZPLV566)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|fitbit inspire 3 b0b5f9szw7": {
+   "price": 68.95,
+   "currency": "USD",
+   "title": "Fitbit Inspire 3 (B0B5F9SZW7)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|logitech g502 lightspeed": {
+   "price": 699.0,
+   "currency": "GTQ",
+   "title": "Logitech G502 LIGHTSPEED",
+   "store": "Pacifiko",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|sony wh 1000xx the collection": {
+   "price": 3995.0,
+   "currency": "GTQ",
+   "title": "Sony WH-1000XX The Collection",
+   "store": "Pacifiko",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|sennheiser momentum true wireless 5": {
+   "price": 2095.0,
+   "currency": "GTQ",
+   "title": "Sennheiser Momentum True Wireless 5",
+   "store": "Pacifiko",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|msi claw a8 handheld b0gl4n9yqv": {
+   "price": 999.0,
+   "currency": "USD",
+   "title": "MSI Claw A8 handheld (B0GL4N9YQV)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|nintendo switch 2 sports resort bundle b0hjb2q62d": {
+   "price": 499.0,
+   "currency": "USD",
+   "title": "Nintendo Switch 2 + Sports Resort bundle (B0HJB2Q62D)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|logitech g502 lightspeed b07l4bm851": {
+   "price": 74.99,
+   "currency": "USD",
+   "title": "Logitech G502 LIGHTSPEED (B07L4BM851)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|bose quietcomfort headphones 2nd gen b0h5rlcxg8": {
+   "price": 199.0,
+   "currency": "USD",
+   "title": "Bose QuietComfort Headphones 2nd Gen (B0H5RLCXG8)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung galaxy buds 4 pro b0g1pjlwlz": {
+   "price": 169.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Buds 4 Pro (B0G1PJLWLZ)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|bose quietcomfort earbuds b0d8bzdpxb": {
+   "price": 119.0,
+   "currency": "USD",
+   "title": "Bose QuietComfort Earbuds (B0D8BZDPXB)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung galaxy watch 8 40mm b0f7qd4hsd": {
+   "price": 229.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Watch 8 40mm (B0F7QD4HSD)",
+   "store": "Amazon US",
+   "sent": "2026-12-16T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|msi mag a650gn ii 650w 80 gold": {
+   "price": 735.0,
+   "currency": "GTQ",
+   "title": "MSI MAG A650GN II 650W 80+ Gold",
+   "store": "Pacifiko",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus dual geforce rtx 3050 6gb oc": {
+   "price": 2229.0,
+   "currency": "GTQ",
+   "title": "ASUS Dual GeForce RTX 3050 6GB OC",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|pny epic x rgb ddr4 16gb 2x8 3200 cl16": {
+   "price": 1320.0,
+   "currency": "GTQ",
+   "title": "PNY Epic-X RGB DDR4 16GB 2x8 3200 CL16",
+   "store": "Pacifiko",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|case corsair 3000d airflow negro": {
+   "price": 582.0,
+   "currency": "GTQ",
+   "title": "Case Corsair 3000D Airflow Negro",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|thermalright tl m12q s x3 120mm argb 3 pack": {
+   "price": 330.0,
+   "currency": "GTQ",
+   "title": "Thermalright TL-M12Q-S X3 120mm ARGB 3-Pack",
+   "store": "Pacifiko",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|msi mpg a1000gs pcie5 ii 1000w gold 17 701 038": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "MSI MPG A1000GS PCIE5 II 1000W Gold (17-701-038)",
+   "store": "Newegg US",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asrock steel legend sl 850g 850w gold 17 955 009": {
+   "price": 79.99,
+   "currency": "USD",
+   "title": "ASRock Steel Legend SL-850G 850W Gold (17-955-009)",
+   "store": "Newegg US",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 5700x am4 19 113 735": {
+   "price": 189.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5700X AM4 (19-113-735)",
+   "store": "Newegg US",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|geil orion 32gb 2x16 ddr4 3200 cl18 20 991 076": {
+   "price": 183.99,
+   "currency": "USD",
+   "title": "GeIL ORION 32GB 2x16 DDR4-3200 CL18 (20-991-076)",
+   "store": "Newegg US",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|msi pro b550m pro vdh wifi am4 matx 13 144 331": {
+   "price": 89.99,
+   "currency": "USD",
+   "title": "MSI PRO B550M PRO-VDH WIFI AM4 mATX (13-144-331)",
+   "store": "Newegg US",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr5 8gb 6000 cl36 expo": {
+   "price": 1254.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR5 8GB 6000 CL36 EXPO",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr5 16gb 5600 cl40": {
+   "price": 2562.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR5 16GB 5600 CL40",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast rgb ddr5 16gb 5600 cl40": {
+   "price": 2696.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast RGB DDR5 16GB 5600 CL40",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast rgb ddr5 8gb 5600 cl40": {
+   "price": 1562.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast RGB DDR5 8GB 5600 CL40",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 7 5700g am4": {
+   "price": 1910.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 5700G AM4",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 7 5700x am4": {
+   "price": 1944.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 5700X AM4",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 7 7700x am5": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 7700X AM5",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 9 7900x am5": {
+   "price": 4099.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 9 7900X AM5",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 9 9900x am5": {
+   "price": 3594.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 9 9900X AM5",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus rog strix b550 f gaming wifi ii am4": {
+   "price": 1450.0,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix B550-F Gaming WiFi II AM4",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus rog strix x870 a gaming wifi am5": {
+   "price": 2459.0,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix X870-A Gaming WiFi AM5",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus rog strix b860 a gaming wifi": {
+   "price": 2052.0,
+   "currency": "GTQ",
+   "title": "ASUS ROG Strix B860-A Gaming WiFi",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus rog maximus z890 hero": {
+   "price": 4754.0,
+   "currency": "GTQ",
+   "title": "ASUS ROG Maximus Z890 Hero",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|asus b850m ayw gaming wifi am5 matx": {
+   "price": 1238.0,
+   "currency": "GTQ",
+   "title": "ASUS B850M AYW Gaming WiFi AM5 mATX",
+   "store": "Intelaf",
+   "sent": "2026-12-18T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 5 9600x am5 19 113 844": {
+   "price": 209.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X AM5 (19-113-844)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d am5 19 113 793": {
+   "price": 389.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D AM5 (19-113-793)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|amd ryzen 7 8700f am5": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 8700F AM5",
+   "store": "Intelaf",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|intel core ultra 5 225f lga1851": {
+   "price": 1373.0,
+   "currency": "GTQ",
+   "title": "Intel Core Ultra 5 225F LGA1851",
+   "store": "Intelaf",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|intel core i7 12700kf lga1700": {
+   "price": 2183.0,
+   "currency": "GTQ",
+   "title": "Intel Core i7-12700KF LGA1700",
+   "store": "Intelaf",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|team t force delta rgb ddr4 16gb 2x8 3200 cl16 20 331 858": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "Team T-Force Delta RGB DDR4 16GB 2x8 3200 CL16 (20-331-858)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|teamgroup t force delta rgb ddr4 16gb 2x8 3200 cl16 white": {
+   "price": 1320.0,
+   "currency": "GTQ",
+   "title": "TEAMGROUP T-Force Delta RGB DDR4 16GB 2x8 3200 CL16 White",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|gigastone gst game turbo rgb ddr4 32gb 2x16 3200 cl16 0rn 00ya 00027": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "Gigastone GST Game Turbo RGB DDR4 32GB 2x16 3200 CL16 (0RN-00YA-00027)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|patriot viper venom ddr5 16gb 2x8 6000 cl30 expo 20 225 447": {
+   "price": 247.99,
+   "currency": "USD",
+   "title": "Patriot VIPER VENOM DDR5 16GB 2x8 6000 CL30 EXPO (20-225-447)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|kingston fury renegade white rgb ddr5 16gb 6400 cl32": {
+   "price": 3470.0,
+   "currency": "GTQ",
+   "title": "Kingston FURY Renegade White RGB DDR5 16GB 6400 CL32",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asus rog strix b850 a gaming wifi r2 am5 atx 13 119 743": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "ASUS ROG STRIX B850-A GAMING WIFI R2 AM5 ATX (13-119-743)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asus tuf gaming b550 plus wifi ii am4 atx 13 119 518": {
+   "price": 119.99,
+   "currency": "USD",
+   "title": "ASUS TUF GAMING B550-PLUS WIFI II AM4 ATX (13-119-518)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|msi pro b850 s wifi6e am5 atx 13 144 727": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "MSI PRO B850-S WIFI6E AM5 ATX (13-144-727)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|msi pro h810m b lga1851 matx": {
+   "price": 814.53,
+   "currency": "GTQ",
+   "title": "MSI PRO H810M-B LGA1851 mATX",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|gigabyte b850 eagle wifi7 ice am5 atx": {
+   "price": 2265.0,
+   "currency": "GTQ",
+   "title": "GIGABYTE B850 Eagle WIFI7 ICE AM5 ATX",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|gigabyte geforce rtx 3070 ti gaming oc 8g": {
+   "price": 5245.0,
+   "currency": "GTQ",
+   "title": "GIGABYTE GeForce RTX 3070 Ti Gaming OC 8G",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|nzxt h3 flow micro atx case black": {
+   "price": 1005.0,
+   "currency": "GTQ",
+   "title": "NZXT H3 Flow Micro-ATX Case Black",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|pny geforce rtx 5060 ti 8gb triple fan argb oc 14 133 994": {
+   "price": 529.99,
+   "currency": "USD",
+   "title": "PNY GeForce RTX 5060 Ti 8GB Triple Fan ARGB OC (14-133-994)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|nvidia geforce rtx 4070 founders edition": {
+   "price": 12870.0,
+   "currency": "GTQ",
+   "title": "NVIDIA GeForce RTX 4070 Founders Edition",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|samsung ssd 990 evo plus 2tb nvme": {
+   "price": 3470.0,
+   "currency": "GTQ",
+   "title": "Samsung SSD 990 EVO Plus 2TB NVMe",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|lenovo thinkpad e16 ultra 7 255h 16 512": {
+   "price": 13970.0,
+   "currency": "GTQ",
+   "title": "Lenovo ThinkPad E16 Ultra 7 255H 16/512",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|asus zenbook 14 oled ryzen ai 7 350 32 1tb": {
+   "price": 10435.0,
+   "currency": "GTQ",
+   "title": "ASUS Zenbook 14 OLED Ryzen AI 7 350 32/1TB",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|lenovo thinkpad e16 gen 3 core 5 210h 16 256": {
+   "price": 9100.0,
+   "currency": "GTQ",
+   "title": "Lenovo ThinkPad E16 Gen 3 Core 5 210H 16/256",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|hp victus gaming 15 fb3009la ryzen 5 8645hs rtx 3050": {
+   "price": 6996.0,
+   "currency": "GTQ",
+   "title": "HP Victus Gaming 15-fb3009la Ryzen 5 8645HS RTX 3050",
+   "store": "Tecnofacil",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|apple mac mini m4 16 512": {
+   "price": 8610.0,
+   "currency": "GTQ",
+   "title": "Apple Mac mini M4 16/512",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|nintendo switch 2 mario kart world 3m nso": {
+   "price": 6049.0,
+   "currency": "GTQ",
+   "title": "Nintendo Switch 2 + Mario Kart World + 3m NSO",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:max|lenovo legion go s 8arp1 ryzen z2 go 16 1tb": {
+   "price": 10999.0,
+   "currency": "GTQ",
+   "title": "Lenovo Legion Go S 8ARP1 Ryzen Z2 Go 16/1TB",
+   "store": "Max",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|msi claw a1m ultra 7 155h 16 1tb": {
+   "price": 7405.0,
+   "currency": "GTQ",
+   "title": "MSI Claw A1M Ultra 7 155H 16/1TB",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|msi claw 8 ai ultra 7 258v 32 1tb": {
+   "price": 12910.0,
+   "currency": "GTQ",
+   "title": "MSI Claw 8 AI+ Ultra 7 258V 32/1TB",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|nintendo switch 1 1 super mario bros wonder": {
+   "price": 2996.0,
+   "currency": "GTQ",
+   "title": "Nintendo Switch 1.1 + Super Mario Bros Wonder",
+   "store": "Tecnofacil",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|acer nitro 27 wqhd 240hz ips 24 011 485": {
+   "price": 169.99,
+   "currency": "USD",
+   "title": "Acer Nitro 27 WQHD 240Hz IPS (24-011-485)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asus tuf gaming 24 fhd 240hz ips 24 281 380": {
+   "price": 109.99,
+   "currency": "USD",
+   "title": "ASUS TUF Gaming 24 FHD 240Hz IPS (24-281-380)",
+   "store": "Newegg US",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|logitech mx keys mini rosa": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Logitech MX Keys Mini Rosa",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|razer cobra hyperspeed wireless negro": {
+   "price": 599.0,
+   "currency": "GTQ",
+   "title": "Razer Cobra HyperSpeed Wireless Negro",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|corsair k100 air wireless rgb mechanical": {
+   "price": 1375.0,
+   "currency": "GTQ",
+   "title": "Corsair K100 AIR Wireless RGB Mechanical",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|sennheiser accentum open true wireless crema": {
+   "price": 689.0,
+   "currency": "GTQ",
+   "title": "Sennheiser Accentum Open True Wireless Crema",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|apple airpods max blanco estelar": {
+   "price": 3999.0,
+   "currency": "GTQ",
+   "title": "Apple AirPods Max Blanco Estelar",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|sennheiser hd6xx open back": {
+   "price": 2155.0,
+   "currency": "GTQ",
+   "title": "Sennheiser HD6XX Open Back",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|lenovo yoga pc edition over ear sound by bose": {
+   "price": 1665.0,
+   "currency": "GTQ",
+   "title": "Lenovo Yoga PC Edition Over-Ear Sound by Bose",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:max|sennheiser hdb 630 negro": {
+   "price": 3296.0,
+   "currency": "GTQ",
+   "title": "Sennheiser HDB 630 Negro",
+   "store": "Max",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|xiaomi watch s5 46mm silver": {
+   "price": 1455.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Watch S5 46mm Silver",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:claro|redmi watch 5": {
+   "price": 649.0,
+   "currency": "GTQ",
+   "title": "Redmi Watch 5",
+   "store": "Claro",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|xiaomi watch 2 wear os silver": {
+   "price": 3140.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Watch 2 Wear OS Silver",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|google fitbit edge obsidian black": {
+   "price": 1515.0,
+   "currency": "GTQ",
+   "title": "Google Fitbit Edge Obsidian Black",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|xiaomi watch 5 amoled 1 54 verde": {
+   "price": 2199.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Watch 5 AMOLED 1.54 Verde",
+   "store": "Pacifiko",
+   "sent": "2026-12-19T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi combo combo 4892658": {
+   "price": 304.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS TUF GAMING B850M-E WIFI Combo (Combo.4892658)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 5 9600x asus rog strix b650 a gaming wifi combo combo 4892657": {
+   "price": 314.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS ROG STRIX B650-A GAMING WIFI Combo (Combo.4892657)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 5 9600x gigabyte b650m aorus elite ax ice team 16gb ddr5 combo combo 4892905": {
+   "price": 499.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + GIGABYTE B650M AORUS ELITE AX ICE + Team 16GB DDR5 Combo (Combo.4892905)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d gigabyte b650m aorus elite ax combo combo 4892498": {
+   "price": 459.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX Combo (Combo.4892498)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 9800x3d gigabyte b850 aorus elite wifi7 ice combo combo 4892649": {
+   "price": 543.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + Gigabyte B850 AORUS ELITE WIFI7 ICE Combo (Combo.4892649)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|silicon power storm rgb ddr5 16gb 2x8 6000 cl36 9sibdgpm566102": {
+   "price": 229.99,
+   "currency": "USD",
+   "title": "Silicon Power Storm RGB DDR5 16GB 2x8 6000 CL36 (9SIBDGPM566102)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|rosewill neon s75 wireless mechanical 23 201 143": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "Rosewill Neon S75 Wireless Mechanical (23-201-143)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|logitech g915 x lightspeed tkl 23 126 753": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED TKL (23-126-753)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 7700x am5 19 113 768": {
+   "price": 239.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7700X AM5 (19-113-768)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 9 9900x am5 19 113 842": {
+   "price": 369.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 9 9900X AM5 (19-113-842)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asus tuf gaming b650e e wifi am5 13 119 741": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "ASUS TUF GAMING B650E-E WIFI AM5 (13-119-741)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asrock b850m pro rs wifi white am5 13 162 230": {
+   "price": 129.99,
+   "currency": "USD",
+   "title": "ASRock B850M Pro RS WiFi White AM5 (13-162-230)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|corsair vanguard 96 wired qwerty us 23 816 175": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Corsair Vanguard 96 Wired QWERTY US (23-816-175)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|logitech g915 x lightspeed full size 23 126 749": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "Logitech G915 X LIGHTSPEED Full-size (23-126-749)",
+   "store": "Newegg US",
+   "sent": "2026-12-21T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 5800x3d 10th anniv gigabyte b550 eagle wifi6 team t force delta rgb 32gb ddr4 combo combo 4892913": {
+   "price": 608.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5800X3D 10th Anniv + GIGABYTE B550 EAGLE WIFI6 + Team T-Force Delta RGB 32GB DDR4 Combo (Combo.4892913)",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 7800x3d msi mag x870e gaming max wifi v color manta xsky 32gb ddr5 combo combo 4892903": {
+   "price": 954.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + MSI MAG X870E GAMING MAX WIFI + V-COLOR Manta XSky 32GB DDR5 Combo (Combo.4892903)",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b650e e wifi combo combo 4892653": {
+   "price": 284.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X + ASUS TUF GAMING B650E-E WIFI Combo (Combo.4892653)",
+   "store": "Newegg US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|amd ryzen 5 7600x gigabyte b650 aorus elite ax bundle b0bv3dzz6k": {
+   "price": 300.3,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 7600X + GIGABYTE B650 AORUS ELITE AX Bundle (B0BV3DZZ6K)",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|amd ryzen 5 9600x am5 b0d6nn6tm7": {
+   "price": 177.0,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X AM5 (B0D6NN6TM7)",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|amd ryzen 7 7800x3d am5 b0btzb7f88": {
+   "price": 329.8,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D AM5 (B0BTZB7F88)",
+   "store": "Amazon US",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 7800x3d asus b650e max gaming wifi g skill flare x5 32gb ddr5 6000 5007508": {
+   "price": 699.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D + ASUS B650E MAX Gaming WiFi + G.Skill Flare X5 32GB DDR5-6000 (5007508)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 9800x3d asus b850e tuf gaming wifi6e g skill flare x5 32gb ddr5 6000 5007706": {
+   "price": 749.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D + ASUS B850E TUF Gaming WiFi6E + G.Skill Flare X5 32GB DDR5-6000 (5007706)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 7700x3d gigabyte b650 gaming x ax v2 patriot viper venom 32gb ddr5 6000 5007730": {
+   "price": 649.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7700X3D + Gigabyte B650 Gaming X AX V2 + Patriot Viper Venom 32GB DDR5-6000 (5007730)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 7700x3d asus b850e tuf gaming wifi6e g skill flare x5 32gb ddr5 6000 5007709": {
+   "price": 679.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7700X3D + ASUS B850E TUF Gaming WiFi6E + G.Skill Flare X5 32GB DDR5-6000 (5007709)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 5 7500x3d asrock b850m c g skill flare x5 16gb ddr5 6000 5007384": {
+   "price": 399.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 7500X3D + ASRock B850M-C + G.Skill Flare X5 16GB DDR5-6000 (5007384)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 5 9600x am5 682205": {
+   "price": 159.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 9600X AM5 (682205)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 5 7600x3d am5 684484": {
+   "price": 199.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 5 7600X3D AM5 (684484)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 7800x3d am5 674503": {
+   "price": 309.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 7800X3D AM5 (674503)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 9800x3d am5 687907": {
+   "price": 379.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 9800X3D AM5 (687907)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|amd ryzen 7 5800x3d am4 711877": {
+   "price": 299.99,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5800X3D AM4 (711877)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|gigabyte b650 gaming x ax v2 am5 atx 676262": {
+   "price": 164.99,
+   "currency": "USD",
+   "title": "Gigabyte B650 Gaming X AX V2 AM5 ATX (676262)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|patriot viper venom 32gb ddr5 6000 cl36 703955": {
+   "price": 444.99,
+   "currency": "USD",
+   "title": "Patriot Viper Venom 32GB DDR5-6000 CL36 (703955)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|apple mac mini m4 mu9d3ll a 16 256 688173": {
+   "price": 599.99,
+   "currency": "USD",
+   "title": "Apple Mac mini M4 MU9D3LL/A 16/256 (688173)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|apple mac mini m6 mhqk4ll a 16 256 715409": {
+   "price": 699.99,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 MHQK4LL/A 16/256 (715409)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:micro center miami|apple mac mini m6 mhql4ll a 16 512 715410": {
+   "price": 899.99,
+   "currency": "USD",
+   "title": "Apple Mac mini M6 MHQL4LL/A 16/512 (715410)",
+   "store": "Micro Center Miami",
+   "sent": "2026-12-22T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|apple macbook air 13 m5 16 512 starlight": {
+   "price": 9955.0,
+   "currency": "GTQ",
+   "title": "Apple MacBook Air 13 M5 16/512 Starlight",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|lenovo yoga 7 2 in 1 ryzen ai 5 340 16gb 1tb oled": {
+   "price": 9210.0,
+   "currency": "GTQ",
+   "title": "Lenovo Yoga 7 2-in-1 Ryzen AI 5 340 16GB 1TB OLED",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|vaio fs 14 core ultra 7 16gb 1tb": {
+   "price": 8355.0,
+   "currency": "GTQ",
+   "title": "VAIO FS 14 Core Ultra 7 16GB 1TB",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:click|laptop gaming a16 ryzen 7 170 16 512 rtx 5050": {
+   "price": 10399.0,
+   "currency": "GTQ",
+   "title": "Laptop gaming A16 Ryzen 7 170 16/512 RTX 5050",
+   "store": "Click",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|hp omnibook 3 15 fn0051la ryzen ai 5 340 16 512": {
+   "price": 5799.0,
+   "currency": "GTQ",
+   "title": "HP OmniBook 3 15-FN0051LA Ryzen AI 5-340 16/512",
+   "store": "Tecnofacil",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|amd ryzen 7 7800x3d asus tuf b850 plus wifi": {
+   "price": 5325.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 7800X3D + ASUS TUF B850-PLUS WiFi",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|amd ryzen 7 7800x3d asus rog strix b850 f gaming wifi": {
+   "price": 5995.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 7800X3D + ASUS ROG Strix B850-F Gaming WiFi",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|amd ryzen 7 7800x3d am5": {
+   "price": 3265.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 7 7800X3D AM5",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|amd ryzen 9 9950x3d am5": {
+   "price": 5710.0,
+   "currency": "GTQ",
+   "title": "AMD Ryzen 9 9950X3D AM5",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|asus prime geforce rtx 5060 ti 8gb oc": {
+   "price": 6060.0,
+   "currency": "GTQ",
+   "title": "ASUS Prime GeForce RTX 5060 Ti 8GB OC",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|razer viper v3 hyperspeed": {
+   "price": 460.0,
+   "currency": "GTQ",
+   "title": "Razer Viper V3 HyperSpeed",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|razer basilisk v3": {
+   "price": 380.0,
+   "currency": "GTQ",
+   "title": "Razer Basilisk V3",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer deathstalker v2 pro tkl ingles": {
+   "price": 795.0,
+   "currency": "GTQ",
+   "title": "Razer DeathStalker V2 Pro TKL Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|samsung galaxy buds 4 pro": {
+   "price": 1725.0,
+   "currency": "GTQ",
+   "title": "Samsung Galaxy Buds 4 Pro",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|bose quietcomfort earbuds blanco": {
+   "price": 1220.0,
+   "currency": "GTQ",
+   "title": "Bose QuietComfort Earbuds Blanco",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|motorola moto buds loop": {
+   "price": 2150.0,
+   "currency": "GTQ",
+   "title": "Motorola Moto Buds Loop",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:click|xiaomi buds 5 pro titanium": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Buds 5 Pro Titanium",
+   "store": "Click",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|motorola moto buds 2 negro carbon": {
+   "price": 269.0,
+   "currency": "GTQ",
+   "title": "Motorola Moto Buds 2 Negro Carbon",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|google fitbit versa 4": {
+   "price": 1220.0,
+   "currency": "GTQ",
+   "title": "Google Fitbit Versa 4",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|google fitbit inspire 3 lilac bliss": {
+   "price": 730.0,
+   "currency": "GTQ",
+   "title": "Google Fitbit Inspire 3 Lilac Bliss",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:elektra|xiaomi redmi watch 6 lite negro": {
+   "price": 499.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi Watch 6 Lite Negro",
+   "store": "Elektra",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|google fitbit air stephen curry se": {
+   "price": 1025.0,
+   "currency": "GTQ",
+   "title": "Google Fitbit Air Stephen Curry SE",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|kingston ddr4 16gb 3200": {
+   "price": 1299.0,
+   "currency": "GTQ",
+   "title": "Kingston DDR4 16GB 3200",
+   "store": "Pacifiko",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr4 16gb 3600 cl18": {
+   "price": 1553.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR4 16GB 3600 CL18",
+   "store": "Intelaf",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr5 16gb 5200 cl40": {
+   "price": 2687.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR5 16GB 5200 CL40",
+   "store": "Intelaf",
+   "sent": "2026-12-23T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|lenovo ideapad slim 3 15iru8 u300 8 512": {
+   "price": 3996.0,
+   "currency": "GTQ",
+   "title": "Lenovo IdeaPad Slim 3 15IRU8 U300 8/512",
+   "store": "Tecnofacil",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:max|lenovo ideapad slim 3 15iru8 u300 8 512": {
+   "price": 3996.0,
+   "currency": "GTQ",
+   "title": "Lenovo IdeaPad Slim 3 15IRU8 U300 8/512",
+   "store": "Max",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|laptop hp 15 fc0287la ryzen 7 7730u": {
+   "price": 5996.0,
+   "currency": "GTQ",
+   "title": "Laptop HP 15-FC0287LA Ryzen 7 7730U",
+   "store": "Tecnofacil",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:walmart|laptop hp victus 15 ryzen 5 16gb 1tb": {
+   "price": 8000.0,
+   "currency": "GTQ",
+   "title": "Laptop HP Victus 15 Ryzen 5 16GB 1TB",
+   "store": "Walmart",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:ishop|imac 24 m4 256gb verde": {
+   "price": 12999.0,
+   "currency": "GTQ",
+   "title": "iMac 24 M4 256GB Verde",
+   "store": "iShop",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple macbook air 13 m5 16 512 silver b0gr19x8dc": {
+   "price": 999.0,
+   "currency": "USD",
+   "title": "Apple MacBook Air 13 M5 16/512 Silver (B0GR19X8DC)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|lenovo v15 g6 arp ryzen 7 170 16 512 34 840 857": {
+   "price": 649.99,
+   "currency": "USD",
+   "title": "Lenovo V15 G6 ARP Ryzen 7 170 16/512 (34-840-857)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|gigabyte eagle 16 ryzen 5 7533hs rtx 4050 34 233 653": {
+   "price": 1049.99,
+   "currency": "USD",
+   "title": "Gigabyte Eagle 16 Ryzen 5 7533HS RTX 4050 (34-233-653)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|lenovo legion 15 3 oled ryzen 7 253 rtx 5060 34 840 855": {
+   "price": 1499.99,
+   "currency": "USD",
+   "title": "Lenovo Legion 15.3 OLED Ryzen 7 253 RTX 5060 (34-840-855)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|asus rog xbox ally z2 a 16 1tb con dock": {
+   "price": 9705.0,
+   "currency": "GTQ",
+   "title": "ASUS ROG Xbox Ally Z2 A 16/1TB con dock",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|corsair mp600 core mini 1tb 2230": {
+   "price": 2840.0,
+   "currency": "GTQ",
+   "title": "Corsair MP600 CORE MINI 1TB 2230",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|samsung ssd 990 1tb 20 147 922": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "Samsung SSD 990 1TB (20-147-922)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asrock steel legend sl 1000g 1000w 17 955 008": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "ASRock Steel Legend SL-1000G 1000W (17-955-008)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer huntsman mini 60 ingles": {
+   "price": 760.0,
+   "currency": "GTQ",
+   "title": "Razer Huntsman Mini 60% Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|corsair k70 rgb tkl champion opx ingles": {
+   "price": 786.0,
+   "currency": "GTQ",
+   "title": "Corsair K70 RGB TKL Champion OPX Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|mouse asus rog keris ii ace": {
+   "price": 746.0,
+   "currency": "GTQ",
+   "title": "Mouse ASUS ROG Keris II Ace",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|mouse logitech g309 lightspeed blanco": {
+   "price": 470.0,
+   "currency": "GTQ",
+   "title": "Mouse Logitech G309 Lightspeed Blanco",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|monitor gigabyte g27q20 27 qhd 24 012 119": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "Monitor Gigabyte G27Q20 27 QHD (24-012-119)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|monitor msi mag 275qpf x30 27 qhd 300hz 3d4 000u 000b8": {
+   "price": 189.99,
+   "currency": "USD",
+   "title": "Monitor MSI MAG 275QPF X30 27 QHD 300Hz (3D4-000U-000B8)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|samsung galaxy watch 6 classic 43mm": {
+   "price": 1770.0,
+   "currency": "GTQ",
+   "title": "Samsung Galaxy Watch 6 Classic 43mm",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:elektra|xiaomi redmi watch 6 azul": {
+   "price": 749.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi Watch 6 Azul",
+   "store": "Elektra",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury beast ddr4 8gb 3200 cl16 rgb": {
+   "price": 1100.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Beast DDR4 8GB 3200 CL16 RGB",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|kingston fury renegade ddr4 8gb 3600 cl16 rgb": {
+   "price": 1100.0,
+   "currency": "GTQ",
+   "title": "Kingston Fury Renegade DDR4 8GB 3600 CL16 RGB",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|apple macbook air 15 m5 16 512 midnight b0gr114bv7": {
+   "price": 1199.0,
+   "currency": "USD",
+   "title": "Apple MacBook Air 15 M5 16/512 Midnight (B0GR114BV7)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|acer aspire lite 16 ryzen ai 5 330 16 512 34 360 453": {
+   "price": 599.99,
+   "currency": "USD",
+   "title": "Acer Aspire Lite 16 Ryzen AI 5 330 16/512 (34-360-453)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|hp omnibook x flip 16 ultra 7 256v 16gb 1tb": {
+   "price": 9280.0,
+   "currency": "GTQ",
+   "title": "HP OmniBook X Flip 16 Ultra 7 256V 16GB 1TB",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:tecnofacil|lenovo ideapad slim 3 15 3 core 5 320 8 512": {
+   "price": 5996.0,
+   "currency": "GTQ",
+   "title": "Lenovo IdeaPad Slim 3 15.3 Core 5 320 8/512",
+   "store": "Tecnofacil",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|amd ryzen 7 5800x3d gigabyte b550 eagle wifi6 team 32gb ddr4 combo combo 4892913": {
+   "price": 598.98,
+   "currency": "USD",
+   "title": "AMD Ryzen 7 5800X3D + GIGABYTE B550 EAGLE WIFI6 + Team 32GB DDR4 Combo (Combo.4892913)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|msi ventus rtx 3060 12gb oc 14 982 013": {
+   "price": 399.99,
+   "currency": "USD",
+   "title": "MSI Ventus RTX 3060 12GB OC (14-982-013)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:macrosistemas|kingston xs1000 ssd externo 2tb": {
+   "price": 1732.0,
+   "currency": "GTQ",
+   "title": "Kingston XS1000 SSD externo 2TB",
+   "store": "Macrosistemas",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|patriot p400 lite 2tb 0d9 003w 000m1": {
+   "price": 219.99,
+   "currency": "USD",
+   "title": "Patriot P400 Lite 2TB (0D9-003W-000M1)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|wd black sn850p 2tb nvme": {
+   "price": 3470.0,
+   "currency": "GTQ",
+   "title": "WD_BLACK SN850P 2TB NVMe",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|corsair vengeance lpx ddr4 32gb 2x16 3200 cl16 b07rw6z692": {
+   "price": 240.0,
+   "currency": "USD",
+   "title": "Corsair Vengeance LPX DDR4 32GB 2x16 3200 CL16 (B07RW6Z692)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|corsair vengeance lpx ddr4 32gb 2x16 3200 cl16": {
+   "price": 2395.0,
+   "currency": "GTQ",
+   "title": "Corsair Vengeance LPX DDR4 32GB 2x16 3200 CL16",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|logitech g413 se full size ingles b08z6x4nk3": {
+   "price": 49.98,
+   "currency": "USD",
+   "title": "Logitech G413 SE Full-Size Ingles (B08Z6X4NK3)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|monitor asus rog strix 27 oled 240hz xg27aqdmes 24 281 399": {
+   "price": 399.99,
+   "currency": "USD",
+   "title": "Monitor ASUS ROG Strix 27 OLED 240Hz XG27AQDMES (24-281-399)",
+   "store": "Newegg US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|razer blackwidow v4 75 phantom green ingles": {
+   "price": 1146.0,
+   "currency": "GTQ",
+   "title": "Razer BlackWidow V4 75% Phantom Green Ingles",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:intelaf|logitech g515 tkl ingles blanco": {
+   "price": 808.0,
+   "currency": "GTQ",
+   "title": "Logitech G515 TKL Ingles Blanco",
+   "store": "Intelaf",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|motorola moto buds loop pantone trekking green b0hk9x5xds": {
+   "price": 149.99,
+   "currency": "USD",
+   "title": "Motorola Moto Buds Loop Pantone Trekking Green (B0HK9X5XDS)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|motorola moto buds loop swarovski": {
+   "price": 2125.0,
+   "currency": "GTQ",
+   "title": "Motorola Moto Buds Loop Swarovski",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|bose quietcomfort earbuds ice blue": {
+   "price": 1210.0,
+   "currency": "GTQ",
+   "title": "Bose QuietComfort Earbuds Ice Blue",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|google fitbit charge 6 porcelain b0cc63gz3r": {
+   "price": 99.95,
+   "currency": "USD",
+   "title": "Google Fitbit Charge 6 Porcelain (B0CC63GZ3R)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung galaxy watch 8 44mm b0f7pznzqd": {
+   "price": 249.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Watch 8 44mm (B0F7PZNZQD)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:amazon us|samsung galaxy watch 8 classic 46mm b0f7ps35r2": {
+   "price": 379.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Watch 8 Classic 46mm (B0F7PS35R2)",
+   "store": "Amazon US",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|google fitbit inspire 3 midnight zen": {
+   "price": 720.0,
+   "currency": "GTQ",
+   "title": "Google Fitbit Inspire 3 Midnight Zen",
+   "store": "Pacifiko",
+   "sent": "2026-12-24T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|asus vivobook s16 ryzen ai 9 465 16gb 1tb 34 236 756": {
+   "price": 999.99,
+   "currency": "USD",
+   "title": "ASUS VivoBook S16 Ryzen AI 9 465 16GB 1TB (34-236-756)",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:click|dell 14 plus 2 in 1 ultra 7 256v 16 512 ldb04250": {
+   "price": 9749.0,
+   "currency": "GTQ",
+   "title": "Dell 14 Plus 2-in-1 Ultra 7 256V 16/512 (LDB04250)",
+   "store": "Click",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|nimo 17 3 ryzen 7 7735hs 16gb 256gb": {
+   "price": 6975.0,
+   "currency": "GTQ",
+   "title": "NIMO 17.3 Ryzen 7 7735HS 16GB 256GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:max|nintendo switch 2 joy con 2 rojo y azul": {
+   "price": 5799.0,
+   "currency": "GTQ",
+   "title": "Nintendo Switch 2 Joy-Con 2 Rojo y Azul",
+   "store": "Max",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|powercolor hellhound rx 9070 gre 12gb": {
+   "price": 8005.0,
+   "currency": "GTQ",
+   "title": "PowerColor Hellhound RX 9070 GRE 12GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|sapphire pulse rx 6650 xt 8gb": {
+   "price": 6720.0,
+   "currency": "GTQ",
+   "title": "Sapphire Pulse RX 6650 XT 8GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|evga geforce rtx 3050 xc 8gb": {
+   "price": 4755.0,
+   "currency": "GTQ",
+   "title": "EVGA GeForce RTX 3050 XC 8GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:macrosistemas|kingston a400 960gb": {
+   "price": 1416.0,
+   "currency": "GTQ",
+   "title": "Kingston A400 960GB",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:macrosistemas|kingston a400 480gb": {
+   "price": 860.0,
+   "currency": "GTQ",
+   "title": "Kingston A400 480GB",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|kingston valueram 16gb ddr5 5600 sodimm": {
+   "price": 3460.0,
+   "currency": "GTQ",
+   "title": "Kingston ValueRAM 16GB DDR5-5600 SODIMM",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:newegg us|monitor msi mag 272qp qd oled x24 24 475 535": {
+   "price": 329.99,
+   "currency": "USD",
+   "title": "Monitor MSI MAG 272QP QD-OLED X24 (24-475-535)",
+   "store": "Newegg US",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:click|razer cobra pokemon edition": {
+   "price": 349.0,
+   "currency": "GTQ",
+   "title": "Razer Cobra Pokemon Edition",
+   "store": "Click",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  },
+  "prev:pacifiko|samsung galaxy buds 3 fe gray": {
+   "price": 1065.0,
+   "currency": "GTQ",
+   "title": "Samsung Galaxy Buds 3 FE Gray",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T12:00:00-06:00",
+   "source": "enviados.csv"
+  }
+ }
+}
