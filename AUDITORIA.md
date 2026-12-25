@@ -4,6 +4,10 @@ La cobertura cuenta productos con precio aceptados por el clasificador y con URL
 
 ## Guatemala
 
+La prueba de WooCommerce devolvió 106 productos de CompuMayoristas y 11 de CompuMayoristas Xela. Ambas tiendas se clasifican por defecto como Refurbished, salvo condición explícita. El catálogo distingue Nuevo, Refurbished y Usado. Techmania conserva el texto de condición.
+
+La misma prueba obtuvo 29 productos de Techmania, 121 de Claro y 94 de Tienda Xiaomi. Claro usa el par de precios de prepago cuando está disponible. Con menos de dos precios previos, se aceptan descuentos publicados en quetzales desde el 10 % hasta menos del 65 %. Con historial suficiente prevalece la mediana.
+
 | Tienda incorporada | Fuente | Con foto / productos | Cobertura |
 |---|---|---:|---:|
 | Siman GT | VTEX | 27/27 | 100 % |
@@ -49,10 +53,11 @@ Los errores de conexión corresponden a los dominios probados. No confirman si e
 | PriceSmart GT | La portada respondió, la consulta de tecnología agotó el tiempo de espera |
 | Epsoltec, Compumax | HTTP 429 en portada |
 | Compudigital, Movistar, Compuworking, PC Actual, CompuExpress, Jetstereo GT, Sears GT, TecnoMega, Compu Centro, Intelec, PC Digital, El Duende Mall, Compumarcas | Fallo TLS o certificado inválido |
-| CompuMayoristas y CompuMayoristas Xela | Venta de equipos reacondicionados o usados sin separación fiable en el listado |
 | Gamers Arena GT, Computers1000, AllComputerGT, Compucenter, Yasteq, Computadoras para Todos, CompraBien | Portadas accesibles. No se verificó una extracción fiable de producto tecnológico, precio, foto y enlace individual |
 
 ## Estados Unidos
+
+Slickdeals y Amazon incluyen búsquedas de equipos reacondicionados y de caja abierta. eBay Tech Deals respondió HTTP 200 con importes en GTQ. El scraper de EE. UU. omite esos importes y solo admite precios en USD.
 
 | RSS incorporado | Con foto / entradas con precio | Cobertura |
 |---|---:|---:|

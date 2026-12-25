@@ -261,9 +261,16 @@ PACIFIKO_CATS = ["celulares-y-smartphones-desbloqueados", "tablets", "monitores"
 def opencart_listing(store, base):
     """Pacifiko (sin lastmod): precios en lote desde páginas de categoría, 100 productos por página."""
     out, seen = [], set()
+    blocked = []
     for c in PACIFIKO_CATS:
         for pg in range(1, 26):
-            r = F.get(f"{base}/{c}?limit=100&page={pg}")
+            try:
+                r = F.get(f"{base}/{c}?limit=100&page={pg}")
+                if r.status_code == 403:
+                    raise Blocked("HTTP 403")
+            except Blocked as exc:
+                blocked.append(f"{c}: {exc}")
+                break
             if r.status_code != 200: break
             new = 0
             previous = 0
@@ -288,7 +295,12 @@ def opencart_listing(store, base):
                 if it: out.append(it)
             if new == 0: break
     out, n = confirm(store, list({i["url"]: i for i in out}.values()))
-    return out, f"páginas de categoría OpenCart (precios en lote, 100/pág; {n} fichas abiertas para confirmar)"
+    note = ""
+    if blocked:
+        note = "Parcial: categorías bloqueadas: " + ", ".join(blocked) + ". "
+        if not out:
+            raise Blocked(note)
+    return out, note + f"páginas de categoría OpenCart (precios en lote, 100/pág; {n} fichas abiertas para confirmar)"
 
 def nextjs_categories(store, base, cat_rx):
     """robots.txt de Max/Tecnofacil prohíbe URLs con '?', así que no se pagina: se lee la 1a página (12) de cada subcategoría tech."""
@@ -345,6 +357,24 @@ def spirit(store, base):
             if new == 0: break
     return out, "páginas de categoría VirtueMart (HTML; sin sitemap ni API)"
 
+def claro_prices(product):
+    # El mínimo genérico puede corresponder a un plan. Comparar solo el mismo tipo de venta.
+    for data, sale, regular in (
+        (product.get("representedProduct"), "c_pre_salePrice", "c_pre_listPrice"),
+        (product, "c_pre_salePrice", "c_pre_listPrice"),
+        (product.get("c_custom"), "salePrice", "listPrice"),
+    ):
+        if isinstance(data, dict) and (money(data.get(sale)) or 0) > 0:
+            return money(data[sale]), money(data.get(regular))
+    price = money(product.get("price"))
+    for key, value in product.items():
+        if re.fullmatch(r"(?:c_)?(?:list|regular)_?price", key, re.I):
+            regular = money(value)
+            if regular and regular > (price or 0):
+                return price, regular
+    return price, None
+
+
 def claro(store, base):
     out, seen, pages = [], set(), 0
     for c in ["equipos-y-accesorios", "audifonos", "smartwatch", "telefonos", "tablets"]:
@@ -358,19 +388,39 @@ def claro(store, base):
             if total is None:
                 t = re.search(r'"total":(\d+)', r.text); total = int(t.group(1)) if t else 0
             new = 0
-            for m in re.finditer(r'"productId":"([^"]+)","productName":"([^"]+)"', r.text):
-                pid = m.group(1)
-                pre = r.text[max(0, m.start() - 400):m.start()]
-                pm = re.findall(r'"price":([\d.]+)', pre); om = re.findall(r'"orderable":(true|false)', pre)
-                if not pm or pid in seen: continue
+            decoder = json.JSONDecoder()
+            for match in re.finditer(r'"productId"\s*:', r.text):
+                # Buscar el objeto contenedor incluso si la imagen o el precio están anidados.
+                start = match.start()
+                for _ in range(32):
+                    start = r.text.rfind("{", max(0, match.start() - 16000), start)
+                    if start < 0:
+                        break
+                    try:
+                        product, end = decoder.raw_decode(r.text, start)
+                    except ValueError:
+                        continue
+                    if end > match.start() and "productId" in product:
+                        break
+                else:
+                    continue
+                if start < 0:
+                    continue
+                pid = str(product.get("productId") or "")
+                title = product.get("productName")
+                if not pid or pid in seen or not isinstance(title, str) or not title:
+                    continue
+                price, compare = claro_prices(product)
+                if not price:
+                    continue
                 seen.add(pid); new += 1
-                links = re.findall(r'"link":"([^"]+)"', pre)
-                image = links[-1].replace(r"\u002F", "/") if links else None
-                brand = re.findall(r'"c_brand":"([^"]+)"', r.text[m.end():m.end() + 3000])
+                image = product.get("image") or {}
+                image = image.get("link") if isinstance(image, dict) else image
+                brand = product.get("c_brand")
                 link = re.search(r'href="(/personas/tiendaenlinea/product/[^"]*/' + re.escape(pid) + r'\.html)"', r.text)
                 url = base + link.group(1) if link else f"{base}/personas/tiendaenlinea/category/{c}#{pid}"
-                it = item(store, m.group(2), url, float(pm[-1]), None, brand[0] if brand else None, pid, (om[-1] == "true") if om else None,
-                          categorize(m.group(2)) or {"audifonos": "audio", "smartwatch": "wearables", "telefonos": "celulares_tablets", "tablets": "celulares_tablets"}.get(c), image=image)
+                it = item(store, title, url, price, compare, brand, pid, product.get("orderable"),
+                          categorize(title) or {"audifonos": "audio", "smartwatch": "wearables", "telefonos": "celulares_tablets", "tablets": "celulares_tablets"}.get(c), image=image)
                 if it: out.append(it)
             off += 12
             if off >= (total or 0) or new == 0 and off > 12: break
@@ -460,36 +510,6 @@ def confirm(store, items):
         out.append(it)
     return out, n
 
-KEMIK_CAT_RX = r"/(audifonos|auriculares|reloj|smartwatch|wearable|smart-?band|laptop|computadora|consola|nintendo|playstation|xbox|teclado|mouse|tarjeta-de-video|tarjetas-de-video|procesador|memoria-ram|disco-solido|ssd|fuente|tarjeta-madre|motherboard|gaming|gamer|apple|ipad|macbook)[a-z0-9-]*$"
-def itemlist_listing(store, base, cat_sitemap, cat_rx):
-    """Kemik: precios y stock en lote desde el JSON-LD ItemList de páginas de categoría (40 por página)."""
-    cats = [u for u in sitemap_urls(cat_sitemap) if re.search(cat_rx, u) and not re.search(EXCLUDE, u.replace("-", " "))]
-    out, seen = [], set()
-    for c in cats:
-        for pg in range(1, 40):
-            try: r = F.get(c if pg == 1 else f"{c}?page={pg}")
-            except Blocked: raise
-            except Exception: break
-            if r.status_code != 200: break
-            new = 0
-            for b in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', r.text, re.S):
-                if "ItemList" not in b: continue
-                try: lst = json.loads(b)["itemListElement"]
-                except Exception: continue
-                for li in lst:
-                    p = li.get("item") or {}; u = p.get("url")
-                    if not u or u in seen: continue
-                    seen.add(u); new += 1
-                    off = p.get("offers") or {}
-                    brand = p.get("brand"); brand = brand.get("name") if isinstance(brand, dict) else brand
-                    it = item(store, p.get("name", ""), u, money(off.get("price")), None, brand, p.get("sku"),
-                              "InStock" in str(off.get("availability")) if off.get("availability") else None, image=p.get("image"))
-                    if it: out.append(it)
-            if new == 0: break
-    out, n = confirm(store, list({i["url"]: i for i in out}.values()))
-    return out, f"categorías (JSON-LD ItemList, 40/pág; {len(cats)} categorías tech; {n} fichas abiertas para confirmar)"
-
-
 def rech(store):
     """Parser BeautifulSoup propio: bloques div.product (precio normal tachado + precio actual)."""
     from bs4 import BeautifulSoup
@@ -516,40 +536,6 @@ def rech(store):
     return out, f"HTML propio con BeautifulSoup (portada + {len(pages)-1} categorías)"
 
 HONEST_UA = "scraper-gt/1.0 (monitor de precios personal; 1 req/s; respeta robots.txt)"
-def curacao(store):
-    """La Curacao (Magento + Fastly). Su WAF responde 406 a clientes que dicen ser Chrome sin serlo; con un User-Agent
-    honesto de bot responde normal. Sitemap de productos GT -> filtro tech por título -> ficha con JSON-LD (precio) y
-    data-price-amount oldPrice (precio antes). ~460 fichas a 1 req/s (~8-10 min)."""
-    F.set_ua(HONEST_UA)
-    base = "https://www.lacuracaonline.com/guatemala"
-    r = F.get("https://www.lacuracaonline.com/media/sitemap/sitemap_lco_gt_products.xml")
-    cand = []
-    for blk in re.findall(r"<url>(.*?)</url>", r.text, re.S):
-        loc = re.search(r"<loc>\s*([^<\s]+)\s*</loc>", blk)
-        if not loc: continue
-        u = html.unescape(loc.group(1)); t = re.search(r"<image:title>([^<]*)", blk)
-        title = html.unescape(t.group(1)) if t else ""
-        slug = u.rstrip("/").rsplit("/", 2)[-2].replace("-", " ") if u.endswith("/p") else ""
-        if (categorize(title) or categorize(slug)) and F.allowed(u): cand.append(u)   # salta /catalog/product/view/... (robots)
-    out, t0, done, nota = [], time.time(), 0, ""
-    for u in cand:
-        if time.time() - t0 > 18 * 60: nota = "; cortado por tope de 18 min"; break
-        try: pg = F.get(u)
-        except Blocked as e:
-            if not out: raise
-            nota = f"; cortado: {e}"; break
-        except Exception: continue
-        done += 1
-        if pg.status_code != 200: continue
-        it = from_jsonld(store, u, pg.text)
-        if not it: continue
-        fp = re.search(r'data-price-amount="([\d.]+)" data-price-type="finalPrice"', pg.text)
-        op = re.search(r'data-price-amount="([\d.]+)" data-price-type="oldPrice"', pg.text)
-        if fp and op and abs(money(fp.group(1)) - it["price"]) < 1 and money(op.group(1)) > it["price"]:
-            it["compare_at"] = money(op.group(1))
-        out.append(it)
-    return out, f"sitemap de productos GT + JSON-LD en ficha ({len(cand)} fichas tech; leídas {done}; User-Agent honesto)"
-
 HYBRIS_CATS = ["C%C3%B3mputo/c/04-0-0-0", "Consolas-Y-Computadoras/c/04-036-1-0", "Electr%C3%B3nica/c/05-0-0-0", "Audio/c/03-029-0-0"]
 def hybris_listing(store, base):
     """Office Depot (SAP Hybris): las URLs del sitemap dan 404; se usan las páginas de categoría (48 por página)."""
@@ -575,27 +561,6 @@ def hybris_listing(store, base):
                 if it: out.append(it)
             if new == 0: break
     return out, f"páginas de categoría SAP Hybris (48/pág; {pages} páginas; el sitemap trae URLs viejas que dan 404)"
-
-def silvergames(store):
-    """Plataforma propia (no Shopify). /products.json daba 429; se leen las categorías del sitemap (HTML con precio) a 1 req/5 s."""
-    F.delay = 10.0
-    base = "https://silvergames.com.gt"
-    cats = [u for u in sitemap_urls(f"{base}/sitemap.xml") if "/categorias/" in u or u.rstrip("/").endswith("/catalogo")]
-    out, seen, nota = [], set(), ""
-    for i, c in enumerate(cats):
-        try: r = F.get(c)
-        except Blocked as e:
-            if not out: raise
-            nota = f"; cortado por 429 tras {i} de {len(cats)} páginas"; break
-        except Exception: continue
-        if r.status_code != 200: continue
-        for m in re.finditer(r'<li><a href="(/productos/[^"]+)">([^<]+)</a>\s*(?:&mdash;|—|-)\s*Q\s?([\d,]+(?:\.\d+)?)', r.text):
-            u = urljoin(base, m.group(1))
-            if u in seen: continue
-            seen.add(u)
-            it = item(store, html.unescape(m.group(2)), u, money(m.group(3)), image=card_photo(base, m.group()))
-            if it: out.append(it)
-    return out, f"categorías HTML del sitemap ({len(cats)} páginas, 1 req/10 s{nota})"
 
 WIZARD_CATS = ["laptops", "complementos-pc", "complementos-pc/tarjetas-de-video", "complementos-pc/fuentes-de-poder",
                "unidades-de-almacenamiento", "gaming", "accesorios/monitores", "accesorios/mouse", "accesorios/teclados", "audio/audifonos-audio", "accesorios/audifonos", "complementos-pc/memorias-ram", "reloj", "tablet", "celulares", "redes", "audio/bocinas", "accesorios/webcams"]
@@ -646,7 +611,8 @@ def techmania(store, base="https://www.techmaniagt.com"):
         price = money(min(pr)) if pr else None
         if i.get("st") != "ok" or not price: sin_precio += 1; continue
         full = f"{name} · {specs}" if specs else name
-        if cond and not re.match(r"^sellad", cond, re.I): full += f" ({'Open Box' if re.match(r'^open', cond, re.I) else cond})"
+        if cond:
+            full += f" ({'Open Box' if cond.lower() == 'open' else cond})"
         cat = "laptop" if i.get("cat") == "Laptops" else (categorize(f"{name} {specs}") or ("apple" if i.get("cat") == "Apple" else None))
         it = item(store, full, f"{base}/catalogo.html#p-{i.get('id')}", price, None, name.split()[0] if name else None,
                   i.get("id"), True, cat, image=[i.get(k) for k in ("image", "img", "photo", "images", "imageUrl")])
@@ -701,6 +667,8 @@ def featured(store, base, selector, title_css, price_css, image_css, path="/"):
 
 
 STORES = {
+ "CompuMayoristas": lambda s: woocommerce(s, "https://compumayoristas.com"),
+ "CompuMayoristas Xela": lambda s: woocommerce(s, "https://compumayoristasxela.com"),
  "DCI Tech":     lambda s: shopify(s, "https://shop.dcitech.com.gt"),
  "PCI Guatemala": lambda s: shopify(s, "https://pcigt.com"),
  "La Electrónica": lambda s: shopify(s, "https://laelectronica.com.gt"),
@@ -728,11 +696,9 @@ STORES = {
  "Intelaf":      lambda s: sitemap_jsonld(s, "https://www.intelaf.com/sitemap.xml",
                     lambda u: "/precios_stock_detallado/" in u and (re.match(INTELAF_PREFIX, u.rsplit("/", 1)[1].split("-")[0] or "") or re.match(r"reloj-(?!arg|lam)", u.rsplit("/", 1)[1])),   # reloj-* = smartwatches/bands (arg/lam son relojes de pared)
                     max_pages=650, refresh_hours=20),
-# DESACTIVADA 15-dic-2026 (bloquea siempre, pedido de Boss): "Kemik":        lambda s: itemlist_listing(s, "https://www.kemik.gt", "https://www.kemik.gt/sitemap-category.xml?page=1", KEMIK_CAT_RX),
  "Pacifiko":     lambda s: opencart_listing(s, "https://www.pacifiko.com"),
  "Spirit":       lambda s: spirit(s, "https://spiritcomputacion.com"),
  "Claro":        lambda s: claro(s, "https://www.claro.com.gt"),
-# DESACTIVADA 15-dic-2026 (bloquea siempre, pedido de Boss): "Curacao":      curacao,
  "Samsung":      lambda s: magento(s, "https://shop.samsung.com/latin/cac/gt", SAMSUNG_CATS, "/shop/{c}.html?product_list_limit=36&p={pg}"),
  "Tera":         lambda s: shopify(s, "https://www.tera.com.gt"),
  "Fons":         lambda s: shopify(s, "https://www.fons.gt"),
@@ -740,7 +706,6 @@ STORES = {
  "Macrosistemas": lambda s: woocommerce(s, "https://www.macrosistemas.com"),
  "DigitalPC":    lambda s: woocommerce(s, "https://digitalpc.com.gt"),
  "Office Depot": lambda s: hybris_listing(s, "https://www.officedepot.com.gt"),
-# DESACTIVADA 15-dic-2026 (bloquea siempre, pedido de Boss): "SilverGames":  silvergames,
  "Wizard":       lambda s: woo_html(s, "https://wizardcomputacion.com.gt", WIZARD_CATS),   # wizard-gt.com falla el TLS; la tienda vigente es wizardcomputacion.com.gt
  "Rech Gamer":   rech,
  "Techmania":    techmania,

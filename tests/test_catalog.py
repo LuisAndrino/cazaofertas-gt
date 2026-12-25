@@ -1,8 +1,10 @@
 """Pruebas locales del catálogo. No acceden a tiendas ni envían mensajes."""
 import unittest
+from unittest.mock import Mock, patch
 
 import notify_telegram as telegram
 from scraper import run, scraper as gt, scraper_us as us
+from scraper.gt_cats import categorize, detect_condition
 from scraper.images import card_photo, photo
 
 TS = "2026-12-25T21:38:00+00:00"
@@ -63,9 +65,100 @@ class CatalogTest(unittest.TestCase):
                     self.assertEqual(us.clasificar(title, 100)[0], cat)
                     self.assertEqual(run.out_category("", title), cat)
         self.assertEqual(run.out_category("audifonos", "Modelo X"), "audio")
-        for title in ["iPhone usado", "Refurbished laptop", "Galaxy S25 con plan", "Xbox gift card", "Repuesto tablet"]:
+        for title in ["Galaxy S25 con plan", "Xbox gift card", "Repuesto tablet"]:
             self.assertIsNone(gt.item("GT", title, URL, 100, cat="consolas"))
             self.assertIsNone(us.clasificar(title, 100)[0])
+
+    def test_conditions(self):
+        for condition, terms in {
+            "nuevo": ["", "nuevo", "Sellada"],
+            "refurbished": ["Refurbished", "RENEWED", "restored", "recertified", "reacondicionado",
+                            "renovada", "Open Box", "open-box", "OpenBox", "caja abierta",
+                            "factory reconditioned", "certified refurb"],
+            "usado": ["usado", "usadas", "Seminuevo", "semi nueva", "pre-owned", "preowned",
+                      "USED", "segunda mano", "exhibición", "Like New", "Grade A", "grado C"],
+        }.items():
+            for term in terms:
+                title = "Laptop Dell " + term
+                with self.subTest(title=title):
+                    self.assertEqual(detect_condition(title), condition)
+                    self.assertEqual(categorize(title), "laptops_mac")
+        for store in ("CompuMayoristas", "CompuMayoristas Xela"):
+            for term, expected in [("", "refurbished"), ("Nueva", "nuevo"), ("sellado", "nuevo"),
+                                   ("usado", "usado"), ("semi-nuevo", "usado")]:
+                self.assertEqual(detect_condition("Laptop " + term, store, URL), expected)
+
+    def test_cases(self):
+        for kind in ("OtterBox", "protective case", "phone case", "rugged case", "silicone case",
+                     "clear case", "MagSafe case", "leather case"):
+            self.assertIsNone(categorize("iPhone 16 " + kind, "celulares_tablets"), kind)
+        self.assertEqual(categorize("ATX tower case"), "componentes")
+
+    def test_gt_reference(self):
+        def deal(price, prior, compare=1000):
+            history = [[str(i), v] for i, v in enumerate([*prior, price])]
+            row = ["GT", "Laptop Renewed", "", price, compare, 1, TS, TS, history, "GTQ"]
+            return run.evaluate(URL, row, {}, run.parse_dt(TS))
+
+        for prior in ([], [1300]):
+            for price in (900, 500, 351):
+                result = deal(price, prior)
+                self.assertEqual(result["condition"], "refurbished")
+                self.assertEqual(result["ref_basis"], "precio anterior publicado")
+                self.assertEqual(result["ref_price"], 1000)
+            for price in (350, 100, 901, 1000, 1100):
+                self.assertIsNone(deal(price, prior))
+            self.assertIsNone(deal(800, prior, None))
+        result = deal(800, [900, 1000], 2000)
+        self.assertEqual(result["ref_basis"], "historial")
+        self.assertEqual(result["ref_price"], 950)
+        self.assertIsNone(deal(800, [820, 860], 1200))
+
+    @patch.object(gt, "F")
+    def test_techmania(self, fetch):
+        fetch.get.return_value.json.return_value = {"items": [
+            dict(id=i, name="Laptop Dell", price=[900], cat="Laptops", st="ok", cond=cond)
+            for i, cond in enumerate(["OpenBox caja original", "Refurbished", "Usada"])
+        ]}
+        items, _ = gt.techmania("Techmania")
+        self.assertIn("OpenBox caja original", items[0]["title"])
+        self.assertEqual([detect_condition(x["title"]) for x in items],
+                         ["refurbished", "refurbished", "usado"])
+
+    def test_claro_prices(self):
+        self.assertEqual(gt.claro_prices({"price": 800, "regularPrice": 900}), (800, 900))
+        self.assertEqual(gt.claro_prices({"price": 800, "listPrice": 950}), (800, 950))
+        self.assertEqual(gt.claro_prices({"price": 800}), (800, None))
+        self.assertEqual(gt.claro_prices({"price": 309, "representedProduct": {
+            "c_pre_listPrice": 5299, "c_pre_salePrice": 3999}}), (3999, 5299))
+
+    @patch.object(gt, "PACIFIKO_CATS", ["a", "b"])
+    @patch.object(gt, "confirm", side_effect=lambda store, items: (items, 0))
+    @patch.object(gt, "F")
+    def test_partial_listing(self, fetch, confirm):
+        page = Mock(status_code=200, text='<h4><a class="listing-product-link" href="/1">Laptop</a></h4>'
+                                        '<span class="price-new">Q800</span>')
+        fetch.get.side_effect = [gt.Blocked("403"), page, page]
+        items, note = gt.opencart_listing("GT", URL)
+        self.assertEqual(len(items), 1)
+        self.assertIn("a: 403", note)
+        fetch.get.side_effect = gt.Blocked("403")
+        with self.assertRaises(gt.Blocked):
+            gt.opencart_listing("GT", URL)
+
+    @patch.object(us, "get")
+    def test_ebay(self, get):
+        tile = """<div class="dne-itemtile"><a href="https://www.ebay.com/itm/1?tracking"></a>
+            <h3 class="dne-itemtile-title">Laptop Dell</h3><meta itemprop="priceCurrency" content="USD">
+            <span itemprop="price">$800</span><span class="itemtile-price-strikethrough">$1,000</span>
+            <div class="dne-itemtile-badge">eBay Refurbished</div></div>"""
+        get.return_value = (200, tile)
+        row, = us.src_ebay()[0]
+        self.assertEqual((row["precio"], row["ref"]), (800, 1000))
+        self.assertEqual(detect_condition(row["titulo"]), "refurbished")
+        for response in [(403, ""), (200, tile.replace("USD", "GTQ")), (200, "")]:
+            get.return_value = response
+            self.assertEqual(us.src_ebay()[:3], ([], 0, 1))
 
     def test_images(self):
         for value in ["data:image/png;base64,AB", "loading.gif", "1x1.png", "placeholder.jpg", "javascript:test"]:

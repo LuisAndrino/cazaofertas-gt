@@ -99,6 +99,9 @@ h1 em{font-style:normal;color:var(--ink-3)}
 /* ---------- Toolbar ---------- */
 .toolbar{position:sticky;top:0;z-index:20;background:var(--bg);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
 .tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--rule);margin:0 calc(-1*var(--pad));padding:0 var(--pad)}
+#conditions .lbl{align-self:center;margin-right:22px}
+.condition{display:inline-block;font:11px var(--mono);padding:2px 5px;border:1px solid var(--rule-strong);color:var(--ink-2);background:var(--surface)}
+.plate .condition{position:absolute;bottom:8px;left:10px;z-index:2}
 .tabs::-webkit-scrollbar{display:none}
 .tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:13px 0 11px;margin-right:22px;white-space:nowrap;font-family:var(--disp);font-weight:500;font-size:13.5px;letter-spacing:-.005em;color:var(--ink-2);display:inline-flex;gap:6px;align-items:baseline}
 .tab:hover{color:var(--ink)}
@@ -291,7 +294,7 @@ footer p{margin:0}
     <div>
       <div class="kicker"><span class="n mono">N.º 01</span><span class="lbl" id="edition">Edición —</span></div>
       <h1 id="h1">Índice de precios <em>de tecnología.</em></h1>
-      <p class="lede" id="lede">Ofertas verificadas contra el historial real de cada producto en tiendas de Guatemala y EE.&nbsp;UU.</p>
+      <p class="lede" id="lede">Ofertas verificadas con el historial de precios o el precio anterior publicado en tiendas de Guatemala y EE.&nbsp;UU.</p>
     </div>
     <div class="stats" id="stats" aria-live="polite"></div>
   </div>
@@ -307,6 +310,13 @@ footer p{margin:0}
       <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="GT">Guatemala <span class="n"></span></button>
       <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="US">Estados Unidos <span class="n"></span></button>
       <button type="button" role="tab" aria-controls="results" aria-selected="true" data-origin="">Todas <span class="n"></span></button>
+    </nav>
+    <nav class="tabs" id="conditions" role="tablist" aria-label="Condición">
+      <span class="lbl" aria-hidden="true">Condición</span>
+      <button class="tab" type="button" role="tab" aria-controls="results" data-condition="">Todas<span class="n"></span></button>
+      <button class="tab" type="button" role="tab" aria-controls="results" data-condition="nuevo">Nuevo<span class="n"></span></button>
+      <button class="tab" type="button" role="tab" aria-controls="results" data-condition="refurbished">Refurbished<span class="n"></span></button>
+      <button class="tab" type="button" role="tab" aria-controls="results" data-condition="usado">Usado<span class="n"></span></button>
     </nav>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Categorías"></nav>
     <div class="controls">
@@ -352,7 +362,7 @@ footer p{margin:0}
 <script>
 (function(){
   "use strict";
-  var state={cat:"",store:"",origin:"",q:"",sort:"disc",view:"grid",data:null};
+  var state={cat:"",store:"",origin:"",condition:"",q:"",sort:"disc",view:"grid",data:null};
   try{var v=localStorage.getItem("cz-view");if(v==="table"||v==="grid")state.view=v;}catch(e){}
   var $=function(id){return document.getElementById(id);};
 
@@ -443,9 +453,10 @@ footer p{margin:0}
     $("notice").hidden=false;
   }
 
-  function baseList(allRegions){
+  function baseList(allRegions,allConditions){
     var d=state.data;var q=state.q.toLowerCase();
     return ((d&&d.deals)||[]).filter(function(x){
+      if(!allConditions&&state.condition&&(x.condition||"nuevo")!==state.condition)return false;
       if(!allRegions&&state.origin&&x.region!==state.origin)return false;
       if(state.store&&x.store!==state.store)return false;
       if(q&&(x.title+" "+x.store+" "+(x.category_label||"")+" "+(x.targets||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;
@@ -453,6 +464,13 @@ footer p{margin:0}
   }
   function renderTabs(){
     var d=state.data;if(!d)return;
+    var eligible=baseList(false,true).filter(x=>!state.cat||x.category===state.cat);
+    $("conditions").querySelectorAll("button").forEach(function(b){
+      var key=b.dataset.condition, selected=key===state.condition;
+      b.setAttribute("aria-selected",String(selected));
+      b.tabIndex=selected?0:-1;
+      b.querySelector(".n").textContent=eligible.filter(x=>!key||(x.condition||"nuevo")===key).length;
+    });
     var all=baseList(true).filter(x=>!state.cat||x.category===state.cat);
     document.querySelectorAll("[data-origin]").forEach(function(b){
       var region=b.dataset.origin, selected=region===state.origin;
@@ -475,9 +493,14 @@ footer p{margin:0}
     $("store").innerHTML='<option value="">Todas las tiendas</option>'+stores.map(function(s){return '<option value="'+esc(s)+'"'+(state.store===s?" selected":"")+'>'+esc(s)+'</option>';}).join("");
   }
 
+  function conditionBadge(x){
+    var label=x.condition==="refurbished"?"Refurbished":x.condition==="usado"?"Usado":"";
+    return label?'<span class="condition">'+label+'</span>':"";
+  }
   function statusHtml(x){
     var out=[];
-    if(x.new_today)out.push('<span class="new">Nuevo</span>');
+    if(conditionBadge(x))out.push(conditionBadge(x));
+    if(x.new_today)out.push('<span class="new">Hoy</span>');
     if(dropped(x))out.push('<span class="drop">Bajó</span>');
     (x.targets||[]).forEach(function(t){out.push('<span class="tgt">'+esc(t)+'</span>');});
     return out.join(" · ");
@@ -492,8 +515,8 @@ footer p{margin:0}
 
   function card(x,i){
     var img=x.image||x.image_url||x.img||"";
-    var flags=(x.new_today?'<span class="flag new">Nuevo</span>':"")+(dropped(x)?'<span class="flag drop">Bajó</span>':"");
-    var plate='<div class="plate">'+
+    var flags=(x.new_today?'<span class="flag new">Hoy</span>':"")+(dropped(x)?'<span class="flag drop">Bajó</span>':"");
+    var plate='<div class="plate">'+conditionBadge(x)+
       (/^https:\/\//i.test(img)?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':"")+
       '<span class="idx-no">'+pad(i+1,3)+'</span><span class="flags">'+flags+'</span>'+
       '<i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i><i class="rule-b"></i>'+
@@ -552,7 +575,7 @@ footer p{margin:0}
     document.querySelectorAll("[data-view]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.view===state.view));});
   }
 
-  ["regions","tabs"].forEach(function(id){
+  ["regions","conditions","tabs"].forEach(function(id){
     var nav=$(id);
     nav.addEventListener("keydown",function(e){
       var buttons=Array.from(nav.querySelectorAll("button")), i=buttons.indexOf(e.target);
@@ -566,6 +589,7 @@ footer p{margin:0}
       var b=e.target.closest("button");
       if(!b)return;
       if(id==="regions"){state.origin=b.dataset.origin;renderStoreSelect();}
+      else if(id==="conditions")state.condition=b.dataset.condition;
       else state.cat=b.dataset.cat;
       render();
       nav.querySelector('[aria-selected="true"]').focus();

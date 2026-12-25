@@ -22,7 +22,8 @@ CSV = os.path.join(BASE, "ofertas_us.csv")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 (personal-deal-tracker)"
 DELAY = 2.0  # segundos entre requests al mismo sitio
 
-SLICK_QUERIES = ["ddr5", "ddr4 ram", "ddr5 memory kit", "32gb ddr5", "rtx 50", "radeon rx", "ryzen", "intel core ultra", "motherboard",
+SLICK_QUERIES = ["refurbished", "open box", "renewed", "ebay refurbished",
+    "ddr5", "ddr4 ram", "ddr5 memory kit", "32gb ddr5", "rtx 50", "radeon rx", "ryzen", "intel core ultra", "motherboard",
     "iphone", "galaxy s", "tablet", "monitor", "wifi router", "microSD", "soundbar", "nvme ssd", "power supply", "laptop", "macbook", "mac mini", "ps5", "xbox series", "nintendo switch",
     "steam deck", "rog ally", "legion go", "galaxy buds", "airpods", "sony wf-1000", "sony wh-1000",
     "bose", "freebuds", "moto buds", "sennheiser", "beats", "galaxy watch", "apple watch", "garmin",
@@ -282,7 +283,45 @@ def editorial(name, url):
     return out, 1, 1, []
 
 
-SOURCES = [("slickdeals", src_slickdeals), ("dealnews", src_dealnews), ("techbargains", src_techbargains),
+def src_ebay():
+    from bs4 import BeautifulSoup
+
+    try:
+        status, page = get("https://www.ebay.com/deals/tech")
+    except requests.RequestException as exc:
+        return [], 0, 1, [str(exc)]
+    if status != 200:
+        return [], 0, 1, [f"HTTP {status}"]
+
+    def dollars(node):
+        match = node and re.fullmatch(r"(?:US\s*)?" + PRICE, node.get_text(strip=True))
+        return float(match[1].replace(",", "")) if match else None
+
+    out = []
+    for tile in BeautifulSoup(page, "html.parser").select(".dne-itemtile"):
+        currency = tile.select_one('[itemprop="priceCurrency"]')
+        if currency and currency.get("content") != "USD":
+            continue
+        link = tile.select_one('a[href^="https://www.ebay.com/itm/"]')
+        name = tile.select_one(".dne-itemtile-title")
+        price = dollars(tile.select_one('[itemprop="price"]'))
+        if not link or not name or not price:
+            continue
+        title = name.get_text(" ", strip=True)
+        badge = tile.select_one(".dne-itemtile-badge")
+        if badge and re.search(r"refurb|open[ -]?box|renewed|\bused\b", badge.get_text(), re.I):
+            title += " · " + badge.get_text(" ", strip=True)
+        ref = dollars(tile.select_one(".itemtile-price-strikethrough"))
+        img = tile.select_one("img")
+        out.append(dict(fuente="ebay", tienda="eBay", titulo=title, precio=price,
+                        ref=ref if ref and ref > price else None, url=link["href"].split("?")[0],
+                        image=(img.get("data-src") or img.get("src")) if img else None))
+    if not out:
+        return [], 0, 1, ["Sin productos legibles en USD"]
+    return out, 1, 1, []
+
+
+SOURCES = [("eBay Tech Deals", src_ebay), ("slickdeals", src_slickdeals), ("dealnews", src_dealnews), ("techbargains", src_techbargains),
            ("camelcamelcamel", src_camel), ("bensbargains", src_bens)]
 
 SOURCES.extend((name, lambda n=name, u=url: editorial(n, u)) for name, url in EDITORIAL_FEEDS.items())

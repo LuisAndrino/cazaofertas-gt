@@ -50,8 +50,8 @@ LEGACY = {
 JUNK = re.compile(
     r"\b(?:sofa|sillon|portavasos|procesador de alimentos|food processor|backpack|laptop bag|sleeve|dock|"
     r"strike ?pack|precision rings|adventure pack|carrying case|all-in-one case|almohadillas)\b|"
-    r"refurb|renewed|restored|recertifi|reacondicion|renovad|semi[ -]?nuev|open[ -]?box|pre-?owned|caja abierta|exhibicion|"
-    r"\b(used|usad[oa]s?|like new|grade [abc]|plans?|planes|cuotas?|pospago|postpago|al mes|mensual|recarga|gift ?cards?|tarjeta de regalo|"
+    r"\botterbox\b|\b(?:protective|phone|rugged|silicone|clear|magsafe|leather) case\b|"
+    r"\b(plans?|planes|cuotas?|pospago|postpago|al mes|mensual|recarga|gift ?cards?|tarjeta de regalo|"
     r"repuestos?|replacement|suscripcion|subscription|membresia|winfun|juguete|mochilas?|fundas?|maletin|carcasa|"
     r"estuche(?! de carga)|cover|screen protector|protector|mica|cargador|charger|adaptador|adapter|soporte|correa|strap|watch band|titanium band|earpads?|toner|tinta)\b|"
     r"^(?:cables?|base para|vidrio templado|bateria para|porta laptop)\b|\bcase (?:para|for|iphone|galaxy)|\b(?:iphone|phone|tablet|ipad|laptop) case\b"
@@ -94,8 +94,23 @@ RULES = [
 RULES = [(cat, re.compile(rx)) for cat, rx in RULES]
 
 
+def _fold(text):
+    return unicodedata.normalize("NFKD", html.unescape(text or "").lower()).encode("ascii", "ignore").decode().strip()
+
+
+def detect_condition(title: str, store: str = "", url: str = "") -> str:
+    t = _fold(title)
+    if re.search(r"refurb|renewed|restored|recertif|reacondicion|renovad|open[ -]?box|caja abierta|factory reconditioned", t):
+        return "refurbished"
+    if re.search(r"\b(used|usad[oa]s?|pre-?owned|semi[ -]?nuev[oa]s?|segunda mano|exhibicion|like new|grade [abc]|grado [abc])\b", t):
+        return "usado"
+    if _fold(store) in ("compumayoristas", "compumayoristas xela") and not re.search(r"\b(?:nuev|sellad)[oa]s?\b", t):
+        return "refurbished"
+    return "nuevo"
+
+
 def categorize(text, fallback=None):
-    t = unicodedata.normalize("NFKD", html.unescape(text or "").lower()).encode("ascii", "ignore").decode().strip()
+    t = _fold(text)
     if not t or JUNK.search(t):
         return None
     main = re.split(r"\b(?:para|for|compatible (?:con|with))\b", t)[0]

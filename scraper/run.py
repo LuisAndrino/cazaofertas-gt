@@ -26,7 +26,7 @@ from datetime import datetime, timedelta, timezone, date
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from gt_cats import CATEGORIES, categorize
+from gt_cats import CATEGORIES, categorize, detect_condition
 from images import photo, card_photo
 
 if __package__:
@@ -39,7 +39,7 @@ WORK_DB = os.path.join(ROOT, "data", ".work.db")
 DEALS_PATH = os.path.join(ROOT, "docs", "data", "deals.json")
 GT_TZ = timezone(timedelta(hours=-6))
 
-EXCLUDED_STORES = re.compile(r"cura[cç]ao|kemik|silver\s*games|micro\s*center|facebook|marketplace", re.I)
+EXCLUDED_STORES = re.compile(r"micro\s*center|facebook|marketplace", re.I)
 
 MIN_DROP_PCT = 10.0
 MIN_PRIOR = 2
@@ -175,7 +175,7 @@ def run_gt(hist: dict, only: list[str] | None, ts: str) -> list[dict]:
 
 # ---------------------------------------------------------------- EE.UU.
 def run_us(hist: dict, ts: str) -> tuple[list[dict], dict]:
-    """Fuentes RSS públicas de ofertas de EE.UU. Devuelve estados y metadatos por URL (precio de referencia publicado, tienda real)."""
+    """Fuentes públicas de ofertas de EE.UU. Devuelve estados y metadatos por URL (precio de referencia publicado, tienda real)."""
     import scraper_us as us
     statuses, meta = [], {}
     for name, fn in us.SOURCES:
@@ -212,15 +212,19 @@ def run_us(hist: dict, ts: str) -> tuple[list[dict], dict]:
             record(hist, url, label, title, cat, price, r.get("ref"), None, "USD", ts, r.get("image"))
             meta[url] = {"ref": r.get("ref"), "source": name}
         state = "ok" if ok == total and total else ("parcial" if ok else "error")
-        prev = hist["stores"].get("US " + name, {})
-        statuses.append({"name": f"{name} (RSS EE.UU.)", "region": "US", "status": state, "products": kept,
-                         "detail": f"feeds {ok}/{total}" + (f"; {'; '.join(err)[:150]}" if err else ""),
+        source = f"{name} (EE.UU.)" if name == "eBay Tech Deals" else f"{name} (RSS EE.UU.)"
+        prev = hist["stores"].get(source, {})
+        statuses.append({"name": source, "region": "US", "status": state, "products": kept,
+                         "detail": f"fuentes {ok}/{total}" + (f"; {'; '.join(err)[:150]}" if err else ""),
                          "seconds": round(time.time() - t0), "last_ok": ts if state != "error" else prev.get("last_ok")})
-        print(f"== US {name}: {state} feeds {ok}/{total} | {kept} en categoría | {time.time()-t0:.0f}s", flush=True)
+        print(f"== US {name}: {state} fuentes {ok}/{total} | {kept} en categoría | {time.time()-t0:.0f}s", flush=True)
     return statuses, meta
 
 
 AMZ_QUERIES = [
+    ("amazon renewed laptop", "laptop"),
+    ("amazon renewed headphones", "headphones"),
+    ("refurbished gaming monitor", "monitor"),
     ("macbook neo", "macbook neo"),
     ("mac mini", "mac mini"),
     ("rtx 5070", "rtx 5070"),
@@ -387,11 +391,13 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     if len(prior) >= MIN_PRIOR:
         ref = statistics.median(prior)
         basis = "historial"
-    m = meta.get(url) or {}
-    pub_ref = m.get("ref") or (compare if currency == "USD" else None)
-    if ref is None and currency == "USD" and pub_ref and pub_ref > price:
-        ref = float(pub_ref)
-        basis = "precio anterior publicado"
+    else:
+        published = compare
+        if currency == "USD":
+            published = (meta.get(url) or {}).get("ref") or compare
+        if published and published > price:
+            ref = float(published)
+            basis = "precio anterior publicado"
     targets = targets_for(title or "", float(price), currency)
     drop = 0.0
     if ref and ref > 0:
@@ -401,7 +407,10 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     if recurring:
         return None
     possible_error = False
-    if drop >= CRASH_DROP_PCT or (drop >= ERROR_DROP_PCT and not any(abs(x - price) / max(price, 1) <= 0.02 for x in prior)):
+    if currency == "GTQ" and basis == "precio anterior publicado":
+        if not MIN_DROP_PCT <= drop < 65:
+            return None
+    elif drop >= CRASH_DROP_PCT or (drop >= ERROR_DROP_PCT and not any(abs(x - price) / max(price, 1) <= 0.02 for x in prior)):
         possible_error = True
     is_drop = ref is not None and drop >= MIN_DROP_PCT and not possible_error
     # objetivos: solo si hay una razón de precio (bajada real, o umbral RTX 5070 < US$800)
@@ -412,10 +421,12 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     first_dt = parse_dt(first)
     new_today = bool(prior) and prior[-1] > price and last_dt is not None and (now - last_dt) < timedelta(hours=NEW_HOURS) and \
         len(hist) >= 2 and hist[-1][0] == (last_dt.astimezone(GT_TZ).date().isoformat() if last_dt else "")
+    store_clean = store.removeprefix("US: ")
     return {
         "id": url,
+        "condition": detect_condition(title, store_clean, url),
         "title": clean_title(title),
-        "store": store[4:] if store.startswith("US: ") else store,
+        "store": store_clean,
         "region": "US" if currency == "USD" else "GT",
         "category": cat,
         "category_label": CAT_LABEL[cat],
@@ -468,9 +479,9 @@ def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) ->
         "stores_failed": failed,
         "categories": [{"id": c, "label": l} for c, l in CATEGORIES],
         "rules": {
-            "deal": "Precio actual al menos 10% bajo la mediana del historial propio del producto (mín. 2 precios anteriores). EE.UU. sin historial: precio anterior publicado en la oferta.",
+            "deal": "Precio actual al menos 10% bajo la mediana del historial propio del producto (mín. 2 precios anteriores). Con menos de 2 precios anteriores se usa el precio anterior publicado en ambas regiones (en Guatemala, descuento menor al 65%).",
             "excluded_stores": ["Facebook Marketplace", "Micro Center"],
-            "excluded": ["usados y reacondicionados", "planes", "tarjetas de regalo", "repuestos"],
+            "excluded": ["planes", "tarjetas de regalo", "repuestos"],
         },
         "deals": deals,
     }
