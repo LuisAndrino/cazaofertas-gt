@@ -1,274 +1,443 @@
 {
- "generated_at": "2026-12-25T15:38:17-06:00",
- "generated_at_gt": "25/12/2026 15:38 GT",
- "total_deals": 348,
+ "generated_at": "2026-12-25T16:37:56-06:00",
+ "generated_at_gt": "25/12/2026 16:37 GT",
+ "total_deals": 390,
  "biggest_discount": {
-  "pct": 48.8,
-  "title": "Sony ULT WEAR Over-Ear Noise Canceling Wireless Headphones",
+  "pct": 71.4,
+  "title": "Newmen GM611 Mechanical Keyboard,LEDBacklit Wired Gaming Keyboard RedSwitch",
   "store": "Amazon"
  },
  "stores": [
   {
+   "name": "DCI Tech",
+   "region": "GT",
+   "status": "ok",
+   "products": 4115,
+   "detail": "Shopify /products.json",
+   "seconds": 52,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "PCI Guatemala",
+   "region": "GT",
+   "status": "ok",
+   "products": 32,
+   "detail": "Shopify /products.json",
+   "seconds": 2,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "La Electrónica",
+   "region": "GT",
+   "status": "ok",
+   "products": 113,
+   "detail": "Shopify /products.json",
+   "seconds": 22,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Tiendas TS",
+   "region": "GT",
+   "status": "ok",
+   "products": 128,
+   "detail": "WooCommerce Store API (/wp-json/wc/store/v1/products)",
+   "seconds": 28,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Romiplus",
+   "region": "GT",
+   "status": "ok",
+   "products": 242,
+   "detail": "Odoo, catálogo público en GTQ",
+   "seconds": 16,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Todotek",
+   "region": "GT",
+   "status": "ok",
+   "products": 117,
+   "detail": "Odoo, catálogo público en GTQ",
+   "seconds": 15,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "IMEQMO",
+   "region": "GT",
+   "status": "ok",
+   "products": 491,
+   "detail": "Odoo, catálogo público en GTQ",
+   "seconds": 193,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Nexotech GT",
+   "region": "GT",
+   "status": "ok",
+   "products": 12,
+   "detail": "Productos destacados de portada en GTQ",
+   "seconds": 2,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Mercado Tecnológico",
+   "region": "GT",
+   "status": "ok",
+   "products": 2,
+   "detail": "Productos destacados de portada en GTQ",
+   "seconds": 2,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Izzy",
+   "region": "GT",
+   "status": "ok",
+   "products": 11,
+   "detail": "Productos destacados de portada en GTQ",
+   "seconds": 2,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Siman GT",
+   "region": "GT",
+   "status": "ok",
+   "products": 336,
+   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 0 categorías completas = 0 fichas + 49 búsquedas)",
+   "seconds": 56,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Cemaco",
+   "region": "GT",
+   "status": "ok",
+   "products": 829,
+   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 0 categorías completas = 0 fichas + 49 búsquedas)",
+   "seconds": 90,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Steren GT",
+   "region": "GT",
+   "status": "ok",
+   "products": 167,
+   "detail": "páginas de categoría Magento (HTML)",
+   "seconds": 21,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
    "name": "Click",
    "region": "GT",
    "status": "ok",
-   "products": 691,
+   "products": 1056,
    "detail": "Shopify /products.json",
    "seconds": 8,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "iShop",
    "region": "GT",
    "status": "ok",
-   "products": 598,
+   "products": 711,
    "detail": "Shopify /products.json",
-   "seconds": 8,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 9,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Tienda Xiaomi",
    "region": "GT",
    "status": "ok",
-   "products": 21,
+   "products": 94,
    "detail": "Shopify /products.json",
-   "seconds": 1,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 2,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Walmart",
    "region": "GT",
    "status": "ok",
-   "products": 318,
-   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 4 categorías completas = 1002 fichas + 39 búsquedas)",
-   "seconds": 72,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 912,
+   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 9 categorías completas = 2029 fichas + 49 búsquedas)",
+   "seconds": 124,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Maxi Despensa",
    "region": "GT",
    "status": "ok",
-   "products": 116,
-   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 4 categorías completas = 251 fichas + 39 búsquedas)",
-   "seconds": 48,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 285,
+   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 9 categorías completas = 492 fichas + 49 búsquedas)",
+   "seconds": 73,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Elektra",
    "region": "GT",
    "status": "ok",
-   "products": 108,
-   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 5 categorías completas = 247 fichas + 39 búsquedas)",
-   "seconds": 47,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 307,
+   "detail": "VTEX API pública de catálogo (/api/catalog_system/pub; 7 categorías completas = 356 fichas + 49 búsquedas)",
+   "seconds": 63,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Max",
    "region": "GT",
    "status": "ok",
-   "products": 108,
-   "detail": "subcategorías Next.js (__NEXT_DATA__; 37 subcategorías, 1a pág c/u: robots.txt prohíbe '?page')",
-   "seconds": 67,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 343,
+   "detail": "subcategorías Next.js (__NEXT_DATA__; 78 subcategorías, 1a pág c/u: robots.txt prohíbe '?page')",
+   "seconds": 127,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Tecnofacil",
    "region": "GT",
    "status": "ok",
-   "products": 42,
-   "detail": "subcategorías Next.js (__NEXT_DATA__; 26 subcategorías, 1a pág c/u: robots.txt prohíbe '?page')",
-   "seconds": 27,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 159,
+   "detail": "subcategorías Next.js (__NEXT_DATA__; 60 subcategorías, 1a pág c/u: robots.txt prohíbe '?page')",
+   "seconds": 116,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Intelaf",
    "region": "GT",
    "status": "ok",
-   "products": 288,
-   "detail": "sitemap + JSON-LD incremental (1017 URLs tech; leídas 367: 0 cambiadas, 0 nuevas, 367 vencidas >20h; tope 650)",
-   "seconds": 369,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 543,
+   "detail": "sitemap + JSON-LD incremental (1819 URLs tech; leídas 650: 0 cambiadas, 724 nuevas, 78 vencidas >20h; tope 650)",
+   "seconds": 652,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Pacifiko",
    "region": "GT",
-   "status": "ok",
-   "products": 10288,
-   "detail": "páginas de categoría OpenCart (precios en lote, 100/pág; 9 fichas abiertas para confirmar)",
-   "seconds": 256,
+   "status": "bloqueada",
+   "products": 0,
+   "detail": "HTTP 403 / anti-bot en https://www.pacifiko.com/celulares-y-smartphones-desbloqueados?limit=100&page=1",
+   "seconds": 1,
    "last_ok": "2026-12-25T15:38:17-06:00"
   },
   {
    "name": "Spirit",
    "region": "GT",
-   "status": "error",
-   "products": 0,
-   "detail": "0 productos (posible cambio de la tienda)",
-   "seconds": 14,
-   "last_ok": "2026-12-25T14:46:20-06:00"
+   "status": "ok",
+   "products": 816,
+   "detail": "páginas de categoría VirtueMart (HTML; sin sitemap ni API)",
+   "seconds": 59,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Claro",
    "region": "GT",
    "status": "ok",
-   "products": 50,
-   "detail": "categorías Salesforce Commerce (JSON embebido, ?offset de 12 en 12; 9 páginas)",
-   "seconds": 9,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 121,
+   "detail": "categorías Salesforce Commerce (JSON embebido, ?offset de 12 en 12; 15 páginas)",
+   "seconds": 17,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Samsung",
    "region": "GT",
    "status": "ok",
-   "products": 14,
+   "products": 66,
    "detail": "páginas de categoría Magento (HTML)",
-   "seconds": 5,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 12,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Tera",
    "region": "GT",
    "status": "ok",
-   "products": 3396,
+   "products": 5587,
    "detail": "Shopify /products.json",
-   "seconds": 59,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 61,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Fons",
    "region": "GT",
    "status": "ok",
-   "products": 30,
+   "products": 412,
    "detail": "Shopify /products.json",
-   "seconds": 3,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 4,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "XD Videogames",
    "region": "GT",
-   "status": "error",
-   "products": 0,
-   "detail": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "seconds": 0,
-   "last_ok": "2026-12-25T14:46:20-06:00"
+   "status": "ok",
+   "products": 57,
+   "detail": "WooCommerce Store API (/wp-json/wc/store/v1/products)",
+   "seconds": 26,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Macrosistemas",
    "region": "GT",
    "status": "ok",
-   "products": 262,
+   "products": 415,
    "detail": "WooCommerce Store API (/wp-json/wc/store/v1/products)",
-   "seconds": 13,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 15,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "DigitalPC",
    "region": "GT",
-   "status": "error",
-   "products": 0,
-   "detail": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "seconds": 0,
-   "last_ok": "2026-12-25T14:46:20-06:00"
+   "status": "ok",
+   "products": 212,
+   "detail": "WooCommerce Store API (/wp-json/wc/store/v1/products)",
+   "seconds": 7,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Office Depot",
    "region": "GT",
    "status": "ok",
-   "products": 156,
+   "products": 305,
    "detail": "páginas de categoría SAP Hybris (48/pág; 18 páginas; el sitemap trae URLs viejas que dan 404)",
-   "seconds": 17,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 18,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Wizard",
    "region": "GT",
-   "status": "ok",
-   "products": 12,
+   "status": "parcial",
+   "products": 11,
    "detail": "WooCommerce HTML de categorías (1 páginas, 1 req/8 s; la Store API responde 429; cortado por 429 tras 1 páginas)",
-   "seconds": 92,
+   "seconds": 107,
    "last_ok": "2026-12-25T15:38:17-06:00"
   },
   {
    "name": "Rech Gamer",
    "region": "GT",
-   "status": "error",
-   "products": 0,
-   "detail": "ModuleNotFoundError: No module named 'bs4'",
-   "seconds": 0,
-   "last_ok": "2026-12-25T14:46:20-06:00"
+   "status": "ok",
+   "products": 74,
+   "detail": "HTML propio con BeautifulSoup (portada + 6 categorías)",
+   "seconds": 9,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Techmania",
    "region": "GT",
    "status": "ok",
-   "products": 27,
+   "products": 12,
    "detail": "JSON /data.json del catálogo (actualizado 2026-12-25T12:00; 15 'en camino' sin precio omitidos)",
-   "seconds": 0,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "seconds": 1,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "slickdeals (RSS EE.UU.)",
    "region": "US",
    "status": "ok",
-   "products": 166,
-   "detail": "feeds 39/39",
-   "seconds": 77,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "products": 372,
+   "detail": "feeds 46/46",
+   "seconds": 91,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "dealnews (RSS EE.UU.)",
    "region": "US",
    "status": "ok",
-   "products": 18,
+   "products": 31,
    "detail": "feeds 3/3",
    "seconds": 5,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "techbargains (RSS EE.UU.)",
    "region": "US",
    "status": "ok",
-   "products": 30,
+   "products": 111,
    "detail": "feeds 1/1",
    "seconds": 0,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "camelcamelcamel (RSS EE.UU.)",
    "region": "US",
-   "status": "ok",
-   "products": 4,
-   "detail": "feeds 3/3",
+   "status": "error",
+   "products": 0,
+   "detail": "feeds 0/3; https://camelcamelcamel.com/top_drops/feed?bn=electronics: HTTP 403; https://camelcamelcamel.com/top_drops/feed?bn=pc: HTTP 403; https://camelcamelcam",
    "seconds": 4,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "last_ok": null
   },
   {
    "name": "bensbargains (RSS EE.UU.)",
    "region": "US",
    "status": "ok",
-   "products": 9,
+   "products": 15,
    "detail": "feeds 2/2",
    "seconds": 2,
-   "last_ok": "2026-12-25T15:38:17-06:00"
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Tom's Guide (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 1,
+   "detail": "feeds 1/1",
+   "seconds": 1,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "9to5Google (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 1,
+   "detail": "feeds 1/1",
+   "seconds": 0,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "9to5Toys (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 2,
+   "detail": "feeds 1/1",
+   "seconds": 0,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "TechRadar (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 5,
+   "detail": "feeds 1/1",
+   "seconds": 0,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Tom's Hardware (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 1,
+   "detail": "feeds 1/1",
+   "seconds": 0,
+   "last_ok": "2026-12-25T16:37:56-06:00"
+  },
+  {
+   "name": "Android Authority (RSS EE.UU.)",
+   "region": "US",
+   "status": "ok",
+   "products": 5,
+   "detail": "feeds 1/1",
+   "seconds": 0,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   },
   {
    "name": "Amazon US (búsqueda)",
    "region": "US",
-   "status": "error",
-   "products": 0,
-   "detail": "búsquedas 0/7; macbook neo: HTTP 503 / captcha; mac mini: HTTP 503 / captcha; rtx 5070: HTTP 503 / captcha; rtx 5070 ti: HTTP 503 / captcha; english mechanical gamin",
-   "seconds": 21,
-   "last_ok": null
+   "status": "ok",
+   "products": 102,
+   "detail": "búsquedas 7/7",
+   "seconds": 23,
+   "last_ok": "2026-12-25T16:37:56-06:00"
   }
  ],
- "stores_checked": 28,
- "stores_ok": 23,
+ "stores_checked": 47,
+ "stores_ok": 44,
  "stores_failed": [
-  "Spirit",
-  "XD Videogames",
-  "DigitalPC",
-  "Rech Gamer",
-  "Amazon US (búsqueda)"
+  "Pacifiko",
+  "Wizard",
+  "camelcamelcamel (RSS EE.UU.)"
  ],
  "categories": [
   {
@@ -331,6 +500,30 @@
  },
  "deals": [
   {
+   "id": "https://www.amazon.com/dp/B0F1ZW5BGT",
+   "title": "Newmen GM611 Mechanical Keyboard,LEDBacklit Wired Gaming Keyboard RedSwitch",
+   "store": "Amazon",
+   "region": "US",
+   "category": "perifericos",
+   "category_label": "Periféricos",
+   "price": 19.99,
+   "currency": "USD",
+   "ref_price": 69.99,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 71.4,
+   "savings": 50.0,
+   "url": "https://www.amazon.com/dp/B0F1ZW5BGT",
+   "targets": [
+    "Teclado mecánico gaming"
+   ],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://m.media-amazon.com/images/I/71yEm1QmYeL._AC_UY218_.jpg"
+  },
+  {
    "id": "https://www.dealnews.com/products/Sony-Electronics/Sony-ULT-WEAR-Over-Ear-Noise-Canceling-Wireless-Headphones/576320.html",
    "title": "Sony ULT WEAR Over-Ear Noise Canceling Wireless Headphones",
    "store": "Amazon",
@@ -348,9 +541,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798209661-610db8cwm7l.jpg?h=1024&w=1024"
+   "image": "https://d.dlnws.com/64599/1798209661-610db8cwm7l.jpg?h=250&w=250"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lenovo-16-business-laptop-24gb-ram-1tb-ssd-intel-8-core-i5-13420h-copilot-ai-office-365-wifi-6-bluetooth-5-2-type-c-windows-11-home-perfect-for-work-study-productivity-set-name-24gb-ddr5-ram-1tb-pcie-ssd&pid=OGRlMDU2Zm",
@@ -392,9 +585,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798139158-51eg3ed_jzl.jpg?h=1024&w=1024"
+   "image": "https://d.dlnws.com/64599/1798139158-51eg3ed_jzl.jpg?h=250&w=250"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/asus-rog-strix-geforce-rtx-4060-oc-edition-gaming-graphics-card-pcie-4-0-8gb-gddr6-dlss-3-hdmi-2-1a-displayport-1-4a-axial-tech-fan-design-aura-sync-0db-technology-3-year-warranty-nombre-de-estilo-rog-strix-tamano-rtx4060-oc&pid=ZjY0OTY3ND",
@@ -417,6 +610,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 10,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0C7FNSHMQ.jpg"
+  },
+  {
+   "id": "https://9to5toys.com/2026/12/22/samsung-27-inch-5k-dual-mode-odyssey-g8-gaming-monitor-nearly-50-off/",
+   "title": "Samsung’s 27-inch 5K dual-mode Odyssey G8 gaming monitor is nearly 50% off at $500 (Save $450)",
+   "store": "9to5Toys",
+   "region": "US",
+   "category": "monitores",
+   "category_label": "Monitores",
+   "price": 500.0,
+   "currency": "USD",
+   "ref_price": 950.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 47.4,
+   "savings": 450.0,
+   "url": "https://9to5toys.com/2026/12/22/samsung-27-inch-5k-dual-mode-odyssey-g8-gaming-monitor-nearly-50-off/",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/08/Samsung-Odyssey-G80SH-monitor-G80HF.jpg?quality=82&strip=all&w=1600"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lenovo-2027-15-6-fhd-business-laptop-intel-processor-32gb-ram-1tb-ssd-office-365-copilot-ai-wifi-6-portable-design-numeric-keypad-smooth-multitasking-long-battery-life-usb-c-windows-11-tamano-de-ram-32-gb-tamanodeldiscoduro-1-tb&pid=YmMyYzE2Zj",
@@ -458,9 +673,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": null
+   "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23033376.thumb"
+  },
+  {
+   "id": "https://www.dealnews.com/Otter-Box-Commuter-Series-iPhone-16-Pro-Max-Case-for-27-free-shipping-w-Prime/22537839.html",
+   "title": "OtterBox Commuter Series iPhone 16 Pro Max Case",
+   "store": "Amazon",
+   "region": "US",
+   "category": "celulares_tablets",
+   "category_label": "Celulares y Tablets",
+   "price": 27.0,
+   "currency": "USD",
+   "ref_price": 50.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 46.0,
+   "savings": 23.0,
+   "url": "https://www.dealnews.com/Otter-Box-Commuter-Series-iPhone-16-Pro-Max-Case-for-27-free-shipping-w-Prime/22537839.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798216052-product-trimmed.jpg?h=250&w=144"
   },
   {
    "id": "https://www.dealnews.com/products/Sony-Electronics/Sony-Wireless-Noise-Cancelling-Over-Ear-Headphones/576319.html",
@@ -480,9 +717,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798209543-product-trimmed.jpg?h=1024&w=712"
+   "image": "https://d.dlnws.com/64599/1798209543-product-trimmed.jpg?h=250&w=174"
   },
   {
    "id": "https://www.dealnews.com/Steel-Series-Aerox-3-Wireless-Gaming-Mouse-for-55-free-shipping-w-Prime/22537748.html",
@@ -502,9 +739,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798209857-58d1ab2c-5260-425f-b4c7-b97ae2cd5456.png?h=441&w=588"
+   "image": "https://d.dlnws.com/64599/1798209857-58d1ab2c-5260-425f-b4c7-b97ae2cd5456.png?h=188&w=250"
   },
   {
    "id": "https://www.tera.com.gt/products/intel-core-i7-12700k-3-6-ghz-12-nucleos-20-hilos-25-mb-cache-lga1700-socket-caja-sin-refrigerante",
@@ -524,9 +761,31 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 27,
-   "image": "https://www.tera.com.gt/cdn/shop/files/0630QZCHW91ZCSY36HCSMEZB1R.jpg?v=1780083390&width=1920"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/0630QZCHW91ZCSY36HCSMEZB1R.jpg?v=1780083390"
+  },
+  {
+   "id": "https://slickdeals.net/f/20558439-bose-soundlink-home-bluetooth-speaker-light-silver-99-99-free-shipping-costco-com",
+   "title": "Bose SoundLink Home Bluetooth Speaker, Light Silver $99.99 free shipping Costco.com",
+   "store": "slickdeals",
+   "region": "US",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 99.99,
+   "currency": "USD",
+   "ref_price": 179.99,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 44.4,
+   "savings": 80.0,
+   "url": "https://slickdeals.net/f/20558439-bose-soundlink-home-bluetooth-speaker-light-silver-99-99-free-shipping-costco-com",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22999818.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lenovo-ideapad-slim-3-15-3-touchscreen-laptop-amd-ryzen-7-8840hs-16gb-ddr5-ram-512gb-pcie-ssd-radeon-780m-graphics-wuxga-ips-display-backlit-numeric-keyboard-windows-11&pid=MGRkNmQ1NT",
@@ -634,9 +893,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1795782663-draftworks_img_c0inj5nvgsrpccmndib.jpeg?h=500&w=500"
+   "image": "https://d.dlnws.com/64599/1798221448-product-trimmed.jpg?h=250&w=201"
   },
   {
    "id": "https://www.dealnews.com/Portable-USB-DAC-Headphone-Amplifier-for-101-free-shipping/22537721.html",
@@ -656,9 +915,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798208209-61be_vurpkl.jpg?h=1024&w=1024"
+   "image": "https://d.dlnws.com/64599/1798208209-61be_vurpkl.jpg?h=250&w=250"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/mchose-x9-wireless-gaming-headset-for-pc-ps5-ps4-2-4ghz-usb-bluetooth-7-1-surround-sound-53mm-driver-low-latency-noise-cancelling-mic-multi-platform-compatibility-rgb-headphones-color-black&pid=NzczYWYzZj",
@@ -722,9 +981,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1796298046-product-trimmed.jpg?h=368&w=397"
+   "image": "https://d.dlnws.com/64599/1796298046-product-trimmed.jpg?h=232&w=250"
+  },
+  {
+   "id": "https://slickdeals.net/f/20563497-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-charging-c660-kit-97-33-w-prime",
+   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar Charging, C660 KIT $97.33 w/ Prime",
+   "store": "Amazon",
+   "region": "US",
+   "category": "otros",
+   "category_label": "Cámaras y Otros",
+   "price": 97.33,
+   "currency": "USD",
+   "ref_price": 169.99,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 42.7,
+   "savings": 72.66,
+   "url": "https://slickdeals.net/f/20563497-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-charging-c660-kit-97-33-w-prime",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/23011137.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/jabra-elite-7-active-true-wireless-bluetooth-sports-earbuds-shake-grip-for-secure-in-ear-fit-ultimate-workout-earbuds-adjustable-active-noise-cancellation-fast-charging-navy&pid=M2Y1MDlkMT",
@@ -766,9 +1047,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1764603315-sony-wireless-in-ear-headphones-hz96.jpeg?h=1024&w=1024"
+   "image": "https://d.dlnws.com/64599/1764603315-sony-wireless-in-ear-headphones-hz96.jpeg?h=250&w=250"
+  },
+  {
+   "id": "https://www.dealnews.com/Amazon-Alexa-Photo-Frame-10-1-Digital-Picture-Frame-for-115-free-shipping/22537929.html",
+   "title": "Amazon Alexa Photo Frame 10.1\" Digital Picture Frame",
+   "store": "Amazon",
+   "region": "US",
+   "category": "redes",
+   "category_label": "Redes y Smart Home",
+   "price": 115.0,
+   "currency": "USD",
+   "ref_price": 200.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 42.5,
+   "savings": 85.0,
+   "url": "https://www.dealnews.com/Amazon-Alexa-Photo-Frame-10-1-Digital-Picture-Frame-for-115-free-shipping/22537929.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798220049-product-trimmed.jpg?h=184&w=250"
   },
   {
    "id": "https://www.tera.com.gt/products/jbl-headphones-tune-buds-2-h-tws-turquoise",
@@ -788,9 +1091,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://www.tera.com.gt/cdn/shop/files/mm151jbl65_00001_20251217083403217_4882.webp?v=1780090716&width=1920"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/mm151jbl65_00001_20251217083403217_4882.webp?v=1780090716"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lenovo-yoga-7a-2-in-1-laptop-16-wuxga-ips-touchscreen-display-amd-ryzen-ai-7-445-50-tops-npu-copilot-pc-16gb-lpddr5x-1tb-ssd-wi-fi-7-backlit-keyboard-fingerprint-windows-11-pro-set-name-16gb-ddr5-ram-1tb-ssd&pid=NTk1MGFmMj",
@@ -832,9 +1135,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
-   "image": "https://www.tera.com.gt/cdn/shop/files/ID120HPR38_00001.webp?v=1779814580&width=1920"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/ID120HPR38_00001.webp?v=1779814580"
+  },
+  {
+   "id": "https://www.dealnews.com/Samsung-P9-Express-512-GB-micro-SDXC-Memory-Card-for-90-free-shipping/22535941.html",
+   "title": "Samsung P9 Express 512GB microSDXC Memory Card",
+   "store": "Amazon",
+   "region": "US",
+   "category": "ram",
+   "category_label": "RAM y Almacenamiento",
+   "price": 90.0,
+   "currency": "USD",
+   "ref_price": 150.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 40.0,
+   "savings": 60.0,
+   "url": "https://www.dealnews.com/Samsung-P9-Express-512-GB-micro-SDXC-Memory-Card-for-90-free-shipping/22535941.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798148959-71kl_n-rh4l.jpg?h=250&w=250"
   },
   {
    "id": "https://www.dealnews.com/products/Steel-Series/Steel-Series-Arctis-Nova-Pro-Wireless-Multi-System-Gaming-Headset/467703.html",
@@ -854,9 +1179,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1711101173-dn-image-7819168.jpg?h=640&w=337"
+   "image": "https://d.dlnws.com/64599/1711101173-dn-image-7819168.jpg?h=250&w=132"
   },
   {
    "id": "https://slickdeals.net/f/20511180-lenovo-legion-go-2-ryzen-z2-32gb-ram-1tb-ssd-1200-costco-1199-99",
@@ -876,7 +1201,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
    "image": null
   },
@@ -986,9 +1311,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798227698-71s6ae7uwal.jpg?h=1024&w=819"
+   "image": "https://d.dlnws.com/64599/1798227698-71s6ae7uwal.jpg?h=250&w=200"
   },
   {
    "id": "https://www.claro.com.gt/personas/tiendaenlinea/product/equipos-y-accesorios/honor-earbuds-open/I14.2605.004.html",
@@ -1008,7 +1333,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://sf-api-prd.claro.com.gt/on/demandware.static/-/Sites-GT-claro-master/default/dw13426ff6/I14.2605.004/I14.2605.004_1_1000x1000.png"
   },
@@ -1118,7 +1443,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://www.macrosistemas.com/wp-content/uploads/5309-7-1.webp"
   },
@@ -1206,7 +1531,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://backoffice.max.com.gt/media/catalog/product/J/B/JBLT310CBLK_1.jpg"
   },
@@ -1228,7 +1553,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://backoffice.max.com.gt/media/catalog/product/J/B/JBLT310CBLU_1.jpg"
   },
@@ -1250,9 +1575,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
-   "image": "https://www.tera.com.gt/cdn/shop/files/id000hpr81_00001_20260401121805096_5087.webp?v=1779816547"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/id000hpr81_00001_20260401121805096_5087.webp?v=1779816547"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/nimo-15-6-fhd-light-gaming-laptop-8-cores-amd-ryzen-7-16gb-ram-512gb-ssd-beat-i7-12650h-up-to-4-75ghz-radeon-680m-100w-fast-pd-backlit-kb-ai-content-creators-student-entertainment-productivity-color-black-set-name-16gb-ram-512gb-ssd&pid=YzY5NTFjN2",
@@ -1343,6 +1668,94 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0F1N9YNSQ.jpg"
   },
   {
+   "id": "https://click.gt/products/audifono-usb-c-tune-310c-negro",
+   "title": "AUDIFONO USB-C TUNE 310C NEGRO",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 119.0,
+   "currency": "GTQ",
+   "ref_price": 179.0,
+   "ref_basis": "historial",
+   "prev_price": 179.0,
+   "discount_pct": 33.5,
+   "savings": 60.0,
+   "url": "https://click.gt/products/audifono-usb-c-tune-310c-negro",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/51dE54qLvzL._AC_SL1500.jpg?v=1728512170"
+  },
+  {
+   "id": "https://click.gt/products/audifono-usb-c-tune-310c-blue",
+   "title": "AUDIFONO USB-C TUNE 310C BLUE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 119.0,
+   "currency": "GTQ",
+   "ref_price": 179.0,
+   "ref_basis": "historial",
+   "prev_price": 179.0,
+   "discount_pct": 33.5,
+   "savings": 60.0,
+   "url": "https://click.gt/products/audifono-usb-c-tune-310c-blue",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/MmRiZTNjZW_1-1000x1000.png?v=1732336347"
+  },
+  {
+   "id": "https://click.gt/products/audifono-usb-c-tune-310c-blanco",
+   "title": "AUDIFONO USB-C TUNE 310C BLANCO",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 119.0,
+   "currency": "GTQ",
+   "ref_price": 179.0,
+   "ref_basis": "historial",
+   "prev_price": 179.0,
+   "discount_pct": 33.5,
+   "savings": 60.0,
+   "url": "https://click.gt/products/audifono-usb-c-tune-310c-blanco",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/JBL_TUNE_310C_USBC_ProductImage_Front_White.png?v=1728512049"
+  },
+  {
+   "id": "https://www.dealnews.com/Wyze-Solar-Cam-Pan-2-K-HD-Security-Camera-2-Pack-w-Spotlight-Siren-for-100-free-shipping/22538141.html",
+   "title": "Wyze Solar Cam Pan 2K HD Security Camera 2-Pack w/ Spotlight & Siren",
+   "store": "Home Depot",
+   "region": "US",
+   "category": "otros",
+   "category_label": "Cámaras y Otros",
+   "price": 100.0,
+   "currency": "USD",
+   "ref_price": 150.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 33.3,
+   "savings": 50.0,
+   "url": "https://www.dealnews.com/Wyze-Solar-Cam-Pan-2-K-HD-Security-Camera-2-Pack-w-Spotlight-Siren-for-100-free-shipping/22538141.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798232008-white-wyze-floodlights-wyzescpwh-ofl2pk4-64_1000.avif?h=250&w=250"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v2-pro-wireless-gaming-headset-pc-70-hr-battery-white-detachable-mic-pro-tuned-fps-profiles-50mm-drivers-noise-isolating-earcups-w-ultra-soft-memory-foam-for-ps5-switch-2-color-white-estilo-gen-2&pid=MzU3YTBjYz",
    "title": "Razer BlackShark V2 Pro Wireless Gaming Headset, PC, 70 Hr Battery, White | Detachable Mic, Pro-Tuned FPS Profiles, 50mm Drivers, Noise-Isolating Earcups w/Ultra-Soft Memory Foam, for PS5, Switch 2 - Color White - Estilo",
    "store": "Pacifiko",
@@ -1426,9 +1839,9 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 19,
-   "image": "https://www.tera.com.gt/cdn/shop/files/CH512SDK12_00001.webp?v=1779811384"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/CH512SDK12_00001.webp?v=1779811384"
   },
   {
    "id": "https://www.walmart.com.gt/audifono-logitech-g435-981001049-8/p",
@@ -1448,9 +1861,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/845506/74713_01.jpg?v=638877630025200000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/845506/74713_01.jpg?v=638877630025200000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/dell-15-touchscreen-laptop-16gb-ddr5-4400-mt-s-512gb-intel-core-i5-1334u-ldc15250-for-business-fhd-220-nits-ips-display-windows-11-pro-windows-copilot-tamano-de-ram-16-gb-tamanodeldiscoduro-512-gb&pid=ZDFjNmY1Zj",
@@ -1473,6 +1886,72 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 3,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0HLDS9XT8.jpg"
+  },
+  {
+   "id": "https://click.gt/products/audifono-wireless-y-bluetooth-quantum-360p-blanco",
+   "title": "AUDIFONO WIRELESS Y BLUETOOTH QUANTUM 360P BLANCO",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 549.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 31.3,
+   "savings": 250.0,
+   "url": "https://click.gt/products/audifono-wireless-y-bluetooth-quantum-360p-blanco",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZTQ5MmI1NT_760.png?v=1760395534"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambrico-buds-5-bhr8118gl-sz-silver",
+   "title": "AUDIFONOS INALAMBRICO BUDS 5 GRAPHITE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 549.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 31.3,
+   "savings": 250.0,
+   "url": "https://click.gt/products/audifonos-inalambrico-buds-5-bhr8118gl-sz-silver",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/1_855d30ee-747f-486a-9438-d3642087b0dc.webp?v=1758162998"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8116gl-sz-silver",
+   "title": "AUDIFONOS INALAMBRICOS BUDS 5 TITANIUM",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 549.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 31.3,
+   "savings": 250.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8116gl-sz-silver",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/1_4d2e5bcb-e230-41be-8f3a-c8c5c34c8b22.png?v=1758161173"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/8bitdo-ultimate-3-mode-controller-hall-effect-joysticks-pro-back-buttons-wired-only-for-xbox-series-x-s-xbox-one-compatibility-with-apple-windows-android-officially-licensed-black-color-black&pid=ZTdmYmJlNm",
@@ -1536,9 +2015,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": null
+   "image": "https://static.slickdealscdn.com/attachment/3/6/2/1/0/6/0/9/300x300/22931286.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/asus-vivobook-s-15-laptop-copilot-pc-15-6-3k-120hz-oled-display-snapdragon-x-elite-x1e-78-100-12-core-processor-16gb-ram-1tb-ssd-windows-11-home-cool-silver-s5507qad-ps96-nombre-de-estilo-ai-pc-oled-3k&pid=ZThiMjc3OG",
@@ -1602,9 +2081,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798224901-71gtgmbkvkl.jpg?h=1024&w=1024"
+   "image": "https://d.dlnws.com/64599/1798224901-71gtgmbkvkl.jpg?h=250&w=250"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/hyperx-quadcast-s-rgb-usb-condenser-microphone-for-pc-ps4-ps5-and-mac-anti-vibration-shock-mount-4-polar-patterns-pop-filter-gain-control-gaming-streaming-podcasts-twitch-youtube-discord-nombre-de-estilo-quadcast-s&pid=M2U3NTE2Nz",
@@ -1671,6 +2150,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 11,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/OTE4MjJiZj.jpg"
+  },
+  {
+   "id": "https://www.dealnews.com/Cyber-Power-PC-Gamer-Master-Ryzen-7-8700-F-Gaming-Desktop-w-Radeon-RX-7700-for-945-free-shipping/22537708.html",
+   "title": "CyberPowerPC Gamer Master Ryzen 7 8700F Gaming Desktop w/ Radeon RX 7700",
+   "store": "Best Buy",
+   "region": "US",
+   "category": "componentes",
+   "category_label": "Componentes PC",
+   "price": 945.0,
+   "currency": "USD",
+   "ref_price": 1350.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 30.0,
+   "savings": 405.0,
+   "url": "https://www.dealnews.com/Cyber-Power-PC-Gamer-Master-Ryzen-7-8700-F-Gaming-Desktop-w-Radeon-RX-7700-for-945-free-shipping/22537708.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798207826-501549aa-0017-4be0-ab3a-a6bb0bede3fa.webp?h=250&w=180"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lexar-512gb-ns100-internal-ssd-2-5-sata-iii-550mb-s-read-gray-compatible-with-pc-laptops-shock-vibration-resistant-240tbw-endurance-lns100-512rbna-capacidad-de-almacenamiento-512-gb&pid=NzdiZjMwM2",
@@ -1805,6 +2306,94 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/250x250/OGVlMDUyYm.jpg"
   },
   {
+   "id": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-blue-jblsndgearclbluam/",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Blue, JBLSNDGEARCLBLUAM – 050036415590",
+   "store": "Macrosistemas",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 679.0,
+   "currency": "GTQ",
+   "ref_price": 960.0,
+   "ref_basis": "historial",
+   "prev_price": 960.0,
+   "discount_pct": 29.3,
+   "savings": 281.0,
+   "url": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-blue-jblsndgearclbluam/",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://www.macrosistemas.com/wp-content/uploads/5590-1.webp"
+  },
+  {
+   "id": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-copper-brown/",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Copper Brown – 050036415569",
+   "store": "Macrosistemas",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 679.0,
+   "currency": "GTQ",
+   "ref_price": 960.0,
+   "ref_basis": "historial",
+   "prev_price": 960.0,
+   "discount_pct": 29.3,
+   "savings": 281.0,
+   "url": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-copper-brown/",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://www.macrosistemas.com/wp-content/uploads/5569-1.webp"
+  },
+  {
+   "id": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-whitejblsndgearclbluam/",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, WhiteJBLSNDGEARCLBLUAM – 050036415583",
+   "store": "Macrosistemas",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 679.0,
+   "currency": "GTQ",
+   "ref_price": 960.0,
+   "ref_basis": "historial",
+   "prev_price": 960.0,
+   "discount_pct": 29.3,
+   "savings": 281.0,
+   "url": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-whitejblsndgearclbluam/",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://www.macrosistemas.com/wp-content/uploads/5583.webp"
+  },
+  {
+   "id": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-black-jblsndgearclblkam/",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Black, JBLSNDGEARCLBLKAM – 050036415576",
+   "store": "Macrosistemas",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 679.0,
+   "currency": "GTQ",
+   "ref_price": 960.0,
+   "ref_basis": "historial",
+   "prev_price": 960.0,
+   "discount_pct": 29.3,
+   "savings": 281.0,
+   "url": "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-black-jblsndgearclblkam/",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://www.macrosistemas.com/wp-content/uploads/5576-1-1.webp"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/lian-li-o11-dynamic-evo-xl-rgb-tempered-glass-eatx-full-tower-computer-case-whit&pid=ZjNmODYyM2",
    "title": "LIAN LI O11 Dynamic EVO XL RGB Tempered Glass EATX Full Tower Computer CASE - Whit",
    "store": "Pacifiko",
@@ -1844,9 +2433,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://www.tera.com.gt/cdn/shop/files/065R1V9CRWP1M2H5RFTHKBY6FC.jpg?v=1779813240"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/065R1V9CRWP1M2H5RFTHKBY6FC.jpg?v=1779813240"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/turtle-beach-airlite-fit-wired-gaming-headset-officially-licensed-for-nintendo-switch-2-nintendo-switch-durable-lightweight-charcoal-blue-red-color-charcoal-red-blue&pid=YjBkZGNkZT",
@@ -1888,7 +2477,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZWNjODk5OG_1.png?v=1747777233"
   },
@@ -1910,7 +2499,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZTcyZDNmMW_1.png?v=1747777075"
   },
@@ -2025,6 +2614,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 4,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/YTU5NDU3ND.jpg"
+  },
+  {
+   "id": "https://www.tera.com.gt/products/hp-headset-usb-g2-stereo",
+   "title": "HP - Headset - USB G2 Stereo",
+   "store": "Tera",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 160.0,
+   "currency": "GTQ",
+   "ref_price": 222.5,
+   "ref_basis": "historial",
+   "prev_price": 223.0,
+   "discount_pct": 28.1,
+   "savings": 62.5,
+   "url": "https://www.tera.com.gt/products/hp-headset-usb-g2-stereo",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 7,
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/mm000hpq37_00001_20260401123048217_9119.webp?v=1779816678"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/spican-switch-2-controller-switch-2-accessories-wireless-pro-controller-with-no-drift-hall-effect-joystick-4-rgb-mode-10h-battery-turbomacro-full-size-hand-curve-design-comfort-for-nintendo-switch-2-games-tamano-7-9-color-black&pid=OGUwZWQwMj",
@@ -2203,6 +2814,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0CH1NLX7K.jpg"
   },
   {
+   "id": "https://click.gt/products/audifonos-inalambricos-tour-one-m3-black",
+   "title": "AUDIFONOS INALAMBRICOS TOUR ONE M3 BLACK",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 1899.0,
+   "currency": "GTQ",
+   "ref_price": 2599.0,
+   "ref_basis": "historial",
+   "prev_price": 2599.0,
+   "discount_pct": 26.9,
+   "savings": 700.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-tour-one-m3-black",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/YjFkMTgxYm_2.png?v=1752532447"
+  },
+  {
    "id": "https://click.gt/products/audifono-astro-a10-gen2-gris-2",
    "title": "AUDIFONO ASTRO A10 GEN2 - GRIS",
    "store": "Click",
@@ -2220,7 +2853,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/61gC6PBsRPL._AC_SL1500.avif?v=1795833534"
   },
@@ -2242,7 +2875,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://sf-api-prd.claro.com.gt/on/demandware.static/-/Sites-GT-claro-master/default/dw368edcb9/I14.9621.018/I14.9621.018_1_1000x1000.png"
   },
@@ -2330,9 +2963,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/718406/74714-01.jpg?v=638704170514100000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/718406/74714-01.jpg?v=638704170514100000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/acer-aspire-lite-14-ai-copilot-pc-snapdragon-x-x1-26-100-14-wuxga-qualcomm-hexagon-npu-45-tops-qualcomm-adreno-gpu-up-to-1-7-tflops-16gb-lpddr5-512gb-pcie-ssd-wifi-6e-al14-11m-x8en&pid=ZTE2NmQ5Nz",
@@ -2355,6 +2988,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 3,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0H8862MNT.jpg"
+  },
+  {
+   "id": "https://www.walmart.com.gt/audifonos-inalambricos-marley-zion-premium/p",
+   "title": "Audífonos inalámbricos Marley zion premium colores surtidos",
+   "store": "Walmart",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 262.5,
+   "currency": "GTQ",
+   "ref_price": 352.5,
+   "ref_basis": "historial",
+   "prev_price": 375.0,
+   "discount_pct": 25.5,
+   "savings": 90.0,
+   "url": "https://www.walmart.com.gt/audifonos-inalambricos-marley-zion-premium/p",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 5,
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/781637/87569_01.jpg?v=638780970895670000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/xteink-x4-classic-pocket-ereader-ultra-light-68g-4-9mm-thin-reader-gifts-ultra-thin-0-19-design-4-3-e-ink-paper-feel-dual-page-turn-button-shake-magnetic-pogo-pin-attach-extended-battery-life-color-space-black&pid=ZWY2MWI0YW",
@@ -2401,6 +3056,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/250x250/B0CRDCW3Q3.jpg"
   },
   {
+   "id": "https://www.dealnews.com/Acer-Dynamic-USB-C-XLR-Gaming-Microphone-w-AI-Noise-Reduction-for-45-w-Prime-free-shipping/22537948.html",
+   "title": "Acer Dynamic USB-C/XLR Gaming Microphone w/ AI Noise Reduction",
+   "store": "Amazon",
+   "region": "US",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 45.0,
+   "currency": "USD",
+   "ref_price": 60.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 25.0,
+   "savings": 15.0,
+   "url": "https://www.dealnews.com/Acer-Dynamic-USB-C-XLR-Gaming-Microphone-w-AI-Noise-Reduction-for-45-w-Prime-free-shipping/22537948.html",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://d.dlnws.com/64599/1798221336-71ggv5e1xil.jpg?h=250&w=250"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/aula-s99-pro-keyboard-tri-mode-bluetooth-2-4g-usb-c-cute-creamy-gaming-keyboard-with-number-pad-smart-screen-media-knob-custom-rgb-mechanical-feel-computer-keyboard-for-mac-xbox-pc-gamer-purple-color-purple-white-tamano-with-screen&pid=ZDI1ZmE2Zm",
    "title": "AULA S99 Pro Gaming Keyboard, Cute Creamy Wireless Keyboard | Tri-Mode Bluetooth/2.4G/USB-C Computer Keyboards, Media Knob Custom RGB Backlit with Number Pad Smart Screen- Purple - Color Purple White",
    "store": "Pacifiko",
@@ -2440,7 +3117,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZDU1N2ViYj_1.png?v=1747777424"
   },
@@ -2462,9 +3139,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/Yzg4ZThlND_1.png?v=1747777320"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-tune-beam-2-celeste-jbltbeam2tqeam",
+   "title": "AUDIFONOS INALAMBRICOS TUNE BEAM 2 TURQUESA",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 599.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 25.0,
+   "savings": 200.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-tune-beam-2-celeste-jbltbeam2tqeam",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZTYyNmJlZj_1.png?v=1754071640"
   },
   {
    "id": "https://www.fons.gt/products/redmi-buds-8-pro-audifonos",
@@ -2484,7 +3183,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://cdn.shopify.com/s/files/1/0959/5496/0706/files/9617b8f817361edd6e4becdfcae4daaa.png?v=1772230391"
   },
@@ -2579,6 +3278,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0GPT1FJBD.jpg"
   },
   {
+   "id": "https://www.fons.gt/products/black-shark-open-air-audifonos",
+   "title": "Black Shark Open Air (Audífonos) - Blanco",
+   "store": "Fons",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 550.0,
+   "currency": "GTQ",
+   "ref_price": 724.0,
+   "ref_basis": "historial",
+   "prev_price": 649.0,
+   "discount_pct": 24.0,
+   "savings": 174.0,
+   "url": "https://www.fons.gt/products/black-shark-open-air-audifonos",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 3,
+   "image": "https://cdn.shopify.com/s/files/1/0959/5496/0706/files/f9afa0d1b919ef36a530b4138f94b8d3.png?v=1783522044"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/sony-wh-1000xm6-the-best-noise-cancelling-wireless-headphones-sand-pink-hd-nc-processor-qn3-12-microphones-adaptive-nc-optimizer-mastered-by-engineers-studio-quality-up-to-30-hrs-of-battery-color-sand-pink&pid=NjU5ZjBlMG",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Sand Pink | HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, Up to 30 Hrs of Battery - Color Sand Pink",
    "store": "Pacifiko",
@@ -2599,6 +3320,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 6,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0G6J3SV7P.jpg"
+  },
+  {
+   "id": "https://slickdeals.net/f/20574729-select-accounts-xbox-wireless-controller-carbon-black-robot-white-32-walmart",
+   "title": "Select Accounts: XBOX Wireless Controller (Carbon Black, Robot White)",
+   "store": "Walmart",
+   "region": "US",
+   "category": "consolas",
+   "category_label": "Consolas y Gaming",
+   "price": 32.0,
+   "currency": "USD",
+   "ref_price": 42.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 23.8,
+   "savings": 10.0,
+   "url": "https://slickdeals.net/f/20574729-select-accounts-xbox-wireless-controller-carbon-black-robot-white-32-walmart",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://static.slickdealscdn.com/attachment/9/4/6/5/6/8/300x300/23039799.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/nacon-revolution-5-pro-officially-licensed-playstation-wireless-controller-for-ps5-ps4-pc-hall-effect-joysticks-and-triggers-trigger-stops-mappable-buttons-8-way-and-4-way-d-pad-black-color-black&pid=ZjVmNTI2YW",
@@ -2750,9 +3493,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": "https://d.dlnws.com/64599/1798231997-product-trimmed.jpg?h=1024&w=776"
+   "image": "https://d.dlnws.com/64599/1798231997-product-trimmed.jpg?h=250&w=189"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/fastsnail-wireless-controller-for-nintendo-switch-2-1-oled-hall-effect-joystick-p-controller-with-12-rgb-programming-motion-control-gyro-axis-turbo-vibration-screenshot-wake-up&pid=MjExNDYyNz",
@@ -2794,9 +3537,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/718363/74726-01.jpg?v=638704170316770000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/718363/74726-01.jpg?v=638704170316770000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/lenovo-yoga-pc-edition-over-ear-wireless-headphones-with-sound-by-bose-hybrid-anc-noise-cancellation-bluetooth-5-3-dual-device-connectivity-touch-controls-38-hour-battery-life-cosmic-blue&pid=NGVmMzcxZj",
@@ -2841,6 +3584,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 17,
    "image": "https://img.pacifiko.com/PROD/resize/1/250x250/OWU5YzljMm.jpg"
+  },
+  {
+   "id": "https://click.gt/products/audifono-inalambrico-tour-pro-3-dorado",
+   "title": "AUDIFONO INALAMBRICO TOUR PRO 3 DORADO",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 1849.0,
+   "currency": "GTQ",
+   "ref_price": 2399.0,
+   "ref_basis": "historial",
+   "prev_price": 2399.0,
+   "discount_pct": 22.9,
+   "savings": 550.0,
+   "url": "https://click.gt/products/audifono-inalambrico-tour-pro-3-dorado",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/61YzT5m79RL._AC_SL1500.jpg?v=1789948976"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/google-pixel-watch-5-45mm-stephen-curry-special-edition-lte-android-smartwatch-designed-for-gemini-intelligence-domed-display-heart-rate-and-sleep-tracking-2-years-of-data-included-color-rye-stephen-curry-se-tamano-45mm-nombre-de-est&pid=NjY0YzE2Nj",
@@ -2926,9 +3691,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/1026410/control-ps-5-dualsense-rythm-blue-0711719021636.jpg?v=639202618088400000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/1026410/control-ps-5-dualsense-rythm-blue-0711719021636.jpg?v=639202618088400000"
+  },
+  {
+   "id": "https://www.macrosistemas.com/producto/jbl-tour-pro-3-reproduccion-44-horas-bluetooth-resistencia-al-agua-ip55-negro/",
+   "title": "JBL, Tour Pro 3, Reproducción 44 Horas, Bluetooth, Resistencia al Agua IP55, Negro – 050036402392",
+   "store": "Macrosistemas",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 1572.0,
+   "currency": "GTQ",
+   "ref_price": 2026.0,
+   "ref_basis": "historial",
+   "prev_price": 2026.0,
+   "discount_pct": 22.4,
+   "savings": 454.0,
+   "url": "https://www.macrosistemas.com/producto/jbl-tour-pro-3-reproduccion-44-horas-bluetooth-resistencia-al-agua-ip55-negro/",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://www.macrosistemas.com/wp-content/uploads/2392-1.webp"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/kingston-fury-impact-64gb-2x32gb-5600mt-s-ddr5-cl40-laptop-memory-kit-of-2-lower-power-comsumption-intel-xmp-3-0-plug-n-play-kf556s40ibk2-64-nombre-de-estilo-kit-of-2-tamano-64gb&pid=NzgxMjAzMz",
@@ -2951,6 +3738,94 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 14,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0BRTJT5P2.jpg"
+  },
+  {
+   "id": "https://click.gt/products/audifono-vibe-beam-2-nc-blanco-1",
+   "title": "AUDIFONO VIBE BEAM 2 NC BLANCO",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 349.0,
+   "currency": "GTQ",
+   "ref_price": 449.0,
+   "ref_basis": "historial",
+   "prev_price": 449.0,
+   "discount_pct": 22.3,
+   "savings": 100.0,
+   "url": "https://click.gt/products/audifono-vibe-beam-2-nc-blanco-1",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/MWI4NjM0ZG_1.png?v=1761169379"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-white",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 WHITE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 349.0,
+   "currency": "GTQ",
+   "ref_price": 449.0,
+   "ref_basis": "historial",
+   "prev_price": 449.0,
+   "discount_pct": 22.3,
+   "savings": 100.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-white",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/MmNkZjE1Nz_1-1000x1000.png?v=1732336057"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-pink",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 40H PINK",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 349.0,
+   "currency": "GTQ",
+   "ref_price": 449.0,
+   "ref_basis": "historial",
+   "prev_price": 449.0,
+   "discount_pct": 22.3,
+   "savings": 100.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-pink",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/MjFjMDE4ZW_1-1000x1000.png?v=1743028754"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-celeste",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 40H CELESTE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 349.0,
+   "currency": "GTQ",
+   "ref_price": 449.0,
+   "ref_basis": "historial",
+   "prev_price": 449.0,
+   "discount_pct": 22.3,
+   "savings": 100.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-celeste",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/Y2QxMWExMz_1-1000x1000.png?v=1743028704"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/corsair-hs35-v3-wireless-gaming-headset-with-mic-2-4ghz-bluetooth-pc-ps5-ps4-switch-mac-mobile-lightweight-comfort-dolby-atmos-white-color-white&pid=ZDk5MGU2NT",
@@ -3058,7 +3933,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://cdn.shopify.com/s/files/1/0959/5496/0706/files/790edc81f5460aa27a0e3d453f8ad034.png?v=1772230399"
   },
@@ -3080,9 +3955,31 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://www.macrosistemas.com/wp-content/uploads/1782-1-2.jpg"
+  },
+  {
+   "id": "https://www.fons.gt/products/realme-buds-air-8",
+   "title": "Realme Buds Air 8 - Dorado",
+   "store": "Fons",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 400.0,
+   "currency": "GTQ",
+   "ref_price": 511.5,
+   "ref_basis": "historial",
+   "prev_price": 474.0,
+   "discount_pct": 21.8,
+   "savings": 111.5,
+   "url": "https://www.fons.gt/products/realme-buds-air-8",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 3,
+   "image": "https://cdn.shopify.com/s/files/1/0959/5496/0706/files/Realme_Buds_Air_8_-_Gris.png?v=1772467509"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/razer-barracuda-x-chroma-wireless-rgb-multi-platform-gaming-headset-black-70-hour-battery-40mm-drivers-hyperclear-mic-2-4ghz-bluetooth-5-3-for-pc-mac-ps5-switch-2-smartphone-color-black&pid=YzFiNTljOT",
@@ -3146,9 +4043,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": null
+   "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/23069049.thumb"
   },
   {
    "id": "https://www.walmart.com.gt/control-nintendo-switch-2-pro-gt8155-4-0/p",
@@ -3168,9 +4065,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/1135695/M-4_walmartgt_AItWPlSbrV_115162_01.jpg?v=639305580203530000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/1135695/M-4_walmartgt_AItWPlSbrV_115162_01.jpg?v=639305580203530000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/sennheiser-cx-300s-in-ear-headphone-with-one-button-smart-remote-black-color-black-tamano-one-size-estilo-in-earphone&pid=OWRjYWIwYm",
@@ -3388,7 +4285,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/1_20aaadf8-6360-46fd-8bdf-8e696076e5d3.jpg?v=1773861280"
   },
@@ -3454,9 +4351,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://www.tera.com.gt/cdn/shop/files/ID011XTK29_00001.webp?v=1779813075"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/ID011XTK29_00001.webp?v=1779813075"
   },
   {
    "id": "https://www.elektra.com.gt/bocina-xiaomi-sound-party-ns7-gl-negra-5005037/p",
@@ -3476,9 +4373,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/215316/bocina-bluetooth-portatil-xiaomi-sound-party-ns-7-gl-50-w-bluetooth-5-4-ip-67-20-horas-continuas-de-uso-color-negro-5005037.webp?v=639198330066500000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/215316/bocina-bluetooth-portatil-xiaomi-sound-party-ns-7-gl-50-w-bluetooth-5-4-ip-67-20-horas-continuas-de-uso-color-negro-5005037.webp?v=639198330066500000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/asus-vivobook-16-flip-laptop-2026-copilot-pc-16-16-10-wuxga-oled-touch-display-intel-core-ultra-7-355-processor-intel-graphics-16gb-ram-512gb-ssd-wifi-7-windows-11-home-matte-gray-nombre-de-estilo-ultra-7-355&pid=NmZiYmFlYz",
@@ -3542,7 +4439,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/6941812744338-001-750Wx750H.webp?v=1731622154"
   },
@@ -3564,9 +4461,31 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/low_resolution_jpg-bazooka_2_compact_top_g-magenta.jpg?v=1771525026"
+  },
+  {
+   "id": "https://www.fons.gt/products/black-shark-rokas-5-audifonos",
+   "title": "Black Shark Rokas 5 (Audífonos) - Blanco",
+   "store": "Fons",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 300.0,
+   "currency": "GTQ",
+   "ref_price": 374.0,
+   "ref_basis": "historial",
+   "prev_price": 349.0,
+   "discount_pct": 19.8,
+   "savings": 74.0,
+   "url": "https://www.fons.gt/products/black-shark-rokas-5-audifonos",
+   "targets": [],
+   "new_today": true,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 3,
+   "image": "https://cdn.shopify.com/s/files/1/0959/5496/0706/files/cc3d0dbc005ea9fa88fd17e0fffc8df0.png?v=1783522050"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/gaming-laptop-2026-office-windows-11-pro-laptops-with-16gb-ram-512gb-ssd-intel-core-i7-processor-beat-i5-15-6-fhd-backlit-keyboard-2-yr-warranty-laptop-computer-for-college-student-business-gamer-tamanodelapantalla-15-6-inches-tamanodeldiscodur&pid=NTQwY2ZiM2",
@@ -3833,6 +4752,50 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/OTNkYjdjNT.jpg"
   },
   {
+   "id": "https://click.gt/products/audifonos-inalambricos-sense-lite-white",
+   "title": "AUDIFONOS INALAMBRICOS SENSE LITE WHITE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 649.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 18.8,
+   "savings": 150.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-sense-lite-white",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/JBLSENSELITEWH_5_1.png?v=1761169633"
+  },
+  {
+   "id": "https://click.gt/products/audifonos-inalambricos-sense-lite-celeste",
+   "title": "AUDIFONOS INALAMBRICOS SENSE LITE CELESTE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 649.0,
+   "currency": "GTQ",
+   "ref_price": 799.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 18.8,
+   "savings": 150.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-sense-lite-celeste",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/61qpyaPwp2L._AC_SL1500.jpg?v=1761169521"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/crucial-x9-4tb-portable-ssd-up-to-1050mb-s-usb-3-2-usb-c-external-solid-state-drive-compatible-with-windows-mac-android-reliable-storage-for-games-files-backups-black-ct4000x9ssd902-capacidad-4tb-nombre-de-estilo-x9-up-to-1050mb-s&pid=OGFlNDVkMG",
    "title": "Crucial X9 4TB Portable SSD, Up to 1050MB/s, USB 3.2 USB-C, External Solid State Drive, Compatible with Windows, Mac, Android, Reliable Storage for Games, Files, Backups, Black - CT4000X9SSD902 - Capacidad 4TB",
    "store": "Pacifiko",
@@ -3982,7 +4945,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15323388_e7337ca0-b889-44d9-96ae-c35310ee712e.jpg?v=1729009769"
   },
@@ -4070,9 +5033,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": null
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/imagenPredeterminada-11995_da3275c5-46d6-42b2-85bb-d7300de4d040.webp?v=1779751476"
   },
   {
    "id": "https://ishop.gt/products/ipad-air-de-13-pulgadas-m4-mh9e4cl-a",
@@ -4092,7 +5055,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-19242572_m_jpeg_1.jpg?v=1772473278"
   },
@@ -4202,7 +5165,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/3_7a1396b3-52b8-4928-8403-43dbc9cc2a31.jpg?v=1773862335"
   },
@@ -4246,9 +5209,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/843456/51161_01.jpg?v=638877558086070000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/843456/51161_01.jpg?v=638877558086070000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/samsung-galaxy-buds-3-fe-2025-true-wireless-bluetooth-earbuds-active-noise-cancellation-powerful-sound-clear-calls-long-lasting-battery-hands-free-ai-gray-us-version-2-year-warranty-color-gray-estilo-buds-3-fe-diseno-buds-3-fe-only&pid=YWEzOWE2Yz",
@@ -4405,6 +5368,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0D9638Z3J.jpg"
   },
   {
+   "id": "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8117gl-sz-white",
+   "title": "AUDIFONOS INALAMBRICOS BUDS 5 WHITE",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 549.0,
+   "currency": "GTQ",
+   "ref_price": 664.0,
+   "ref_basis": "historial",
+   "prev_price": 799.0,
+   "discount_pct": 17.3,
+   "savings": 115.0,
+   "url": "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8117gl-sz-white",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 5,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/1_572a64f7-fa68-4e6d-8996-a5983b519c78.png?v=1758161366"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/tarjeta-grafica-asus-tuf-gaming-nvidia-geforce-gtx-1650-oc-edition-pcie-3-0-memoria-gddr6-de-4gb-hdmi-displayport-dvi-d-1-conector-de-alimentacion-de-6-pines-resistencia-al-polvo-ip5x-lubricante-de-grado-espacial&pid=OWRiNjNjZT",
    "title": "ASUS TUF Gaming NVIDIA GeForce GTX 1650 OC Edition Graphics Card (PCIe 3.0, 4GB GDDR6 Memory, HDMI, DisplayPort, DVI-D, 1x 6-pin Power Connector, IP5X Dust Resistance, Space-Grade Lubricant)",
    "store": "Pacifiko",
@@ -4488,7 +5473,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/c6e9aa9d-fc8c-4e8e-a455-8beb31b3041f.jpgmaxHeight1920maxWidth900.webp?v=1795290986"
   },
@@ -4686,7 +5671,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/B0GJD2610220V4LEA09.jpg?v=1795622828"
   },
@@ -4730,7 +5715,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15323398_2059b158-e91f-4e6c-8e8e-b00379fb3a74.jpg?v=1729009745"
   },
@@ -4752,7 +5737,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15323388.jpg?v=1729009762"
   },
@@ -4774,7 +5759,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15323408_a4e9af29-e2b9-4350-9d5f-907cf1bd0eb1.jpg?v=1729009755"
   },
@@ -4796,7 +5781,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15323378_6a168cb9-f3c7-4b5a-8bdb-53498ccd1b5a.jpg?v=1729009760"
   },
@@ -4818,9 +5803,9 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 27,
-   "image": "https://www.tera.com.gt/cdn/shop/files/31386962ddab4c59be7324d5d16650d6.webp?v=1786644014"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/31386962ddab4c59be7324d5d16650d6.webp?v=1786644014"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/turtle-beach-atlas-air-wireless-open-back-pc-gaming-headset-pc-ps5-ps4-mobile-24-bit-high-fidelity-audio-broadcast-grade-mic-bluetooth-floating-earcup-memory-foam-cushions-50-hr-battery-color-black-edicion-atlas-air-pc&pid=MmVlNzYwNz",
@@ -4972,9 +5957,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://walmartgt.vtexassets.com/arquivos/ids/832760/97805_01.jpg?v=638856948921330000"
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/832760/97805_01.jpg?v=638856948921330000"
   },
   {
    "id": "https://www.rech.com.gt/detalle_producto?id=21725",
@@ -4994,7 +5979,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25T14:46:20-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://intech.com.gt/sU/files/articulos_thumbs_300/6b281968734e9.jpeg"
   },
@@ -5087,6 +6072,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0H1QJHMJL.jpg"
   },
   {
+   "id": "https://click.gt/products/audifonos-inalambrico-live-flex-azul",
+   "title": "AUDIFONOS INALAMBRICO LIVE FLEX - AZUL",
+   "store": "Click",
+   "region": "GT",
+   "category": "audio",
+   "category_label": "Audio",
+   "price": 1099.0,
+   "currency": "GTQ",
+   "ref_price": 1299.0,
+   "ref_basis": "historial",
+   "prev_price": 1299.0,
+   "discount_pct": 15.4,
+   "savings": 200.0,
+   "url": "https://click.gt/products/audifonos-inalambrico-live-flex-azul",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 4,
+   "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/1-large_f0553117-ceb3-495a-aaa6-c67cd694edcd.jpg?v=1724207122"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/apple-airpods-pro-1st-generation-with-magsafe-charging-case&pid=ZDdmMTM2M2",
    "title": "Apple AirPods Pro (1st Generation) with MagSafe Charging Case",
    "store": "Pacifiko",
@@ -5151,6 +6158,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 3,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/ZWExNDRjYT.jpg"
+  },
+  {
+   "id": "https://bensbargains.com/bargain/acemagic-k1-ryzen-5-16gb-ram-1tb-ssd-wi-fi-6-mini-pc-1107391/",
+   "title": "ACEMAGIC K1 Ryzen 5 / 16GB RAM / 1TB SSD / Wi-Fi 6 Mini PC $391 at Amazon",
+   "store": "Amazon",
+   "region": "US",
+   "category": "componentes",
+   "category_label": "Componentes PC",
+   "price": 391.0,
+   "currency": "USD",
+   "ref_price": 460.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 15.0,
+   "savings": 69.0,
+   "url": "https://bensbargains.com/bargain/acemagic-k1-ryzen-5-16gb-ram-1tb-ssd-wi-fi-6-mini-pc-1107391/",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": null
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/hkws-desktop-gaming-pc-core-i5-9400f-rx580-8g-512gb-ssd-wifi-6-prebuilt-white-tower-computer-6-core-16gb-ddr3-ram-office-study-and-gaming-streaming-entry-level-gamer&pid=MzRhOTI3ZW",
@@ -5456,9 +6485,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/211066/bocina-portatil-jbl-bluetooth-con-clip-integrado-jblclip-5-redam-roja-5005033.webp?v=639155970011930000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/211066/bocina-portatil-jbl-bluetooth-con-clip-integrado-jblclip-5-redam-roja-5005033.webp?v=639155970011930000"
   },
   {
    "id": "https://www.elektra.com.gt/bocina-jbl-clip-5-jblclip5bluam-5005007/p",
@@ -5478,9 +6507,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/211057/bocina-portatil-jbl-bluetooth-con-clip-5-integrado-jblclip-5-bluam-azul-5005007.webp?v=639155892210800000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/211057/bocina-portatil-jbl-bluetooth-con-clip-5-integrado-jblclip-5-bluam-azul-5005007.webp?v=639155892210800000"
   },
   {
    "id": "https://www.elektra.com.gt/bocina-jbl-clip-5-jblclip5blkam-5004990/p",
@@ -5500,9 +6529,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/211081/bocina-portatil-jbl-bluetooth-con-clip-integrado-jblclip-5-blkam-negra-5004990.webp?v=639155970112000000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/211081/bocina-portatil-jbl-bluetooth-con-clip-integrado-jblclip-5-blkam-negra-5004990.webp?v=639155970112000000"
   },
   {
    "id": "https://ishop.gt/products/ipad-air-de-13-pulgadas-m4-mh5u4cl-a",
@@ -5522,7 +6551,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-19242632_m_jpeg_1_10754907-b30d-4a20-a6d2-e33d55d8965c.jpg?v=1772473442"
   },
@@ -5566,7 +6595,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
    "image": "https://sf-api-prd.claro.com.gt/on/demandware.static/-/Sites-GT-claro-master/default/dw95119920/I14.2965.016/I14.2965.016_1_312x400.jpg"
   },
@@ -5879,6 +6908,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/250x250/ZDkyMmJlOG.jpg"
   },
   {
+   "id": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
+   "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just",
+   "store": "Best Buy",
+   "region": "US",
+   "category": "otros",
+   "category_label": "Cámaras y Otros",
+   "price": 649.0,
+   "currency": "USD",
+   "ref_price": 749.0,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 13.4,
+   "savings": 100.0,
+   "url": "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://cdn.mos.cms.futurecdn.net/UqSG4hvuBuWmH3kz3LorJ7-1920-80.jpg"
+  },
+  {
    "id": "https://www.pacifiko.com/compras-en-linea/xteink-x3-3-7-pocket-e-ink-ebook-reader-58g-magnetic-mini-ereader-devices-ultra-thin-0-2-design-with-magnetic-pogo-pin-charging-gyroscope-page-turn-16gb-storage-and-distraction-free-reading-color-mist-gray&pid=YzU0NjFhYj",
    "title": "XTEINK X3 3.7 Pocket E-Ink eBook Reader,58g,Magnetic, Mini eReader Devices | Ultra-Thin 0.2 Design with Magnetic pogo-pin Charging, Gyroscope Page-Turn, 16GB Storage, and Distraction-Free Reading - Color Mist Gray",
    "store": "Pacifiko",
@@ -5984,7 +7035,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 8,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-19242552_m_jpeg_1.jpg?v=1772473268"
   },
@@ -6006,7 +7057,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 8,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-19242542_m_jpeg_1_ce44adae-f5fc-43b6-bb33-f74a6468143e.jpg?v=1772473312"
   },
@@ -6226,9 +7277,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 11,
-   "image": "https://www.tera.com.gt/cdn/shop/files/100019639_00001.webp?v=1779815089"
+   "image": "https://cdn.shopify.com/s/files/1/0623/5373/5746/files/100019639_00001.webp?v=1779815089"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/gurjot-75-hot-swappable-wireless-mechanical-keyboard-with-knob-rgb-pbt-gaming-keyboard-tri-mode-bt5-0-2-4g-usb-c-color-black-gradient-gray&pid=YjJjNGRiYj",
@@ -6646,7 +7697,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://cdn.shopify.com/s/files/1/0570/9309/5460/files/ZDE4MzE3Nj_1.png?v=1759421434"
   },
@@ -6781,6 +7832,28 @@
    "last_seen": "2026-12-25T15:38:17-06:00",
    "history_points": 3,
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B0HQMWGFL6.jpg"
+  },
+  {
+   "id": "https://slickdeals.net/f/20584320-2-pack-solar-security-cameras-wireless-outdoor-5g-2-4ghz-wifi-2k-hd-49-99-w-prime",
+   "title": "2 Pack Solar Security Cameras Wireless Outdoor, 5G&2.4GHz WiFi, 2K HD $49.99 w/ Prime",
+   "store": "Amazon",
+   "region": "US",
+   "category": "otros",
+   "category_label": "Cámaras y Otros",
+   "price": 49.99,
+   "currency": "USD",
+   "ref_price": 56.99,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 12.3,
+   "savings": 7.0,
+   "url": "https://slickdeals.net/f/20584320-2-pack-solar-security-cameras-wireless-outdoor-5g-2-4ghz-wifi-2k-hd-49-99-w-prime",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://static.slickdealscdn.com/attachment/2/3/4/4/9/300x300/23065584.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/zotac-gaming-geforce-rtx-3050-eco-8go&pid=ZjRmZDA4Mm",
@@ -6954,9 +8027,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 6,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/217128/televisor-smart-tv-led-uhd-4-k-43-pulgadas-lg-43-nu-850-bpsa-con-procesador-α-7-ai-gen-9-web-os-26-calidad-en-movimiento-de-60-hz-y-ai-agent-1012933.webp?v=639228633026770000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/217128/televisor-smart-tv-led-uhd-4-k-43-pulgadas-lg-43-nu-850-bpsa-con-procesador-α-7-ai-gen-9-web-os-26-calidad-en-movimiento-de-60-hz-y-ai-agent-1012933.webp?v=639228633026770000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/dell-pro-micro-desktop-computer-next-gen-optiplex-7020-mff-intel-core-ultra5-235t-16gb-ddr5-ram-256gb-ssd-bluetooth-hdmidp-wired-kbmouse-set-name-16gb-ram-256gb-ssd&pid=YWI4NjU5Nm",
@@ -7020,7 +8093,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/SF_QCEB25_BLACK_PDP_ECOMM-GALLERY_IMG-1.avif?v=1790012847"
   },
@@ -7042,7 +8115,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/51-7W7OJ-9L.jpg?v=1785789830"
   },
@@ -7064,7 +8137,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://backoffice.max.com.gt/media/catalog/product/H/P/HP24CV0052LA_1_1.jpg"
   },
@@ -7152,9 +8225,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 3,
-   "image": "https://elektragt.vtexassets.com/arquivos/ids/223804/28012102.jpg?v=639324388080800000"
+   "image": "https://elektragt.vteximg.com.br/arquivos/ids/223804/28012102.jpg?v=639324388080800000"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/rog-zephyrus-g15-2020-ultra-slim-gaming-laptop-15-6-144hz-fhd-display-geforce-gtx-1660-ti-max-q-amd-ryzen-7-4800hs-16gb-ddr4-1tb-pcie-nvme-ssd-gig-wi-fi-6-windows-10-home-ga502iu-es76-nombre-de-estilo-amd-ryzen-7-4800hs&pid=MzU4YzAxYj",
@@ -7218,7 +8291,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-25T14:46:20-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 6,
    "image": "https://intech.com.gt/sU/files/articulos_thumbs_300/6b29bc1f03d64.jpg"
   },
@@ -7284,9 +8357,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": null
+   "image": "https://static.slickdealscdn.com/attachment/3/5/9/4/0/2/8/300x300/23045001.thumb"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/asus-tuf-gaming-m3-mouse-negro-raton&pid=MGVlNjJkZW",
@@ -7548,9 +8621,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
-   "image": "https://backoffice.max.com.gt/media/catalog/product/H/D/HDB630BLACK_1_1.jpg?optimize=high&fit=bounds&height=&width="
+   "image": "https://backoffice.max.com.gt/media/catalog/product/H/D/HDB630BLACK_1_1.jpg"
   },
   {
    "id": "https://www.pacifiko.com/compras-en-linea/audifonos-inalambricos-apple-airpods-5-con-cancelacion-de-ruido-color-blanco&pid=YjRmMmUxOD",
@@ -7636,7 +8709,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 7,
    "image": "https://www.macrosistemas.com/wp-content/uploads/4806-1-1.jpg"
   },
@@ -7702,7 +8775,7 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 4,
    "image": "https://www.macrosistemas.com/wp-content/uploads/8787-1-1.webp"
   },
@@ -7790,7 +8863,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15349285_58ae8d50-94c9-40b6-951a-3d7c0f7c9ac2.jpg?v=1730310329"
   },
@@ -7812,7 +8885,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
    "image": "https://cdn.shopify.com/s/files/1/0635/0251/6376/files/IMG-15349258.jpg?v=1730310261"
   },
@@ -7927,6 +9000,28 @@
    "image": "https://img.pacifiko.com/PROD/resize/1/1000x1000/B097DKNS1M.jpg"
   },
   {
+   "id": "https://slickdeals.net/f/20507766-periphio-reaper-gaming-pc-1080p-gaming-bundle-899-97-10-off",
+   "title": "Periphio Reaper Gaming PC 1080p Gaming Bundle –",
+   "store": "slickdeals",
+   "region": "US",
+   "category": "componentes",
+   "category_label": "Componentes PC",
+   "price": 899.97,
+   "currency": "USD",
+   "ref_price": 999.97,
+   "ref_basis": "precio anterior publicado",
+   "prev_price": null,
+   "discount_pct": 10.0,
+   "savings": 100.0,
+   "url": "https://slickdeals.net/f/20507766-periphio-reaper-gaming-pc-1080p-gaming-bundle-899-97-10-off",
+   "targets": [],
+   "new_today": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25T16:37:56-06:00",
+   "history_points": 1,
+   "image": "https://static.slickdealscdn.com/attachment/5/1/9/1/1/6/9/300x300/22869042.thumb"
+  },
+  {
    "id": "https://slickdeals.net/f/20481093-apple-2026-imac-all-in-one-desktop-computer-with-m6-chip-1349",
    "title": "Apple 2026 iMac All-in-One Desktop Computer with M6 chip",
    "store": "slickdeals",
@@ -7944,9 +9039,9 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 1,
-   "image": null
+   "image": "https://static.slickdealscdn.com/attachment/2/0/6/3/0/0/4/300x300/22796217.thumb"
   },
   {
    "id": "https://www.max.com.gt/laptop-lenovo-ideapad-3-15iru8-15-6-fhd-core-i3-1315u-8gb-512gb-ssd-w11-lenovo-82x700gcgj",
@@ -7966,7 +9061,7 @@
    "targets": [],
    "new_today": false,
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 6,
    "image": "https://backoffice.max.com.gt/media/catalog/product/8/2/82X700GCGJ_1_12022026160357_1.jpg"
   },
@@ -7988,9 +9083,9 @@
    "targets": [],
    "new_today": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25T15:38:17-06:00",
+   "last_seen": "2026-12-25T16:37:56-06:00",
    "history_points": 5,
-   "image": null
+   "image": "https://walmartgt.vteximg.com.br/arquivos/ids/1131201/M-4_walmartgt_UTPFAeGhtO_4219872_4.jpg?v=639300928042900000"
   }
  ]
 }

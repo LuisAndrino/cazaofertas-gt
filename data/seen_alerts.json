@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:46:21-06:00",
+ "updated": "2026-12-25T16:51:00-06:00",
  "note": "Sembrado con lo ya enviado al usuario (alertas_4h_pc_seen.json y enviados.csv). Las claves prev: se comparan por tienda+título; las demás por URL.",
  "items": {
   "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi": {
@@ -5108,6 +5108,1056 @@
    "title": "Laptop HP Victus 15 Intel Core i5 8 GB RAM 512 GB SSD",
    "store": "Walmart",
    "sent": "2026-12-25T15:46:21-06:00"
+  },
+  "https://www.amazon.com/dp/B0F1ZW5BGT": {
+   "price": 19.99,
+   "currency": "USD",
+   "title": "Newmen GM611 Mechanical Keyboard,LEDBacklit Wired Gaming Keyboard RedSwitch",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/gurjot-75-hot-swappable-wireless-mechanical-keyboard-with-knob-rgb-pbt-gaming-keyboard-tri-mode-bt5-0-2-4g-usb-c-color-black-gradient-gray&pid=YjJjNGRiYj": {
+   "price": 535.0,
+   "currency": "GTQ",
+   "title": "Gurjot Cream 75% Hot-Swappable Mechanical Keyboard, Tri-Mode BT5.1 2.4G USB-C Wireless Bluetooth Gaming Keyboard, RGB Ba",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://9to5toys.com/2026/12/22/samsung-27-inch-5k-dual-mode-odyssey-g8-gaming-monitor-nearly-50-off/": {
+   "price": 500.0,
+   "currency": "USD",
+   "title": "Samsung’s 27-inch 5K dual-mode Odyssey G8 gaming monitor is nearly 50% off at $500 (Save $450)",
+   "store": "9to5Toys",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Otter-Box-Commuter-Series-iPhone-16-Pro-Max-Case-for-27-free-shipping-w-Prime/22537839.html": {
+   "price": 27.0,
+   "currency": "USD",
+   "title": "OtterBox Commuter Series iPhone 16 Pro Max Case",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.tera.com.gt/products/intel-core-i7-12700k-3-6-ghz-12-nucleos-20-hilos-25-mb-cache-lga1700-socket-caja-sin-refrigerante": {
+   "price": 2487.0,
+   "currency": "GTQ",
+   "title": "Intel Core i7 12700K - 3.6 GHz - 12 núcleos - 20 hilos - 25 MB caché - LGA1700 Socket - Caja (sin refrigerante)",
+   "store": "Tera",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://slickdeals.net/f/20558439-bose-soundlink-home-bluetooth-speaker-light-silver-99-99-free-shipping-costco-com": {
+   "price": 99.99,
+   "currency": "USD",
+   "title": "Bose SoundLink Home Bluetooth Speaker, Light Silver $99.99 free shipping Costco.com",
+   "store": "slickdeals",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Portable-USB-DAC-Headphone-Amplifier-for-101-free-shipping/22537721.html": {
+   "price": 101.0,
+   "currency": "USD",
+   "title": "Portable USB DAC Headphone Amplifier",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/mchose-x9-wireless-gaming-headset-for-pc-ps5-ps4-2-4ghz-usb-bluetooth-7-1-surround-sound-53mm-driver-low-latency-noise-cancelling-mic-multi-platform-compatibility-rgb-headphones-color-black&pid=NzczYWYzZj": {
+   "price": 510.0,
+   "currency": "GTQ",
+   "title": "MCHOSE X9 Wireless Gaming Headset for PC PS5 PS4, 2.4GHz USB Bluetooth, 7.1 Surround Sound, 53mm Driver, Low Latency, No",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://slickdeals.net/f/20563497-tapo-4k-outdoor-pan-tilt-wireless-security-camera-solar-charging-c660-kit-97-33-w-prime": {
+   "price": 97.33,
+   "currency": "USD",
+   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar Charging, C660 KIT $97.33 w/ Prime",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Amazon-Alexa-Photo-Frame-10-1-Digital-Picture-Frame-for-115-free-shipping/22537929.html": {
+   "price": 115.0,
+   "currency": "USD",
+   "title": "Amazon Alexa Photo Frame 10.1\" Digital Picture Frame",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.tera.com.gt/products/hp-keyboard-wireless-white-692t0aa-abm": {
+   "price": 199.0,
+   "currency": "GTQ",
+   "title": "HP 350 WHT Compact Multi-Device Keyboard LNG Esp",
+   "store": "Tera",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Samsung-P9-Express-512-GB-micro-SDXC-Memory-Card-for-90-free-shipping/22535941.html": {
+   "price": 90.0,
+   "currency": "USD",
+   "title": "Samsung P9 Express 512GB microSDXC Memory Card",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/teclado-logitech-mx-keys-mini-inalambrico-minimalista-color-rosa&pid=NWM3MjEwOD": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Teclado Logitech MX Keys Mini Inalámbrico Minimalista Color Rosa",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/products/Shokz/Shokz-Open-Run-Pro-2-Open-Ear-Bone-Conduction-Sport-Headphones/568686.html": {
+   "price": 125.0,
+   "currency": "USD",
+   "title": "Shokz OpenRun Pro 2 Open-Ear Bone Conduction Sport Headphones",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/acer-aspire-vero-14-fhd-slim-laptop-evo-10-core-intel-i7-1255u-thunderbolt4-wi-fi-6e-backlit-kb-fingerprint-1080p-wabcam-bluetooth-5-1-win11-w-mousepad-16gb-ram-1tb-ssd&pid=MWU3MDYxZT": {
+   "price": 7165.0,
+   "currency": "GTQ",
+   "title": "Acer Aspire Vero 14 FHD Slim Laptop, EVO 10-Core Intel i7-1255U, Thunderbolt4, Wi-Fi 6E, Backlit KB, Fingerprint, 1080p ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/pdp-afterglow-wave-wireless-rgb-gaming-controller-for-nintendo-switch-2-nintendo-switch-lite-oled-rgb-led-lighting-app-customization-rechargeable-20-hr-battery-2-mappable-back-buttons-white-nombre-de-estilo-full-motion-wireless-color-white&pid=NjZjZmNhNG": {
+   "price": 455.0,
+   "currency": "GTQ",
+   "title": "PDP Afterglow Wave Wireless RGB Gaming Controller for Nintendo Switch 2 | Nintendo Switch Lite, OLED, RGB LED Lighting, ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/nimo-15-6-fhd-light-gaming-laptop-8-cores-amd-ryzen-7-16gb-ram-512gb-ssd-beat-i7-12650h-up-to-4-75ghz-radeon-680m-100w-fast-pd-backlit-kb-ai-content-creators-student-entertainment-productivity-color-black-set-name-16gb-ram-512gb-ssd&pid=YzY5NTFjN2": {
+   "price": 4510.0,
+   "currency": "GTQ",
+   "title": "NIMO 15.6 FHD R5 AI Student Laptop, Expandable to 4TB, 4 Cores up to 3.7GHz Beat i5-1135G7, 65W Fast PD Fingerprint Back",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/sony-inzone-buds-wireless-noise-cancelling-gaming-earbuds-glass-purple-perfect-for-playstation-5-pc-ps5-switch-mobile-48hr-battery-with-case-low-latency-2-4ghz-usb-c-dongle-truly-wireless&pid=Yjc3ODkyYz": {
+   "price": 1495.0,
+   "currency": "GTQ",
+   "title": "Sony INZONE Buds Wireless Noise Cancelling Gaming Earbuds, Glass Purple | Perfect for PlayStation® 5, PC/PS5/Switch/Mobi",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-usb-c-tune-310c-negro": {
+   "price": 119.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO USB-C TUNE 310C NEGRO",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-usb-c-tune-310c-blue": {
+   "price": 119.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO USB-C TUNE 310C BLUE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-usb-c-tune-310c-blanco": {
+   "price": 119.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO USB-C TUNE 310C BLANCO",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Wyze-Solar-Cam-Pan-2-K-HD-Security-Camera-2-Pack-w-Spotlight-Siren-for-100-free-shipping/22538141.html": {
+   "price": 100.0,
+   "currency": "USD",
+   "title": "Wyze Solar Cam Pan 2K HD Security Camera 2-Pack w/ Spotlight & Siren",
+   "store": "Home Depot",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v2-pro-wireless-gaming-headset-pc-70-hr-battery-white-detachable-mic-pro-tuned-fps-profiles-50mm-drivers-noise-isolating-earcups-w-ultra-soft-memory-foam-for-ps5-switch-2-color-white-estilo-gen-2&pid=MzU3YTBjYz": {
+   "price": 1110.0,
+   "currency": "GTQ",
+   "title": "Razer BlackShark V2 Pro Wireless Gaming Headset, PC, 70 Hr Battery, White | Detachable Mic, Pro-Tuned FPS Profiles, 50mm",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/wireless-headset-with-mic-for-work-bluetooth-headset-with-noise-cancelling-on-ear-headphones-usb-dongle-mute-button-plug-and-play-for-pc-laptop-phone-black-color-black&pid=MjEwZTZiMT": {
+   "price": 360.0,
+   "currency": "GTQ",
+   "title": "Wireless Headset with Mic for Work, Bluetooth Headset with Noise Cancelling | On-Ear Headphones, USB Dongle Mute Button,",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.tera.com.gt/products/sandisk-nintendo-switch-tarjeta-de-memoria-flash-512-gb-uhs-i-u3-class10-microsdxc-uhs-i": {
+   "price": 1109.0,
+   "currency": "GTQ",
+   "title": "SanDisk Nintendo Switch - Tarjeta de memoria flash - 512 GB - UHS-I U3 / Class10 - microSDXC UHS-I",
+   "store": "Tera",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-wireless-y-bluetooth-quantum-360p-blanco": {
+   "price": 549.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO WIRELESS Y BLUETOOTH QUANTUM 360P BLANCO",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambrico-buds-5-bhr8118gl-sz-silver": {
+   "price": 549.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICO BUDS 5 GRAPHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8116gl-sz-silver": {
+   "price": 549.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS BUDS 5 TITANIUM",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/8bitdo-ultimate-3-mode-controller-hall-effect-joysticks-pro-back-buttons-wired-only-for-xbox-series-x-s-xbox-one-compatibility-with-apple-windows-android-officially-licensed-black-color-black&pid=ZTdmYmJlNm": {
+   "price": 595.0,
+   "currency": "GTQ",
+   "title": "8BitDo Ultimate 3-Mode Controller, Hall Effect Joysticks, Pro Back Buttons, Wired Only for Xbox Series X|S Xbox One, Com",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/steelseries-arctis-nova-7p-wireless-gaming-headset-booster-pack-white-mobile-app-control-38-hr-battery-neodymium-magnetic-drivers-2-4ghz-bluetooth-ps5-pc-switch-mobile&pid=ZjMxY2Y4Yj": {
+   "price": 1340.0,
+   "currency": "GTQ",
+   "title": "SteelSeries Arctis Nova 7P Wireless Gaming Headset + Booster Pack - White | Mobile App Control — 38 HR Battery — Neodymi",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hyperx-quadcast-s-rgb-usb-condenser-microphone-for-pc-ps4-ps5-and-mac-anti-vibration-shock-mount-4-polar-patterns-pop-filter-gain-control-gaming-streaming-podcasts-twitch-youtube-discord-nombre-de-estilo-quadcast-s&pid=M2U3NTE2Nz": {
+   "price": 1200.0,
+   "currency": "GTQ",
+   "title": "HyperX QuadCast S RGB USB Condenser Microphone for PC, PS4, PS5 and Mac | Anti-Vibration Shock Mount, 4 Polar Patterns, ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/asus-vivobook-15-laptop-15-6-fhd-ips-business-laptop-computer-windows-11-pro-24gb-ddr5-ram-1-5tb-storage-1tb-ssd-512gb-plusera-docking-set-intel-core-3-100u-i3-1315u-processor-quiet-blue-color-quiet-blue-set-name-24gb-ram-1-5tb-storage&pid=OGNmZGU4ZT": {
+   "price": 6080.0,
+   "currency": "GTQ",
+   "title": "ASUS Vivobook 16 WUXGA IPS Business Student Laptop Computer, AMD Ryzen 5 3501U Processor, 16GB RAM 256GB SSD, Windows 11",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Cyber-Power-PC-Gamer-Master-Ryzen-7-8700-F-Gaming-Desktop-w-Radeon-RX-7700-for-945-free-shipping/22537708.html": {
+   "price": 945.0,
+   "currency": "USD",
+   "title": "CyberPowerPC Gamer Master Ryzen 7 8700F Gaming Desktop w/ Radeon RX 7700",
+   "store": "Best Buy",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/wireless-switch-pro-controller-for-nintendo-switch-controller-cool-rgb-wired-pc-game-joysticks-wireless-ios-gamepads-standard-controllers-android-remote-programmable-nintendo-switch-accessories-color-colorful-light-up&pid=OGVlMDUyYm": {
+   "price": 205.0,
+   "currency": "GTQ",
+   "title": "Svetaecho Controller for Switch 2 Pro (Dack Black) - Color Dark Black",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-blue-jblsndgearclbluam/": {
+   "price": 679.0,
+   "currency": "GTQ",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Blue, JBLSNDGEARCLBLUAM – 050036415590",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-copper-brown/": {
+   "price": 679.0,
+   "currency": "GTQ",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Copper Brown – 050036415569",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-whitejblsndgearclbluam/": {
+   "price": 679.0,
+   "currency": "GTQ",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, WhiteJBLSNDGEARCLBLUAM – 050036415583",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.macrosistemas.com/producto/jbl-soundgear-clips-bluetooth-ip54-black-jblsndgearclblkam/": {
+   "price": 679.0,
+   "currency": "GTQ",
+   "title": "JBL, SoundGear Clips, Bluetooth, IP54, Black, JBLSNDGEARCLBLKAM – 050036415576",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/lian-li-o11-dynamic-evo-xl-rgb-tempered-glass-eatx-full-tower-computer-case-whit&pid=ZjNmODYyM2": {
+   "price": 3795.0,
+   "currency": "GTQ",
+   "title": "LIAN LI O11 Dynamic EVO XL RGB Tempered Glass EATX Full Tower Computer CASE - Whit",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/turtle-beach-airlite-fit-wired-gaming-headset-officially-licensed-for-nintendo-switch-2-nintendo-switch-durable-lightweight-charcoal-blue-red-color-charcoal-red-blue&pid=YjBkZGNkZT": {
+   "price": 220.0,
+   "currency": "GTQ",
+   "title": "Turtle Beach Airlite Fit Wired Gaming Headset for Nintendo Switch 2, Lite | Works with Nintendo Switch OLED, Flip-to-Mut",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambrico-redmni-buds-6-white": {
+   "price": 249.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS REDMI BUDS 6 WHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambrico-redmni-buds-6-black": {
+   "price": 249.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS REDMI BUDS 6 BLACK",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.tera.com.gt/products/hp-headset-usb-g2-stereo": {
+   "price": 160.0,
+   "currency": "GTQ",
+   "title": "HP - Headset - USB G2 Stereo",
+   "store": "Tera",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/spican-switch-2-controller-switch-2-accessories-wireless-pro-controller-with-no-drift-hall-effect-joystick-4-rgb-mode-10h-battery-turbomacro-full-size-hand-curve-design-comfort-for-nintendo-switch-2-games-tamano-7-9-color-black&pid=OGUwZWQwMj": {
+   "price": 385.0,
+   "currency": "GTQ",
+   "title": "Spican Switch 2 Controller, Switch 2 Accessories Wireless Pro Controller with No-drift Hall Effect Joystick, 4 RGB Mode,",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v2-x-gaming-headset-for-pc-3-5mm-audio-jack-white-50mm-drivers-cardioid-mic-memory-foam-cushion-lightweight-comfortable-noise-isolating-earcups-for-mac-ps4-ps5-switch-color-white-tamano-3-5-mm-estilo-pc&pid=NTBkZmQ5Yj": {
+   "price": 380.0,
+   "currency": "GTQ",
+   "title": "Razer BlackShark V2 X Gaming Headset for PC, 3.5mm Audio Jack, White | 50mm Drivers, Cardioid Mic, Memory Foam Cushion, ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/asus-vivobook-s16-touch-laptop-ryzen-ai-9-465-32gb-ddr5-1tb-ssd-win-11-pro-wuxga-1920x1200-120hz-display-backlit-keyboard-with-numpad-ir-camera-facial-recognition-mobile-office-multitasking-tamanodeldiscoduro-1-tb-capacidad-de-memoria-ram-32-0-gb&pid=ZTFmZDQwZT": {
+   "price": 14450.0,
+   "currency": "GTQ",
+   "title": "ASUS Vivobook S16 Touch Laptop Ryzen AI 9 465 32GB DDR5 1TB SSD Win 11 Pro | WUXGA 1920x1200 120Hz Display, Backlit Keyb",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/fractal-design-focus-g-carcasa-para-computadora-de-torre-media-atx-flujo-de-aire-alto-diseno-fractal-2x-ventiladores-led-blancos-de-4-724-in-incluidos-usb-3-0-panel-lateral-de-ventana-color-negro&pid=MzVkNDYzNG": {
+   "price": 1210.0,
+   "currency": "GTQ",
+   "title": "Fractal Design Focus G - Mid Tower Computer Case - ATX - High Airflow - USB 3.0 - Window Side Panel - Black - Color Blac",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-tour-one-m3-black": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS TOUR ONE M3 BLACK",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/nzxt-h3-flow-micro-atx-airflow-pc-case-black-space-efficient-micro-atx-case-with-optimized-airflow-full-size-gpu-support-and-back-connect-motherboard-compatibility-tamano-h3-flow-2025-nombre-de-estilo-non-rgb-fans-color-black&pid=MjE3NzhjMT": {
+   "price": 1005.0,
+   "currency": "GTQ",
+   "title": "NZXT H3 Flow - Micro-ATX Airflow PC Case - Black | Space-efficient Micro-ATX case with Optimized Airflow, Full-Size GPU ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.walmart.com.gt/teclado-hyperx-core-negro-rgb-8/p": {
+   "price": 350.0,
+   "currency": "GTQ",
+   "title": "Teclado gamer HyperX 4P4F5AI Alloy Core RGB",
+   "store": "Walmart",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.walmart.com.gt/audifonos-inalambricos-marley-zion-premium/p": {
+   "price": 262.5,
+   "currency": "GTQ",
+   "title": "Audífonos inalámbricos Marley zion premium colores surtidos",
+   "store": "Walmart",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/xteink-x4-classic-pocket-ereader-ultra-light-68g-4-9mm-thin-reader-gifts-ultra-thin-0-19-design-4-3-e-ink-paper-feel-dual-page-turn-button-shake-magnetic-pogo-pin-attach-extended-battery-life-color-space-black&pid=ZWY2MWI0YW": {
+   "price": 700.0,
+   "currency": "GTQ",
+   "title": "XTEINK X4 Classic Pocket eReader, Ultra-Light 68g 4.9mm Thin,Reader Gifts | Ultra Thin 0.19 Design, 4.3 E Ink Paper-Feel",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.dealnews.com/Acer-Dynamic-USB-C-XLR-Gaming-Microphone-w-AI-Noise-Reduction-for-45-w-Prime-free-shipping/22537948.html": {
+   "price": 45.0,
+   "currency": "USD",
+   "title": "Acer Dynamic USB-C/XLR Gaming Microphone w/ AI Noise Reduction",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/aula-s99-pro-keyboard-tri-mode-bluetooth-2-4g-usb-c-cute-creamy-gaming-keyboard-with-number-pad-smart-screen-media-knob-custom-rgb-mechanical-feel-computer-keyboard-for-mac-xbox-pc-gamer-purple-color-purple-white-tamano-with-screen&pid=ZDI1ZmE2Zm": {
+   "price": 345.0,
+   "currency": "GTQ",
+   "title": "AULA S99 Pro Gaming Keyboard, Cute Creamy Wireless Keyboard | Tri-Mode Bluetooth/2.4G/USB-C Computer Keyboards, Media Kn",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-tune-beam-2-celeste-jbltbeam2tqeam": {
+   "price": 599.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS TUNE BEAM 2 TURQUESA",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.fons.gt/products/black-shark-open-air-audifonos": {
+   "price": 550.0,
+   "currency": "GTQ",
+   "title": "Black Shark Open Air (Audífonos) - Blanco",
+   "store": "Fons",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://slickdeals.net/f/20574729-select-accounts-xbox-wireless-controller-carbon-black-robot-white-32-walmart": {
+   "price": 32.0,
+   "currency": "USD",
+   "title": "Select Accounts: XBOX Wireless Controller (Carbon Black, Robot White)",
+   "store": "Walmart",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/nacon-revolution-5-pro-officially-licensed-playstation-wireless-controller-for-ps5-ps4-pc-hall-effect-joysticks-and-triggers-trigger-stops-mappable-buttons-8-way-and-4-way-d-pad-black-color-black&pid=ZjVmNTI2YW": {
+   "price": 1620.0,
+   "currency": "GTQ",
+   "title": "Nacon Revolution 5 Pro Officially Licensed PlayStation Wireless Controller | For PS5 / PS4 / PC - Hall Effect Joysticks ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/pdp-gaming-rock-candy-wired-power-nintendo-switch-pro-controller-officially-licensed-lite-oled-compatible-gamepad-stormin-cherry-red-nombre-de-estilo-stormin-cherry&pid=Y2FiZGIyNm": {
+   "price": 660.0,
+   "currency": "GTQ",
+   "title": "PDP Gaming Rock Candy Wired Power Nintendo Switch Pro Controller, Officially Licensed Lite/OLED Compatible Gamepad, Stor",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/fastsnail-wireless-controller-for-nintendo-switch-2-1-oled-hall-effect-joystick-p-controller-with-12-rgb-programming-motion-control-gyro-axis-turbo-vibration-screenshot-wake-up&pid=MjExNDYyNz": {
+   "price": 250.0,
+   "currency": "GTQ",
+   "title": "FASTSNAIL Wireless Controller for Nintendo Switch 2/1/OLED | Hall Effect Joystick P-Controller with 12 RGB/Programming/M",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-inalambrico-tour-pro-3-dorado": {
+   "price": 1849.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO INALAMBRICO TOUR PRO 3 DORADO",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hyperx-cloud-iii-wireless-gaming-headset-for-pc-ps5-ps4-up-to-120-hour-battery-2-4ghz-wireless-spatial-audio-53mm-angled-drivers-memory-foam-durable-frame-10mm-microphone-black-red-color-black-red-tamano-regular-estilo-wireless&pid=MWUzZWU2Yz": {
+   "price": 1595.0,
+   "currency": "GTQ",
+   "title": "HyperX Cloud III Wireless – Gaming Headset for PC, PS5, PS4, up to 120-hour Battery, 2.4GHz Wireless, Spatial Audio, 53m",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.walmart.com.gt/control-ps5-dualsense-rythm-blue-gt3517-4-1/p": {
+   "price": 700.0,
+   "currency": "GTQ",
+   "title": "Control Ps5 Dualsense Rythm Blue",
+   "store": "Walmart",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.macrosistemas.com/producto/jbl-tour-pro-3-reproduccion-44-horas-bluetooth-resistencia-al-agua-ip55-negro/": {
+   "price": 1572.0,
+   "currency": "GTQ",
+   "title": "JBL, Tour Pro 3, Reproducción 44 Horas, Bluetooth, Resistencia al Agua IP55, Negro – 050036402392",
+   "store": "Macrosistemas",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/kingston-fury-impact-64gb-2x32gb-5600mt-s-ddr5-cl40-laptop-memory-kit-of-2-lower-power-comsumption-intel-xmp-3-0-plug-n-play-kf556s40ibk2-64-nombre-de-estilo-kit-of-2-tamano-64gb&pid=NzgxMjAzMz": {
+   "price": 12195.0,
+   "currency": "GTQ",
+   "title": "Kingston FURY Impact 64GB (2x32GB) 5600MT/s DDR5 CL40 Laptop Memory Kit of 2 | Lower Power Comsumption | Intel XMP 3.0 |",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifono-vibe-beam-2-nc-blanco-1": {
+   "price": 349.0,
+   "currency": "GTQ",
+   "title": "AUDIFONO VIBE BEAM 2 NC BLANCO",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-white": {
+   "price": 349.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 WHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-pink": {
+   "price": 349.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 40H PINK",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-vibe-buds-2-40h-celeste": {
+   "price": 349.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS VIBE BUDS 2 40H CELESTE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/casio-gm-b2100d-1ajf-g-shock-ga-2100-series-full-metal-model-with-smartphone-link-mens-watch-shipped-from-japan-aug-2022-model-silver-modern-silver-modern&pid=YjkzMGFhNm": {
+   "price": 4685.0,
+   "currency": "GTQ",
+   "title": "Casio GM-B2100D-1AJF [G-Shock GA-2100 Series Full Metal Model with Smartphone Link] Mens Watch Shipped from Japan Aug 20",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.intelaf.com/precios_stock_detallado/aud-raz-wlhhhyp": {
+   "price": 775.0,
+   "currency": "GTQ",
+   "title": "Audifono Inalambrico Gaming Marca Razer Modelo Hammerhead Hyperspeed TWS Compatible Con PS5",
+   "store": "Intelaf",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.fons.gt/products/redmi-buds-8-active-audifonos": {
+   "price": 175.0,
+   "currency": "GTQ",
+   "title": "Redmi Buds 8 Active (Audífonos) - Azul",
+   "store": "Fons",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.fons.gt/products/realme-buds-air-8": {
+   "price": 400.0,
+   "currency": "GTQ",
+   "title": "Realme Buds Air 8 - Dorado",
+   "store": "Fons",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-barracuda-x-chroma-wireless-rgb-multi-platform-gaming-headset-black-70-hour-battery-40mm-drivers-hyperclear-mic-2-4ghz-bluetooth-5-3-for-pc-mac-ps5-switch-2-smartphone-color-black&pid=YzFiNTljOT": {
+   "price": 1025.0,
+   "currency": "GTQ",
+   "title": "Razer Barracuda X Chroma, Wireless RGB Multi-Platform Gaming Headset, Black | 70-Hour Battery, 40mm Drivers, HyperClear ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.walmart.com.gt/control-nintendo-switch-2-pro-gt8155-4-0/p": {
+   "price": 1000.0,
+   "currency": "GTQ",
+   "title": "Control Nintendo Switch 2 Pro",
+   "store": "Walmart",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/alienware-27-4k-dual-resolution-gaming-monitor-aw2725qf-4k-at-180hz-and-fhd-at-360hz-0-5ms-gtg-1ms-gtg-extreme-mode-vesa-adaptivesync-nvidia-g-sync-compatible-hdmi-dp-usb-3-2-gen1-black-tamanodelapantalla-27-4-inches-resolucion-maxima&pid=YjBjODYxMD": {
+   "price": 4320.0,
+   "currency": "GTQ",
+   "title": "Alienware 27 4K Dual-Resolution Gaming Monitor - AW2725QF - 4K at 180Hz and FHD at 360Hz, 0.5ms GTG 1ms GTG (Extreme Mod",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/xteink-x4-classic-ereader-68g-lighter-4-9mm-thinner-4-3-developer-friendly-ultra-thin-0-19-design-dual-page-turn-button-shake-magnetic-pogo-pin-attach-920mha-extended-battery-life-paper-feel-e-ink-color-mist-grey&pid=NWJlMjY5Nz": {
+   "price": 700.0,
+   "currency": "GTQ",
+   "title": "XTEINK X4 Classic 4.3 Mini e Reader,68g Lighter,4.9mm Thinner,eBook Reader | Ultra Thin 0.19 Design, Dual Page Turn Butt",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.elektra.com.gt/bocina-xiaomi-sound-party-ns7-gl-negra-5005037/p": {
+   "price": 795.0,
+   "currency": "GTQ",
+   "title": "Bocina Bluetooth Portátil Xiaomi Sound Party NS7-GL 50W Bluetooth 5.4 IP67 20 Horas Continuas de Uso, Color Negro",
+   "store": "Elektra",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-redmi-buds-5-white-bhr7628gl": {
+   "price": 239.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS REDMI BUDS 5 WHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.fons.gt/products/black-shark-rokas-5-audifonos": {
+   "price": 300.0,
+   "currency": "GTQ",
+   "title": "Black Shark Rokas 5 (Audífonos) - Blanco",
+   "store": "Fons",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hp-business-tower-desktop-pc-intel-i5-processor-16gb-ram-1tb-ssd-windows-11-copilot-ai-wifi-adapter-keyboard-mouse-included-smooth-multitasking-office-productivity-data-processing-set-name-16gb-ram-1tb-pcie-ssd&pid=ZDNiYTJiZT": {
+   "price": 8685.0,
+   "currency": "GTQ",
+   "title": "HP Business Tower Desktop PC, Intel i5 Processor, 16GB RAM, 1TB SSD | Windows 11 Pro, Copilot AI, Keyboard Mouse, Smooth",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/steelseries-arctis-nova-7-wireless-gen-2-gaming-headset-black-real-time-app-control-50-hr-play-neodymium-drivers-mix-2-4ghz-bluetooth-pc-ps5-ps4-switch-1-2-mobile-estilo-pc-playstation-color-black&pid=YzA0OWY0Mz": {
+   "price": 1545.0,
+   "currency": "GTQ",
+   "title": "SteelSeries Arctis Nova 7 Wireless Gen 2 Gaming Headset - Black | Real-Time App Control, 50+ HR Play, Neodymium Drivers,",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/view-270-plus-tg-argb-snow-mid-tower-e-atx-case-3x120mm-argb-fans-included-support-up-to-360mm-radiator-front-side-dual-tempered-glass-panel-ca-1y7-00m6wn-01-3-year-warranty-nombre-de-estilo-view-270-color-white&pid=NWY4ZDJmYm": {
+   "price": 1760.0,
+   "currency": "GTQ",
+   "title": "Thermaltake View 270 Plus TG ARGB Snow Mid Tower E-ATX Case; 3x120mm ARGB Fans Included; Support Up to 360mm Radiator; F",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/gpd-pocket-3-mini-laptop-with-included-stylus-gold-7505-cpu-16gb-lpddr4x-ram-512gb-nvme-ssd-1920x1200p-touch-screen-windows-11-wi-fi-6e-bluetooth-5-3-modular-handheld-pc&pid=NDM0ZDExMW": {
+   "price": 8740.0,
+   "currency": "GTQ",
+   "title": "GPD Pocket 3 Mini Laptop with Included Stylus, Gold 7505 CPU, 16GB LPDDR4x RAM, 512GB NVMe SSD, 1920x1200p Touch Screen;",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-sense-lite-white": {
+   "price": 649.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS SENSE LITE WHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-sense-lite-celeste": {
+   "price": 649.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS SENSE LITE CELESTE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-mini-a17-pro-mxpr3cl-a": {
+   "price": 5999.0,
+   "currency": "GTQ",
+   "title": "iPad mini Wi-Fi + Cellular 128 GB - Morado (A17 Pro)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-air-de-13-pulgadas-m4-mh9e4cl-a": {
+   "price": 8999.0,
+   "currency": "GTQ",
+   "title": "iPad Air de 13 pulgadas Wi-Fi + Cellular 128 GB - Azul (M4)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.intelaf.com/precios_stock_detallado/tec-log-btmxmeg": {
+   "price": 684.0,
+   "currency": "GTQ",
+   "title": "Teclado Bluetooth Marca Logitech Modelo MX Keys Mini En Espanol Color Gris",
+   "store": "Intelaf",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v3-pro-wireless-anc-gaming-headset-for-pc-full-band-mic-50mm-driver-2-4-ghz-bluetooth-usb-3-5mm-works-with-pc-mac-ps5-nintendo-switch-long-battery-life-niko-edition-estilo-pc-color-niko-edition&pid=ZTY2MjU4OT": {
+   "price": 2245.0,
+   "currency": "GTQ",
+   "title": "Razer BlackShark V3 Pro Wireless ANC Gaming Headset for PC, Niko Edition | Full Band Mic, 50mm Drivers, 2.4 GHz, Bluetoo",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hori-nintendo-switch-wireless-horipad-teal-officially-licensed-by-nintendo-nintendo-switch&pid=NzBmNzFiZT": {
+   "price": 410.0,
+   "currency": "GTQ",
+   "title": "Hori Nintendo Switch Wireless HORIPAD (Teal) - Officially Licensed By Nintendo - Nintendo Switch",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hyperkin-duchess-wired-controller-for-xbox-series-x-s-xbox-one-windows-10-11-pc-with-hall-effect-joysitcks-audio-jack-impulse-triggers-black-officially-licensed-color-black&pid=YmNjNzFjZW": {
+   "price": 430.0,
+   "currency": "GTQ",
+   "title": "Hyperkin - DuchesS Wired Controller for XBOX Series X|S, XBOX One, Windows 10|11, PC, with Hall Effect Joysitcks, Audio ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambricos-buds-5-bhr8117gl-sz-white": {
+   "price": 549.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICOS BUDS 5 WHITE",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/nacon-revolution-5-pro-officially-licensed-playstation-wireless-controller-for-ps5-ps4-pc-hall-effect-joysticks-and-triggers-trigger-stops-mappable-buttons-8-way-and-4-way-d-pad-field-camo-color-field-camo&pid=NzRiY2EwYm": {
+   "price": 1625.0,
+   "currency": "GTQ",
+   "title": "Nacon Revolution 5 Pro Officially Licensed PlayStation Wireless Controller | For PS5 / PS4 / PC - Hall Effect Joysticks ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hbestore-10-1inch-laptop-quad-core-processor-with-android-12-0-os-2gb-ram-64gb-emmc-built-in-camera-wifi-usb-interface-tpye-c-charging-for-learning-and-entertainment-black-2gb-64gb-color-black-2gb-64gb&pid=NTQzN2ZlZj": {
+   "price": 1115.0,
+   "currency": "GTQ",
+   "title": "HBESTORE 10.1 Inch Mini Laptop for Kids, Android 12, Quad Core, Black | Netbook for students home learning, 2GB RAM 64GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/e-book-reader-pocket-bookstore-6-inch-hd-touchscreen-reader-portable-and-eye-friendly-for-commuting-traveling-relaxing-4g-tamano-4-gb&pid=ZWIzM2JlZT": {
+   "price": 970.0,
+   "currency": "GTQ",
+   "title": "E Book Reader, Pocket Bookstore, 6 Inch HD Touchscreen Reader, Portable and Eye Friendly, for Commuting, Traveling, Rela",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-mini-a17-pro-mxpt3cl-a": {
+   "price": 6999.0,
+   "currency": "GTQ",
+   "title": "iPad mini Wi-Fi + Cellular 256 GB - Gris espacial (A17 Pro)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-mini-a17-pro-mxpy3cl-a": {
+   "price": 6999.0,
+   "currency": "GTQ",
+   "title": "iPad mini Wi-Fi + Cellular 256 GB - Morado (A17 Pro)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-mini-a17-pro-mxpx3cl-a": {
+   "price": 6999.0,
+   "currency": "GTQ",
+   "title": "iPad mini Wi-Fi + Cellular 256 GB - Blanco estelar (A17 Pro)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-mini-a17-pro-mxpw3cl-a": {
+   "price": 6999.0,
+   "currency": "GTQ",
+   "title": "iPad mini Wi-Fi + Cellular 256 GB - Azul (A17 Pro)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/turtle-beach-atlas-air-wireless-open-back-pc-gaming-headset-pc-ps5-ps4-mobile-24-bit-high-fidelity-audio-broadcast-grade-mic-bluetooth-floating-earcup-memory-foam-cushions-50-hr-battery-color-black-edicion-atlas-air-pc&pid=MmVlNzYwNz": {
+   "price": 1535.0,
+   "currency": "GTQ",
+   "title": "Turtle Beach Atlas Air Wireless Open-Back Headset for PC, PS5, PS4, Mobile | PlayStation, 24-Bit High-Fidelity Audio, Ad",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/garmin-hrm-200-tamano-m-xl&pid=OTE0ZDI2Nm": {
+   "price": 755.0,
+   "currency": "GTQ",
+   "title": "Garmin HRM 200 - Tamaño M-XL",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/antec-vsk2000-u3-us-black-micro-atx-computer-case-92-mm-temperature-controlled-fan-included&pid=OTA4YWIzYT": {
+   "price": 955.0,
+   "currency": "GTQ",
+   "title": "Antec VSK2000-U3_US Mini Tower Micro ATX PC Case | Compact Micro ATX Design, 92mm Temperature-Controlled Fan Included, U",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/powera-nano-wired-controller-for-nintendo-switch-toon-link-nintendo-switch-oled-model-gamepad-game-controller&pid=MWMwNGE2Yj": {
+   "price": 350.0,
+   "currency": "GTQ",
+   "title": "PowerA Nano Wired Controller for Nintendo Switch - Toon Link, Nintendo Switch - OLED Model, Gamepad, game controller, Co",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/wireless-headset-with-mic-for-work-bluetooth-headset-with-microphone-noise-cancelling-mute-button-wireless-headphones-with-mic-for-work-from-home-office-pc-call-center-computer-laptop-teams-zoom&pid=MzIxN2M2Mz": {
+   "price": 720.0,
+   "currency": "GTQ",
+   "title": "Wireless Headset with Mic for Work, Bluetooth Headset with Microphone (Noise Cancelling Mute Button), Wireless Headphone",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/lenovo-ideapad-laptop-intel-10-core-i7-13620h-16gb-ddr5-512gb-pcie-ssd-15-3-fhd-wifi-6-bt-5-2-slate-type-c-hub-windows-11-home-fast-charge-2026-ai-pc-for-business-home-office-set-name-16gb-ddr5-512gb-pcie-ssd&pid=MGFhYWZiZT": {
+   "price": 8055.0,
+   "currency": "GTQ",
+   "title": "Lenovo IdeaPad Laptop, Intel 10-Core i7-13620H, 16GB DDR5, 512GB PCIe SSD | 15.3 FHD+, WiFi 6 BT 5.2, Slate, Type-C HUB,",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://click.gt/products/audifonos-inalambrico-live-flex-azul": {
+   "price": 1099.0,
+   "currency": "GTQ",
+   "title": "AUDIFONOS INALAMBRICO LIVE FLEX - AZUL",
+   "store": "Click",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/hubble-connected-gobaby-pro-baby-camera-monitor-w-5-hd-home-display-wifi-on-off-covered-face-rollover-detection-true-cry-alerts-sleep-training-smart-soother-w-flexible-mount-wall-mount&pid=MTgyNTllMG": {
+   "price": 1670.0,
+   "currency": "GTQ",
+   "title": "HUBBLE CONNECTED GoBaby Pro Baby Camera Monitor w/ 5” HD Home Display | WiFi On-Off, Covered Face Rollover Detection, Tr",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://bensbargains.com/bargain/acemagic-k1-ryzen-5-16gb-ram-1tb-ssd-wi-fi-6-mini-pc-1107391/": {
+   "price": 391.0,
+   "currency": "USD",
+   "title": "ACEMAGIC K1 Ryzen 5 / 16GB RAM / 1TB SSD / Wi-Fi 6 Mini PC $391 at Amazon",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/timex-mens-ironman-classic-43mm-watch-color-black-orange&pid=YjZhYWRjZm": {
+   "price": 545.0,
+   "currency": "GTQ",
+   "title": "Timex Mens Ironman Triathlon Classic 43mm Watch - Color Black/Orange - Colordelaesfera Multicolor",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/dagaladoo-side-printed-keycap-pbt-keycaps-double-shot-shine-through-custom-keycap-75-percent-131-key-cherry-profile-dye-sub-keycaps-for-machine-keyboard-caps-violet-only-keycaps-color-violet&pid=ZjA0MGMwND": {
+   "price": 265.0,
+   "currency": "GTQ",
+   "title": "dagaladoo Purple Keyboard keycaps,Double Shot PBT keycaps | Shine Through Keycaps dye-sub,Side Print,Cherry Profile keyc",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/freenove-development-kit-for-esp32-s3-esp32-s3-cam-included-dual-core-32-bit-240-mhz-microcontroller-onboard-camera-wireless-touch-screen-stereo-speakers-heart-rate-sensor-tutorial-code&pid=ZGE4ZDNlND": {
+   "price": 605.0,
+   "currency": "GTQ",
+   "title": "Freenove Development Kit for ESP32-S3 ESP32 S3 CAM (Included), Dual-core 32-bit 240 MHz Microcontroller, Onboard Camera ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.intelaf.com/precios_stock_detallado/tec-log-mx382er": {
+   "price": 286.0,
+   "currency": "GTQ",
+   "title": "Teclado Bluetooth Marca Logitech Modelo Pebble Keys 2 K380S Multi-Dispositivo Color Rosa En Espanol",
+   "store": "Intelaf",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/kingston-fury-renegade-white-rgb-16gb-6400mt-s-cl32-ddr5-dimm-infrared-syncing-fury-ctrl-software-overclocking-intel-xmp-3-0-single-module-kf564c32rwa-16-nombre-de-estilo-6400-mt-s-tamano-16gb&pid=N2EyNzI4MD": {
+   "price": 3470.0,
+   "currency": "GTQ",
+   "title": "Kingston FURY Renegade White RGB 16GB 6400MT/s CL32 DDR5 DIMM | Infrared Syncing | FURY CTRL Software | Overclocking | I",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/tatybo-gaming-headset-for-ps4-ps5-switch-pc-mobile-xbox-with-noise-canceling-mic-wired-gaming-headset-with-rgb-light-stereo-surround-sound-color-white-purple&pid=ODNiODFkZm": {
+   "price": 240.0,
+   "currency": "GTQ",
+   "title": "Tatybo Gaming Headset for PS5 PC, Noise Canceling Mic, RGB, Purple | Over Ear, Deep Bass Stereo Sound for FPS, Battle Ro",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.elektra.com.gt/bocina-jbl-clip-5-jblclip5redam-5005033/p": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Bocina Portátil JBL Bluetooth con Clip Integrado JBLCLIP5REDAM Roja",
+   "store": "Elektra",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.elektra.com.gt/bocina-jbl-clip-5-jblclip5bluam-5005007/p": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Bocina Portátil JBL Bluetooth con Clip 5 Integrado JBLCLIP5BLUAM Azul",
+   "store": "Elektra",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.elektra.com.gt/bocina-jbl-clip-5-jblclip5blkam-5004990/p": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Bocina Portátil JBL Bluetooth con Clip Integrado JBLCLIP5BLKAM Negra",
+   "store": "Elektra",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-air-de-13-pulgadas-m4-mh5u4cl-a": {
+   "price": 8999.0,
+   "currency": "GTQ",
+   "title": "iPad Air de 13 pulgadas Wi-Fi 256 GB - Gris espacial (M4)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/asus-prime-ap201-micro-atx-pc-case-supports-radiators-up-to-360mm-graphics-cards-up-to-338mm-long-33-liter-quasi-filter-mesh-panels-tool-free-side-panels-nombre-de-estilo-ap201-micro-atx-tamano-mesh-black&pid=YzMwNTg2ND": {
+   "price": 1095.0,
+   "currency": "GTQ",
+   "title": "ASUS Prime AP201 Micro-ATX PC Case | Supports Radiators up to 360mm Graphics Cards up to 338mm Long, 33-Liter, Quasi-Fil",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v3-wireless-gaming-headset-for-pc-50mm-drivers-super-wideband-mic-2-4-ghz-bluetooth-usb-works-with-mac-ps5-nintendo-switch-smartphone-70-hr-battery-white-estilo-pc-color-white&pid=YWY1NGFmZT": {
+   "price": 1235.0,
+   "currency": "GTQ",
+   "title": "Razer BlackShark V3 Wireless PC Gaming Headset, 50mm Drivers, White | 10 ms Ultra-Low Latency, 50mm Drivers, 2.4 GHz, Bl",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.tomshardware.com/3d-printing/save-usd100-on-bambu-labs-award-winning-p2s-3d-printer-and-ams-2-pro-multicolor-combo-at-best-buy-now-just-usd649": {
+   "price": 649.0,
+   "currency": "USD",
+   "title": "Save $100 on Bambu Lab's award-winning P2S 3D printer and AMS 2 Pro multicolor combo at Best Buy — now just",
+   "store": "Best Buy",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/xteink-x3-3-7-pocket-e-ink-ebook-reader-58g-magnetic-mini-ereader-devices-ultra-thin-0-2-design-with-magnetic-pogo-pin-charging-gyroscope-page-turn-16gb-storage-and-distraction-free-reading-color-mist-gray&pid=YzU0NjFhYj": {
+   "price": 710.0,
+   "currency": "GTQ",
+   "title": "XTEINK X3 3.7 Pocket E-Ink eBook Reader,58g,Magnetic, Mini eReader Devices | Ultra-Thin 0.2 Design with Magnetic pogo-pi",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-air-de-11-pulgadas-m4-mh304cl-a": {
+   "price": 6499.0,
+   "currency": "GTQ",
+   "title": "iPad Air de 11 pulgadas Wi-Fi 128 GB - Gris espacial (M4)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://ishop.gt/products/ipad-air-de-11-pulgadas-m4-mh344cl-a": {
+   "price": 6499.0,
+   "currency": "GTQ",
+   "title": "iPad Air de 11 pulgadas Wi-Fi 128 GB - Morado (M4)",
+   "store": "iShop",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/pdp-gaming-wired-pro-controller-faceplate-black-mario-star-nintendo-switch-faceoff&pid=MmE5YmNlOT": {
+   "price": 330.0,
+   "currency": "GTQ",
+   "title": "PDP Gaming Wired Pro Controller Faceplate: Black Mario Star - Nintendo Switch Faceoff - Color Mario Star",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/gigabyte-aorus-geforce-rtx-3080-master-10g-rev3-0-graphics-card-max-covered-cooling-lhr-10gb-320-bit-gddr6x-gv-n3080aorus-m-10gd-rev3-0-video-card&pid=Y2QwMDY4Yj": {
+   "price": 11700.0,
+   "currency": "GTQ",
+   "title": "GIGABYTE AORUS GeForce RTX 3080 Master 10G (REV3.0) Graphics Card, Max Covered Cooling, LHR, 10GB 320-bit GDDR6X, GV-N30",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/maono-g1-neo-gaming-audio-mixer-audio-interface-with-xlr-input-48v-rgb-bluetooth-4-custom-soundpads-live-streaming-podcasting-voice-effects-ps5-tiktok-live-pc-streams-gamers-white-set-name-g1-neo-mixer-white&pid=NjQ4NzM2Nz": {
+   "price": 575.0,
+   "currency": "GTQ",
+   "title": "MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input 48V | RGB, Bluetooth, 4 custom soundpads, live streaming,",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/2-bay-diy-nas-kit-x86-home-server-intel-quad-core-16gb-ram-dual-sata-pcie-x4-expansion-docker-ready-plex-home-assistant&pid=NTM0N2FjN2": {
+   "price": 2230.0,
+   "currency": "GTQ",
+   "title": "ZimaBoard SE Mini NAS Server,Personal Home Storage Private Cloud,16GB RAM | 64GB eMMC,Dual SATA,ZimaOS Preinstalled,Dock",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/crucial-ram-8gb-ddr4-2666-mhz-cl19-memory-for-mac-ct8g4s266m&pid=MmYxNDFhMD": {
+   "price": 680.0,
+   "currency": "GTQ",
+   "title": "Crucial RAM 8GB DDR4 2666MHz CL19 Memory for Mac CT8G4S266M - Tamaño 8GB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://slickdeals.net/f/20584320-2-pack-solar-security-cameras-wireless-outdoor-5g-2-4ghz-wifi-2k-hd-49-99-w-prime": {
+   "price": 49.99,
+   "currency": "USD",
+   "title": "2 Pack Solar Security Cameras Wireless Outdoor, 5G&2.4GHz WiFi, 2K HD $49.99 w/ Prime",
+   "store": "Amazon",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/fifine-streaming-gaming-usb-microphone-kit-pc-condenser-rgb-mic-compatible-with-ps4-ps5-plug-and-play-for-music-recording-online-game-discord-twitch-with-pop-filter-shock-mount-a6t-white-color-white&pid=ZDE4OTQ0YW": {
+   "price": 610.0,
+   "currency": "GTQ",
+   "title": "FIFINE A6TW Gaming USB Microphone Kit, RGB Condenser Mic for PC Streaming | Mute Button, Gain Knob, Cardioid pickup, Plu",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/asus-chromebook-flip-c433-laptop-2-en-1-pantalla-tactil-fhd-nanoedge-de-14-pulgadas-procesador-intel-core-m3-8100y-8-gb-de-ram-64-gb-de-almacenamiento-emmc-teclado-retroiluminado-plata-chrome-os-c433ta-as384t&pid=ZGVhMTQwZj": {
+   "price": 4755.0,
+   "currency": "GTQ",
+   "title": "ASUS Chromebook Flip C433 2 in 1 Laptop, 14 Touchscreen FHD NanoEdge Display, Intel Core m3-8100Y Processor, 8GB RAM, 64",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.elektra.com.gt/televisor-lg-smart-tv-led-uhd-43-1012933/p": {
+   "price": 2195.0,
+   "currency": "GTQ",
+   "title": "Televisor Smart TV LED UHD 4K 43 Pulgadas LG 43NU850BPSA con Procesador a7 AI Gen9, webOS 26, Calidad en Movimiento de 6",
+   "store": "Elektra",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.max.com.gt/computadora-hp-aio-omnistudio-24-cv0052la-23-8-fhd-amd-ryzen-5-40-8gb-ram-512gb-ssd-w11-hp-hp24cv0052la": {
+   "price": 7499.0,
+   "currency": "GTQ",
+   "title": "Computadora HP AIO OmniStudio 24-cv0052la, 23.8\" FHD, AMD Ryzen 5 40, 8GB RAM, 512GB SSD, W11",
+   "store": "Max",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/cyberpowerpc-gaming-pc-intel-core-i7-14700f-geforce-rtx-5060-ti-8gb-gamer-xtreme-16gb-ddr5-1tb-pcie-4-0-ssd-wifi-ready-windows-11-home-gxivr8040a19-descripcion-del-procesador-intel-core-i7-14700f-procesador-de-graficos-geforce-rtx-5060-ti&pid=ZWJkMGU5Zj": {
+   "price": 14845.0,
+   "currency": "GTQ",
+   "title": "CyberPowerPC Gaming PC, Intel Core i7-14700F, GeForce RTX 5060 Ti 8GB | Gamer Xtreme, 16GB DDR5, 1TB PCIe 4.0 SSD, WiFi ",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.intelaf.com/precios_stock_detallado/tec-log-mx382eb": {
+   "price": 295.0,
+   "currency": "GTQ",
+   "title": "Teclado Inalambrico Marca Logitech Modelo Pebble Keys 2 K380S Multi-Dispositivo Color Blanco En Espanol ConexionBluetoot",
+   "store": "Intelaf",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/g-skill-ripjaws-ddr5-so-dimm-series-ddr5-ram-32gb-1x32gb-5600mt-s-cl46-45-45-89-1-10v-unbuffered-non-ecc-notebook-laptop-memory-sodimm-f5-5600s4645a32gx1-rs-tamano-32gb-1x32gb-nombre-de-estilo-ddr5-5600-cl46-45-45-89-color-black&pid=ZWI2MzQ2ZG": {
+   "price": 5125.0,
+   "currency": "GTQ",
+   "title": "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32GB (1x32GB) Up to 5600MT/s CL46-45-45-89 1.10V Unbuffered Non-ECC Noteboo",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/razer-blackshark-v3-pro-wireless-anc-gaming-headset-for-pc-black-full-band-mic-50mm-drivers-2-4-ghz-bluetooth-usb-3-5mm-works-with-mac-ps5-nintendo-switch-smartphone-70-hr-battery-estilo-pc-color-black&pid=Y2M2ZWI4MT": {
+   "price": 2575.0,
+   "currency": "GTQ",
+   "title": "Razer BlackShark V3 Pro Wireless ANC Gaming Headset for PC, Black | Full Band Mic, 50mm Drivers, 2.4 GHz, Bluetooth, USB",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/azza-csaz-490-torrent-gaming-atx-mid-tower-computer-case-tempered-glass-panel&pid=OTU2ZWQ4OD": {
+   "price": 1220.0,
+   "currency": "GTQ",
+   "title": "AZZA CSAZ-490 Torrent/Gaming/ATX Mid-Tower/Computer Case/Tempered Glass Panel",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/samsung-870-evo-sata-ssd-250gb-2-5-internal-solid-state-drive-upgrade-desktop-pc-or-laptop-memory-and-storage-for-it-pros-creators-everyday-users-mz-77e250b-am-capacidad-250gb&pid=YjNlZTlkNj": {
+   "price": 1415.0,
+   "currency": "GTQ",
+   "title": "Samsung 870 EVO SATA SSD 250GB 2.5” Internal Solid State Drive, Upgrade Desktop PC or Laptop Memory and Storage for IT P",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/aikeec-usb-handbrake-clamp-for-pc-sim-racing-games-g25-g27-g29-t500-fanatecosw-dirt-rally-windows-red-xbox-tamano-xbox-color-red&pid=YTBlZGVjZT": {
+   "price": 1365.0,
+   "currency": "GTQ",
+   "title": "aikeec USB Handbrake Red with Clamp for Xbox G920, PC G25 G27 G29 G920 | Sim Racing Handbrake Red with Clamp for PC, com",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/steelseries-arctis-nova-5-wireless-multi-system-gaming-headset-white-neodymium-magnetic-drivers-100-audio-presets-60-hr-battery-2-4ghz-or-bt-gen2-x-mic-pc-ps5-ps4-switch-mobile-estilo-pc-color-white&pid=MmVkODVjZD": {
+   "price": 1245.0,
+   "currency": "GTQ",
+   "title": "SteelSeries Arctis Nova 5 Wireless Multi-System Gaming Headset - White | Neodymium Magnetic Drivers — 100+ Audio Presets",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/turtle-beach-stealth-700-gen-3-wireless-multiplatform-amplified-gaming-headset-for-ps5-ps4-pc-mobile-60mm-drivers-ai-noise-cancelling-mic-bluetooth-80-hr-battery-dual-transmitters-white-color-white-edicion-stealth-700-ps&pid=YmQ5ZjgwMj": {
+   "price": 1610.0,
+   "currency": "GTQ",
+   "title": "Turtle Beach Stealth 700 Wireless Multiplatform Gaming Headset for PS5 PC | PlayStation, PS4, Bluetooth, 60mm Dual Drive",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/asus-tuf-gaming-gt502-atx-full-tower-pc-case-dual-chamber-tool-free-side-panel-modular-design-2-way-gpu-mounting-compatible-360mm-and-280mm-radiator-compatible-2-year-warranty-nombre-de-estilo-gt502-black-support-13x-fans-tamano-atx&pid=YTViODZmZT": {
+   "price": 2335.0,
+   "currency": "GTQ",
+   "title": "ASUS TUF Gaming GT502 ATX Mid Tower Gaming PC Case | Dual Chamber Design, 360mm Radiators 400mm Graphics Cards, USB 20Gb",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/dell-optiplex-7000-7010-mff-1-2l-micro-form-factor-business-desktop-computer-intel-hexa-core-i5-12500t-beat-i7-11700t-16gb-ddr4-ram-512gb-pcie-ssd-wifi-6-bluetooth-windows-11-pro-tamano-16gb-ddr4-ram-512gb-pcie-ssd&pid=ODE2YzI0MD": {
+   "price": 9240.0,
+   "currency": "GTQ",
+   "title": "Dell OptiPlex 7000 7010 MFF 1.2L Micro Form Factor Business Desktop Computer, Intel Hexa-Core i5-12500T (Beat i7-11700T)",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/g-skill-ripjaws-ddr5-so-dimm-series-ddr5-ram-32gb-2x16gb-up-to-4800mt-s-cl40-39-39-76-1-10v-unbuffered-non-ecc-notebook-laptop-memory-so-dimm-f5-4800s4039a16ga2-rs-tamano-32gb-2x16gb-nombre-de-estilo-ddr5-4800-cl40-39-39-76-color-black&pid=Yzk4YWU4MW": {
+   "price": 5125.0,
+   "currency": "GTQ",
+   "title": "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32GB (2x16GB) Up to 4800MT/s CL40-39-39-76 1.10V Unbuffered Non-ECC Noteboo",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/skytech-gaming-pc-desktop-intel-i5-14400f-rtx-5060-16gb-ram-1tb-ssd-windows-11-nvme-ssd-ddr5-6000-750w-gold-psu-wi-fi-5-archangel-5-series-color-white-nombre-de-estilo-14400f-5060&pid=MGUxOTJhOD": {
+   "price": 13195.0,
+   "currency": "GTQ",
+   "title": "Skytech Gaming PC Desktop, Intel i5 14400F, RTX 5060, 16GB RAM, 1TB SSD | Windows 11, NVMe SSD, DDR5 6000, 750W GOLD PSU",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/capture-card-4k-hdmi-video-capture-card-game-capture-card-1080p-60fps-video-capture-device-hdmi-to-usb-3-0-capture-card-for-streaming-work-with-camera-xbox-ps4-ps5-pc-obs-color-black&pid=MDhlNzgzYW": {
+   "price": 270.0,
+   "currency": "GTQ",
+   "title": "Capture Card, 4K HDMI Video Capture Card, 1080P 60FPS Game Capture Card | 2K 30FPS Video Audio Capture Device,HDMI to US",
+   "store": "Pacifiko",
+   "sent": "2026-12-25T16:51:00-06:00"
+  },
+  "https://slickdeals.net/f/20507766-periphio-reaper-gaming-pc-1080p-gaming-bundle-899-97-10-off": {
+   "price": 899.97,
+   "currency": "USD",
+   "title": "Periphio Reaper Gaming PC 1080p Gaming Bundle –",
+   "store": "slickdeals",
+   "sent": "2026-12-25T16:51:00-06:00"
   }
  }
 }
