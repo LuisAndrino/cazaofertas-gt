@@ -1,9 +1,9 @@
-"""Reglas compartidas (scraper.py y prefiltro.py) para celulares / audífonos gama alta / wearables / RAM.
-Todo opera sobre texto en minúsculas (con o sin acentos). Regla del usuario (12-dic-2026): NO celulares;
-SÍ audífonos TWS/cableados de gama alta, smart bands/smartwatches y RAM."""
+"""Clasificación común del catálogo y las alertas."""
+import html
 import re
+import unicodedata
 
-# ---------- celulares (se excluyen) ----------
+# ---------- celulares ----------
 ALLOW_ACC = re.compile(r"buds|earbud|earphone|airpods|earpods|aud[ií]fono|auricular|headset|headphone|\bwatch|smart ?band|\bband\b|galaxy fit|free ?clip|free ?arc|\bipad\b|macbook")
 PHONE_CORE = re.compile(
     r"\biphone\b|galaxy ?[sazmf] ?\d{1,3}\b|galaxy z? ?(fold|flip)|\bsm-[asmfgz]\d{3}|redmi\s+(note\s*)?\d|redmi\s+[ac]\d|redmi\s+turbo|"
@@ -26,58 +26,110 @@ def is_phone(t):
         return True
     return bool(PHONE_GENERIC.search(t)) and not ALLOW_ACC.search(t)
 
-# ---------- audífonos de gama alta (TWS o cableados) ----------
-AUDIO_KW = re.compile(r"aud[ií]fono|auricular|headset|headphone|earbud|earphone|buds|in-?ear|over-?ear|diadema|\biem\b")
-AUDIO_MODEL = re.compile(
-    r"galaxy ?buds|moto ?buds|motorola buds|free ?buds|free ?clip|free ?arc|airpods|earpods|powerbeats|beats\s*(studio|solo|flex|fit|pill|pro)|studio buds|"
-    r"\bw[fh]-[a-z0-9]+|\bult ?wear|quietcomfort|\bqc ?(ultra|45|35|se)\b|nothing ear|\bear ?\((a|\d)\)|cmf buds|xiaomi buds|redmi buds\s*(\d+\s*)?pro|"
-    r"soundcore|liberty ?\d|momentum|jbl\s*(tour|live|quantum|endurance|reflect|club|vibe)|pixel buds|oppo enco|oneplus buds|honor (earbuds|choice)|"
-    r"arctis|blackshark|kraken|barracuda|cloud (ii|iii|alpha|stinger|flight|mix|core)|astro a\d|inzone|audio[- ]technica|\bath-[a-z0-9]+|beyerdynamic|sennheiser|shure|"
-    r"hesh|crusher")
-AUDIO_BRAND = re.compile(
-    r"sony|bose|sennheiser|beats|jbl|nothing|cmf|xiaomi|redmi|soundcore|anker|audio[- ]?technica|shure|beyerdynamic|hyperx|logitech|steelseries|razer|marshall|"
-    r"skullcandy|huawei|samsung|galaxy|motorola|moto\b|apple|honor|oppo|oneplus|google|pixel|jabra|akg|corsair|turtle beach|astro|bang|b&o|bowers|plantronics|\bpoly\b|epos")
-AUDIO_ACC = re.compile(
-    r"(?<!charging )\bcase\b(?! de carga)|\b(cover|skin|sleeve|replacement|adapter|adaptador|stand|hook|hanger|mount|holder|dac|amp|amplifier|vr|walkie|radios?|"
-    r"earrings?|ear ?tips?|ear ?pads?|cushions?|splitter|truck|drivers?)\b|compatible|"
-    r"\b(for|para)\s+(apple|samsung|sony|bose|iphone|galaxy|airpods|pixel|motorola|beats|jbl)\b")
-def is_highend_audio(t):
-    t = (t or "").lower()
-    if AUDIO_ACC.search(t): return False
-    if AUDIO_MODEL.search(t): return True
-    return bool(AUDIO_KW.search(t) and AUDIO_BRAND.search(t))
+CATEGORIES = [
+    ("laptops_mac", "Laptops y Mac"),
+    ("componentes", "Componentes PC"),
+    ("ram", "RAM y Almacenamiento"),
+    ("monitores", "Monitores"),
+    ("consolas", "Consolas y Gaming"),
+    ("perifericos", "Periféricos"),
+    ("audio", "Audio"),
+    ("wearables", "Wearables"),
+    ("celulares_tablets", "Celulares y Tablets"),
+    ("redes", "Redes y Smart Home"),
+    ("otros", "Cámaras y Otros"),
+]
+LABELS = dict(CATEGORIES)
+LEGACY = {
+    "laptop": "laptops_mac", "mac": "laptops_mac", "consola": "consolas", "handheld": "consolas",
+    "audifonos": "audio", "wearable": "wearables", "celular": "celulares_tablets", "tablet": "celulares_tablets",
+    "teclado": "perifericos", "mouse": "perifericos", "monitor": "monitores", "ssd": "ram",
+    "gpu": "componentes", "cpu": "componentes", "mobo": "componentes", "psu": "componentes",
+}
 
-# ---------- smart bands / smartwatches ----------
-WEAR_KW = re.compile(
-    r"smart ?band|\bmi ?(smart )?band|huawei band|honor band|galaxy fit|smart ?watch|smartwach|galaxy watch|huawei watch|honor (magic )?watch|apple watch|xiaomi watch|"
-    r"redmi watch|moto watch|amazfit|fitbit|pixel watch|oneplus watch|oppo watch|realme watch|relojes? inteligentes?|pulsera inteligente|fit band|"
-    r"\bwatch (gt|fit|ultra|se|d2?)\b|forerunner|fenix ?\d|garmin\s*(venu|vivo|instinct|epix|lily|enduro)|\bvenu ?\d|vivoactive|ticwatch|whoop|polar\s*(pacer|vantage|grit|ignite)|suunto|haylou\s*(watch|solar|rs\d|ls\d)")
-WEAR_BRAND = re.compile(
-    r"samsung|galaxy|huawei|honor|xiaomi|redmi|\bmi\b|amazfit|garmin|fitbit|apple|moto|oppo|oneplus|realme|google|pixel|polar|suunto|whoop|withings|haylou|zepp|coros|cmf|nothing|ticwatch|forerunner|fenix|venu|vivoactive")
-STRAP_RX = re.compile(r"correa|strap|pulsera(?!\s*(inteligente|de\s*actividad))|watch\s*band|banda\s*(para|de\s*repuesto)|sport\s*loop|solo\s*loop|milan[eé]s\b|braided")
-WATCH_BODY = re.compile(r"caja\s*(de|en)|\bgps\b|cellular")
-def is_strap(t):
-    """Correa/pulsera de repuesto (accesorio). Un Apple Watch completo (caja de aluminio, GPS) con correa incluida NO cuenta."""
-    t = (t or "").lower()
-    if not STRAP_RX.search(t): return False
-    return not WATCH_BODY.search(t) or bool(FOR_PHONE.search(t)) or bool(re.search(r"repuesto|replacement", t))
-WEAR_ACC = re.compile(
-    r"\b(glass|tempered|vidrio|screen|protector|zagg|meshloop|mesh ?loop|panzerglass|snappie|clearcase|case|cover|funda|links?|leather|loop|mesh|strap|cargador|charger|dock|stand|clip|film|bumper|armor)\b|"
-    r"\b(sport|stainless|milanese|nylon|silicone?|metal)\s*band\b|\bwatch\s*bands?\b|\bpara\s+(apple|galaxy|samsung|xiaomi|huawei|garmin|redmi|honor|watch)\b|\b(for|compatible)\b.{0,15}\b(watch|band)\b")
-BAND_KW = re.compile(r"smart ?band|\bmi ?(smart )?band|xiaomi band|redmi (smart )?band|samsung band|huawei band|honor band|galaxy fit|pulsera inteligente|fit ?band|fitness tracker|\bvivosmart\b|\bwhoop\b")
-BAND_ALLOWED_BRAND = re.compile(r"\b(xiaomi|redmi|mi|samsung|galaxy|fitbit|huawei)\b")
-def is_wearable(t):
-    t = (t or "").lower()
-    if not (WEAR_KW.search(t) and WEAR_BRAND.search(t)) or is_strap(t) or WEAR_ACC.search(t):
-        return False
-    # Smart bands: solo Xiaomi, Samsung, Fitbit y Huawei
-    if BAND_KW.search(t) and not re.search(r"\b(watch|smartwatch|smartwach|reloj)\b", t):
-        return bool(BAND_ALLOWED_BRAND.search(t))
-    return True
-# ---------- RAM (DDR4/DDR5) ----------
-RAM_KW = re.compile(r"memorias?\s*ram|\bddr[45]\b|\bsodimm\b|so-dimm|\budimm\b|\bdimm\b|valueram|value\s*ram|fury\s*(beast|renegade|impact)|vengeance|ripjaws|trident\s*z|dominator|lancer|spectrix")
-SYSTEM_SPEC = re.compile(r"core\s*(i[3579]|ultra)|ryzen|\bssd\b|nvme|\brtx\b|\bgtx\b|pantalla|windows|\bwin\s*1\d|\d\d(\.\d)?\s*(\"|''|pulg)|combo|tarjeta madre|mother ?board|placa (madre|base)|\blga ?\d{3,4}|\bam[45]\b|\batx\b|chipset|tarjeta de video")
-def is_ram_module(t):
-    """Módulo de RAM suelto (incluye SODIMM 'para laptop'); no laptops/PCs que mencionan DDR en sus specs."""
-    t = (t or "").lower()
-    return bool(RAM_KW.search(t)) and not SYSTEM_SPEC.search(t)
+JUNK = re.compile(
+    r"\b(?:sofa|sillon|portavasos|procesador de alimentos|food processor|backpack|laptop bag|sleeve|dock|"
+    r"strike ?pack|precision rings|adventure pack|carrying case|all-in-one case|almohadillas)\b|"
+    r"refurb|renewed|restored|recertifi|reacondicion|renovad|semi[ -]?nuev|open[ -]?box|pre-?owned|caja abierta|exhibicion|"
+    r"\b(used|usad[oa]s?|like new|grade [abc]|plans?|planes|cuotas?|pospago|postpago|al mes|mensual|recarga|gift ?cards?|tarjeta de regalo|"
+    r"repuestos?|replacement|suscripcion|subscription|membresia|winfun|juguete|mochilas?|fundas?|maletin|carcasa|"
+    r"estuche(?! de carga)|cover|screen protector|protector|mica|cargador|charger|adaptador|adapter|soporte|correa|strap|watch band|titanium band|earpads?|toner|tinta)\b|"
+    r"^(?:cables?|base para|vidrio templado|bateria para|porta laptop)\b|\bcase (?:para|for|iphone|galaxy)|\b(?:iphone|phone|tablet|ipad|laptop) case\b"
+)
+PLATFORM = r"(?:ps[45]|playstation(?:\s*[45])?|xbox|nintendo(?: switch)?|nsw)"
+GAME = re.compile(
+    rf"\b(?:plataforma (?:para visualizacion|{PLATFORM})|steelbook|code in box|base game|"
+    r"game of the year|goty|videojuego|video game|juego para|control ultimate edition)\b"
+)
+CONTROLLER = re.compile(
+    r"\b(?:controllers?|gamepads?|joysticks?|mandos?|dualsense|dualshock|joy[ -]?con|horipad|"
+    r"8bitdo|pdp|nacon|hori|powera|control (?:inalambrico|gaming|con cable|ps[45]|xbox|nintendo))\b"
+)
+CONSOLE = re.compile(
+    r"\b(?:consola|console|steam ?deck|rog (?:xbox )?ally|legion go|msi claw|playstation portal)\b"
+)
+MODEL = re.compile(
+    r"^(?:(?:sony|microsoft) )?(?:ps[45]|playstation ?[45]|xbox(?: series [xs]| one)?|"
+    r"nintendo switch|switch (?:oled|lite|2))\b"
+    r"(?:$|\s*(?:\+|(?:slim|pro|oled|lite|2|digital|disc|standard|bundle|edicion digital|\d+ ?[gt]b)\b))"
+)
+RULES = [
+    ("audio", r"\baudio (?:mixer|interface)\b"),
+    ("perifericos", r"\bcapture card\b|\bhandbrake\b"),
+    ("otros", r"\be[ -]?(?:book )?reader\b|development kit"),
+    ("laptops_mac", r"surface (?:pro|laptop)|acer aspire|lenovo slim|elitebook|probook|macbook|\bimac|mac (mini|studio|pro)|laptops?|notebook|chromebook|ultrabook|ideapad|vivobook|thinkpad|omnibook"),
+    ("consolas", r"\bhandheld\b"),
+    ("componentes", r"\bdesktop\b|\b(?:b[56]|x[68]|z[67])\d{2}m?\b|expansion card|(?:pc|atx|tower) case|gabinete|mini[ -]?pc|pc (gamer|gaming|de escritorio)|gaming pc|computadora (?:de escritorio|.*\baio\b)|all.in.one|todo en uno|optiplex|prebuilt|\baio pc"),
+    ("wearables", r"g-shock|timex|smart ?watch|smart ?band|smartwach|(?:apple|galaxy|pixel|redmi|xiaomi|huawei|honor|oneplus|oppo|moto|realme) watch|\bwatch (?:gt|fit|ultra|se|series)|galaxy fit|fitness tracker|(?:mi|huawei|honor|redmi|xiaomi) band|fitbit|amazfit|reloj(?:es)? inteligente|pulsera inteligente|garmin|whoop"),
+    ("audio", r"consola (?:de audio|\d+ canales)|audifono|auricular|headset|headphone|earbud|earphone|buds|airpods|earpods|in-ear|over-ear|diadema gamer|\biem\b|free ?clip|free ?arc|\bw[fh]-\w+|quietcomfort|soundcore|blackshark|arctis|bocina|parlante|altavoz|speaker|sound ?bar|barra de sonido|microfono|microphone"),
+    ("perifericos", r"teclado|keyboard|keychron|kinesis|mouse|raton|mx master|mx anywhere|web ?cam|camara web|alfombrilla"),
+    ("monitores", r"(?<!camera )(?<!baby )\bmonitor(?:es|s)?\b|ultrawide"),
+    ("celulares_tablets", r"\btablets?\b|\bipad|galaxy tab|matepad|redmi pad|xiaomi pad|\bphone\b|\btelefono movil"),
+    ("redes", r"router|switch (?:poe|administrable|no administrable)|\bmesh\b|access point|punto de acceso|repetidor|extensor wifi|smart ?home|casa inteligente|alexa|echo (dot|show)|smart (plug|bulb)|(?:network|ethernet|gigabit) switch|switch(?:es)? (?:de red|tp|ethernet|gigabit|\d+ ?(?:port|puerto))"),
+    ("otros", r"e-?reader|esp32|camara|camera|gopro|\bdrones?\b|proyector|projector|impresora|printer|televisor|\b(?:smart ?)?tv\b|\bhdtv\b"),
+    ("componentes", r"mother ?board|tarjeta madre|placa (madre|base)|tarjeta (de )?(video|grafica)|graphics card|\b(gpu|cpu|psu)\b|fuente (de )?(poder|alimentacion)|power supply|gabinete|(?:pc|atx|tower) case|case (?:atx|gamer|pc)|cooler|disipador|enfriamiento liquido"),
+    ("ram", r"\b(?:ssd|nvme|hdd|ram|ddr[345]|so-?dimm|dimm|sdxc)\b|\dgb (?:ram|ddr)|m\.2|disco (?:duro|solido)|hard (?:disk|drive)|micro ?sd|memorias? (?:usb|sd|flash)|usb (?:flash|drive|memory)|flash drive|pendrive|unidad de estado solido"),
+    ("componentes", r"procesador|processor|\brtx ?\d|\bgtx\b|radeon|ryzen|core (?:i[3579]|ultra)|computadora"),
+]
+RULES = [(cat, re.compile(rx)) for cat, rx in RULES]
+
+
+def categorize(text, fallback=None):
+    t = unicodedata.normalize("NFKD", html.unescape(text or "").lower()).encode("ascii", "ignore").decode().strip()
+    if not t or JUNK.search(t):
+        return None
+    main = re.split(r"\b(?:para|for|compatible (?:con|with))\b", t)[0]
+    # Una plataforma en el título no basta para identificar hardware.
+    if CONTROLLER.search(main) or re.match(r"control para (?:ps|playstation|xbox|nintendo)", t):
+        return "consolas"
+    if CONSOLE.search(main) and not re.search(r"consola (?:de audio|\d+ canales)", main):
+        return "consolas"
+    if MODEL.search(main.strip()) or (MODEL.fullmatch(main.split(" - ")[0]) and "bundle" in main):
+        return "consolas"
+    if GAME.search(t):
+        return None
+    # El nombre del producto prevalece sobre las especificaciones y accesorios incluidos.
+    if re.search(r"\b(?:sodimm|so-dimm|(?:laptop|desktop) memory|ram kit|kit de memoria)\b", main) and not re.search(r"ryzen|core i|motherboard", main):
+        return "ram"
+    if re.match(r"^(?:disco duro|memoria (?:usb|ram)|ssd|nvme|hdd|ram|micro ?sd)\b", main):
+        return "ram"
+    if re.match(r"^(?:web ?cam|camara web)\b", main):
+        return "perifericos"
+    if is_phone(main):
+        return "celulares_tablets"
+    if re.match(r"^(?:camara|camera)\b", main):
+        return "otros"
+    if re.search(r"\b(?:headset|headphones?|earbuds?)\b", main) and not re.search(r"laptop|macbook", main):
+        return "audio"
+    if re.search(r"\bportatil\b.*(?:\bci[3579]|ryzen|windows|w11|intel)", main):
+        return "laptops_mac"
+    for cat, rx in RULES:
+        if rx.search(main):
+            return cat
+    # No rescatar juegos con la categoría histórica durante el rebuild.
+    if re.search(rf"\b{PLATFORM}\b", t):
+        return None
+    if re.search(r"\b(?:edition|edicion|european version)\b", t) and fallback in ("consolas", "consola", "handheld"):
+        return None
+    fallback = LEGACY.get(fallback, fallback)
+    return fallback if fallback in LABELS else None

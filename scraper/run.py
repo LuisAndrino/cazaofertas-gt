@@ -26,6 +26,13 @@ from datetime import datetime, timedelta, timezone, date
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+from gt_cats import CATEGORIES, categorize
+from images import photo, card_photo
+
+if __package__:
+    from . import scraper as gt
+else:
+    import scraper as gt
 
 HIST_PATH = os.path.join(ROOT, "data", "precios_history.json")
 WORK_DB = os.path.join(ROOT, "data", ".work.db")
@@ -45,15 +52,6 @@ MIN_USD = 5.0
 STALE_DAYS = 3          # producto no visto en una corrida exitosa hace > N días: no se muestra
 NEW_HOURS = 24
 
-CATEGORIES = [
-    ("laptops_mac", "Laptops / Mac"),
-    ("consolas", "Consolas / Handhelds"),
-    ("componentes", "Componentes PC"),
-    ("ram", "RAM"),
-    ("perifericos", "Periféricos"),
-    ("audifonos", "Audífonos"),
-    ("wearables", "Smartwatches / Bands"),
-]
 CAT_LABEL = dict(CATEGORIES)
 
 
@@ -72,6 +70,18 @@ def load_history() -> dict:
     with open(HIST_PATH, encoding="utf-8") as f:
         d = json.load(f)
     d.setdefault("products", {})
+    # Migración inicial del historial: reutilizar las fotos publicadas por URL exacta.
+    if "images" not in d:
+        d["images"] = {}
+        try:
+            with open(DEALS_PATH, encoding="utf-8") as f:
+                published = json.load(f)
+        except (OSError, ValueError):
+            published = {}
+        for deal in published.get("deals", []):
+            url = deal.get("url")
+            if url in d["products"] and (image := photo(url, deal.get("image"))) and not EXCLUDED_STORES.search(image):
+                d["images"][url] = image
     d.setdefault("intelaf_pages", {})
     d.setdefault("stores", {})
     return d
@@ -89,7 +99,6 @@ def build_work_db(hist: dict) -> None:
     if os.path.exists(WORK_DB):
         os.remove(WORK_DB)
     db = sqlite3.connect(WORK_DB)
-    import scraper as gt
     db.executescript(gt.SCHEMA)
     db.execute("CREATE TABLE IF NOT EXISTS paginas(url TEXT PRIMARY KEY, tienda TEXT, lastmod TEXT, leido TEXT)")
     for url, p in hist["products"].items():
@@ -103,7 +112,9 @@ def build_work_db(hist: dict) -> None:
     db.close()
 
 
-def record(hist: dict, url: str, store: str, title: str, cat: str, price: float, compare, avail, currency: str, ts: str) -> None:
+def record(hist: dict, url: str, store: str, title: str, cat: str, price: float, compare, avail, currency: str, ts: str, image=None) -> None:
+    if (valid := photo(url, image)) and not EXCLUDED_STORES.search(valid):
+        hist.setdefault("images", {})[url] = valid
     P = hist["products"]
     day = ts[:10]
     price = round(float(price), 2)
@@ -128,7 +139,6 @@ def record(hist: dict, url: str, store: str, title: str, cat: str, price: float,
 
 # ---------------------------------------------------------------- GT
 def run_gt(hist: dict, only: list[str] | None, ts: str) -> list[dict]:
-    import scraper as gt
     build_work_db(hist)
     names = [n for n in gt.STORES if not EXCLUDED_STORES.search(n)]
     if only:
@@ -142,18 +152,19 @@ def run_gt(hist: dict, only: list[str] | None, ts: str) -> list[dict]:
     db = sqlite3.connect(WORK_DB, timeout=60)
     for name in names:
         state, method, items, det, secs = results[name]
-        items = [i for i in items if i and not EXCLUDED_STORES.search(i.get("store") or "")]
+        items = [i for i in items if i and not any(
+            EXCLUDED_STORES.search(i.get(key) or "") for key in ("store", "title", "url", "image"))]
         if state == "ok" and not items:
             state, det = "error", (det + " | 0 productos (posible cambio de la tienda)").strip(" |")
-        if state == "ok":
+        if state in ("ok", "parcial"):
             try:
                 gt.save(db, items)
             except Exception as e:
                 state, det = "error", f"al guardar: {e}"
-        for it in items if state == "ok" else []:
-            record(hist, it["url"], name, it["title"], it["category"], it["price"], it.get("compare_at"), it.get("available"), "GTQ", ts)
+        for it in items if state in ("ok", "parcial") else []:
+            record(hist, it["url"], name, it["title"], it["category"], it["price"], it.get("compare_at"), it.get("available"), "GTQ", ts, it.get("image"))
         prev = hist["stores"].get(name, {})
-        statuses.append({"name": name, "region": "GT", "status": state, "products": len(items) if state == "ok" else 0,
+        statuses.append({"name": name, "region": "GT", "status": state, "products": len(items) if state in ("ok", "parcial") else 0,
                          "detail": (det or method or "")[:200], "seconds": round(secs),
                          "last_ok": ts if state == "ok" else prev.get("last_ok")})
         print(f"== {name}: {state} | {len(items)} productos | {secs:.0f}s | {det}", flush=True)
@@ -166,7 +177,6 @@ def run_gt(hist: dict, only: list[str] | None, ts: str) -> list[dict]:
 def run_us(hist: dict, ts: str) -> tuple[list[dict], dict]:
     """Fuentes RSS públicas de ofertas de EE.UU. Devuelve estados y metadatos por URL (precio de referencia publicado, tienda real)."""
     import scraper_us as us
-    import gt_cats
     statuses, meta = [], {}
     for name, fn in us.SOURCES:
         t0 = time.time()
@@ -182,7 +192,7 @@ def run_us(hist: dict, ts: str) -> tuple[list[dict], dict]:
             store = (r.get("tienda") or "").strip() or name
             if not title or not url or not price or price <= 0:
                 continue
-            if EXCLUDED_STORES.search(store) or EXCLUDED_STORES.search(url):
+            if any(EXCLUDED_STORES.search(x) for x in (store, title, url)):
                 continue
             # "$35" de "Free Shipping ... on $35+" no es el precio del producto
             if re.search(r"on\s*\$\s*%s\s*\+" % re.escape(("%g" % price)), title) or re.search(r"\$\s*%s\s*\+" % re.escape(("%g" % price)), title):
@@ -194,14 +204,12 @@ def run_us(hist: dict, ts: str) -> tuple[list[dict], dict]:
                     price = tp
                 else:
                     continue
-            if gt_cats.is_phone(title):
-                continue
             cat, why = us.clasificar(title, price)
             if not cat:
                 continue
             kept += 1
             label = f"US: {store}"
-            record(hist, url, label, title, cat, price, r.get("ref"), None, "USD", ts)
+            record(hist, url, label, title, cat, price, r.get("ref"), None, "USD", ts, r.get("image"))
             meta[url] = {"ref": r.get("ref"), "source": name}
         state = "ok" if ok == total and total else ("parcial" if ok else "error")
         prev = hist["stores"].get("US " + name, {})
@@ -226,7 +234,6 @@ AMZ_QUERIES = [
 def run_amazon(hist: dict, ts: str) -> tuple[dict, dict]:
     """Búsqueda pública de Amazon US para los objetivos PC/Mac. Si Amazon responde con captcha o vacío, se marca como fallida."""
     import requests
-    import gt_cats
     s = requests.Session()
     s.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
                       "Accept-Language": "en-US,en;q=0.9", "Accept": "text/html,application/xhtml+xml"})
@@ -264,11 +271,11 @@ def run_amazon(hist: dict, ts: str) -> tuple[dict, dict]:
                 v = float(lm.group(1).replace(",", ""))
                 if v > price:
                     ref = v
-            if re.search(r"renewed|refurbished|used|pre-owned", title, re.I) or gt_cats.is_phone(title):
+            if not categorize(title) or EXCLUDED_STORES.search(title):
                 continue
             sponsored = "Sponsored" in b[:3000]
             url = f"https://www.amazon.com/dp/{asin}"
-            record(hist, url, "US: Amazon", title, "amazon", price, ref, None, "USD", ts)
+            record(hist, url, "US: Amazon", title, "amazon", price, ref, None, "USD", ts, card_photo(url, b, "s-image"))
             meta[url] = {"ref": ref, "source": "amazon", "sponsored": sponsored}
             kept += 1
         time.sleep(2.5)
@@ -283,101 +290,15 @@ def run_amazon(hist: dict, ts: str) -> tuple[dict, dict]:
 
 
 # ---------------------------------------------------------------- clasificación de salida
-RX_USED = re.compile(r"reacondicionad|refurb|renewed|renovad|recertificad|seminuev|semi\s*nuev|\busad[oa]\b|\bused\b|open\s*box|exhibicion|pre-?owned|caja\s*abierta", re.I)
-RX_ACC = re.compile(r"funda|carcasa|estuche(?!\s*de\s*carga)|protector|\bmica\b|vidrio\s*templado|\bcables?\b|cargador|adaptador|soporte|mochila|maletin|"
-                    r"\bcontrol\b|\bmando\b|gamepad|joystick|videojuego|\bjuego\b|amiibo|gift\s*card|tarjeta\s*de\s*regalo|mouse\s*pad|alfombrilla|"
-                    r"\bplan\b|cuota|\bal\s*mes\b|teclado\s*para|case|cover|skin|dock|hub\b|repuesto|correa|strap", re.I)
-RX_MAC = re.compile(r"macbook|\bimac\b|mac\s*mini|mac\s*studio", re.I)
-RX_LAPTOP = re.compile(r"laptop|notebook|chromebook|ultrabook|portatil", re.I)
-RX_LAPTOP_SPEC = re.compile(r'\bwin(dows)?\s*1\d|\bw11\b|\bssd\b|core\s*(i[3579]|ultra)|ryzen|\bsnapdragon\b|\bn\d{3}\b|celeron|pantalla|\b1[1-8](\.\d)?\s*(p\b|"|pulg)', re.I)
-RX_NOT_LAPTOP = re.compile(r"bocina|parlante|speaker|altavoz|soundbar|barra de sonido|bateria portatil|power ?bank|cargador|impresora|proyector|disco duro|monitor|audifono|consola", re.I)
-RX_CONSOLE = re.compile(r"\bps5\b|playstation\s*5|xbox\s*series|nintendo\s*switch|switch\s*2|steam\s*deck|rog\s*ally|legion\s*go|msi\s*claw|consola", re.I)
-RX_GAME = re.compile(r"plataforma (para|de) ?visualiza|nombre de estilo|launch edition|steelbook|\((ps5|nsw|ps4)\)|\b(ps5|ps4|xbox one) edition\b|deluxe edition \(ps5|standard edition|\bgame of the year\b|edicion digital del juego", re.I)
-RX_CONSOLE_JUNK = re.compile(r"headset|audifono|auricular|controller|control|mando|strike pack|paddle|charging|base de carga|stand|soporte|monitor|disco|tarjeta|keyboard|teclado|mouse|chair|silla|camera|camara|remote|media remote|portal(?!.*consola)|ps portal|volante|wheel|arcade stick|fight stick|grip|estuche|funda|case|skin|protector", re.I)
-RX_CONSOLE_HW = re.compile(r"\bconsolas?\b|\bconsole\b|\bbundle\b|paquete|steam\s*deck|rog\s*ally|legion\s*go|msi\s*claw|handheld|switch\s*(2\s*)?(oled|lite)|^(nintendo switch( 2)?|playstation ?5|ps5|xbox series [xs])\b", re.I)
-RX_NOT_CONSOLE = re.compile(r"stream deck|dvr|hikvision|sillon|sofa|mezcladora|reproductor remoto|dock|micro\s*sd|sdxc|protector|controller|control inalambrico|gamepad|fight stick|wheel|volante|mount|ventilador|cooling fan|expansion|cetra|audifono|auricular|headset|earbuds", re.I)
-RX_CONSOLE_ACC = re.compile(r"\b(para|for)\s+(ps5|playstation|xbox|nintendo|switch)|dualsense|volante|headset\s*stand|charging\s*station|base\s*de\s*carga", re.I)
 RX_KB = re.compile(r"teclado|keyboard|keychron|\bakko\b|nuphy", re.I)
 RX_MECH = re.compile(r"mecanic|mechanical|keychron|gateron|cherry\s*mx|switch|blackwidow|huntsman|\bakko\b|royal\s*kludge|\brk\s*\d|gmmk|monsgeek|nuphy|optical|magneti", re.I)
 RX_MOUSE = re.compile(r"\bmouse\b|raton|mx master|mx anywhere", re.I)
 RX_SPANISH_LAYOUT = re.compile(r"espa[nñ]ol|spanish|\blatam\b|latino", re.I)
-RX_GPU = re.compile(r"tarjeta\s*(de\s*)?(video|grafica)|graphics\s*card|\bgpu\b|\b(rtx|gtx)\s*\d{3,4}|radeon\s*rx\s*\d", re.I)
-RX_CPU = re.compile(r"procesador|\bprocessor\b|\bcpu\b", re.I)
-RX_MOBO = re.compile(r"motherboard|tarjeta\s*madre|placa\s*(madre|base)|\bmother\s*board\b|\b(b|x|a|z)\d{3}m?\b", re.I)
-RX_SSD = re.compile(r"\bssd\b|\bnvme\b|disco\s*solido", re.I)
-RX_PSU = re.compile(r"fuente\s*de\s*poder|power\s*supply|\bpsu\b", re.I)
 RX_SYSTEM = re.compile(r"\blaptop\b|notebook|computadora|pc\s*gamer|\bdesktop\b|\bpc\b|prebuilt|gaming\s*pc|torre|windows|\bwin\s*1\d|\d\d(\.\d)?\s*(\"|''|pulg)", re.I)
 
 
 def out_category(db_cat: str, title: str) -> str | None:
-    import gt_cats
-    t = fold(title)
-    if not t or RX_USED.search(t):
-        return None
-    if gt_cats.is_phone(t) or db_cat == "celular":
-        return None
-    if re.search(r"wi-?fi card|wireless card|tarjeta wifi|adaptador", t) and not re.search(r"\blaptop\b.*\bssd\b", t):
-        return None
-    t_self = re.split(r"compatible|compatibles|\bfor\b|\bpara\b", t)[0]
-    if (RX_SSD.search(t) or re.search(r"disco duro|hard drive|\bhdd\b", t)) and not re.search(r"laptop|notebook|macbook|handheld|claw|steam\s*deck|rog\s*ally|legion\s*go|\bw11\b|windows 1", t_self):
-        return "componentes"
-    if RX_MAC.search(t):
-        return None if re.search(r"funda|case|sleeve|hub|adaptador|soporte|stand", t) else "laptops_mac"
-    if gt_cats.is_strap(t):
-        return None
-    if db_cat == "wearable" or gt_cats.is_wearable(t):
-        return "wearables" if gt_cats.is_wearable(t) else None
-    if db_cat == "audifonos" or gt_cats.is_highend_audio(t):
-        if re.search(r"redmi buds", t) and "pro" not in t:
-            return None
-        return "audifonos" if gt_cats.is_highend_audio(t) else None
-    if RX_ACC.search(t) and not RX_CONSOLE.search(t):
-        return None
-    if gt_cats.is_ram_module(t) or db_cat == "ram":
-        if RX_GAME.search(t) or re.search(r"playstation|nintendo|xbox", t):
-            return None
-        return "ram" if gt_cats.is_ram_module(t) else None
-    if db_cat in ("consola", "handheld") or RX_CONSOLE.search(t) or re.search(r"handheld|msi\s*claw", t):
-        if RX_GAME.search(t) or RX_CONSOLE_JUNK.search(t):
-            return None
-        if RX_SSD.search(t) and not re.search(r"handheld|claw|steam\s*deck|rog\s*ally|legion\s*go|consola|console", t):
-            return "componentes"
-        if RX_CONSOLE.search(t) and RX_CONSOLE_HW.search(t) and not RX_CONSOLE_ACC.search(t) and not RX_NOT_CONSOLE.search(t) and not re.search(r"videojuego|\bjuego\b|sofa|sillon|mueble", t):
-            return "consolas"
-        return None
-    if re.search(r"bocina|parlante|speaker|altavoz|soundbar|barra de sonido|power ?bank|impresora|proyector|procesador de alimentos|licuadora|cafetera", t):
-        return None
-    if re.search(r"gaming pc|\bomen 45l|desktop computer|computadora de escritorio|mini laptop for kids|netbook for", t) and not RX_MAC.search(t):
-        return None
-    if re.search(r"smart ?watch(es)? for (women|men)|smartwatch for (women|men)", t):
-        return None
-    if re.search(r"keycaps?|teclas de repuesto|wrist rest|reposamunecas", t):
-        return None
-    if re.search(r"vivobook|omnibook|ideapad|thinkpad|aspire|zenbook", t) and re.search(r"\bw11\b|windows|\d+\s*gb\s*ram", t):
-        return "laptops_mac"
-    if RX_SSD.search(t) and not re.search(r"laptop|notebook|\bw11\b|windows", t):
-        return "componentes" if not re.search(r"expansion card", t) else None
-    if re.search(r"\bdesktop\b|computadora de escritorio|\btorre\b|all[- ]in[- ]one|\baio\b", t) and not RX_MAC.search(t):
-        return None
-
-    is_laptop = bool((RX_LAPTOP.search(t) or re.search(r"copilot\+? ?pc|aspire|vivobook|ideapad|thinkpad|omnibook|zenbook|chromebook", t)) and RX_LAPTOP_SPEC.search(t) and not RX_NOT_LAPTOP.search(t)) or \
-        bool(db_cat in ("laptop", "teclado", "componentes") and RX_LAPTOP_SPEC.search(t) and re.search(r"\bwin(dows)?\s*1\d|\bw11\b", t) and not RX_NOT_LAPTOP.search(t))
-    if is_laptop:
-        return "laptops_mac"
-    if RX_KB.search(t):
-        if RX_MECH.search(t) and not RX_SPANISH_LAYOUT.search(t):
-            return "perifericos"
-        return None
-    if db_cat == "mouse" or RX_MOUSE.search(t):
-        return "perifericos" if not re.search(r"mouse ?pad", t) else None
-    if db_cat == "laptop" or RX_LAPTOP.search(t):
-        return None
-    if db_cat in ("componentes", "amazon") or RX_GPU.search(t):
-        if RX_SYSTEM.search(t) and not re.search(r"\bcombo\b", t):
-            return None
-        if RX_GPU.search(t) or RX_CPU.search(t) or RX_MOBO.search(t) or RX_SSD.search(t) or RX_PSU.search(t) or "combo" in t:
-            return "componentes"
-    return None
+    return categorize(title, db_cat)
 
 
 def clean_title(title: str) -> str:
@@ -440,7 +361,7 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     currency = p[9] if len(p) > 9 else ("USD" if store.startswith("US: ") else "GTQ")
     if price is None or price <= 0 or avail == 0:
         return None
-    if EXCLUDED_STORES.search(store or ""):
+    if any(EXCLUDED_STORES.search(x or "") for x in (store, title, url)):
         return None
     if currency == "USD" and price and re.search(r"\$\s*%s\s*\+" % re.escape("%g" % float(price)), title or ""):
         tp2 = [float(v.replace(",", "")) for v in re.findall(r"\$\s*([\d,]+(?:\.\d{1,2})?)(?!\+)", title or "")]
@@ -515,6 +436,7 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
 
 
 def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) -> dict:
+    statuses = [st for st in statuses if not EXCLUDED_STORES.search(st["name"])]
     now = parse_dt(generated) or now_gt()
     deals = []
     for url, p in hist["products"].items():
@@ -523,6 +445,8 @@ def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) ->
         except Exception:
             d = None
         if d:
+            image = photo(url, hist.get("images", {}).get(url))
+            d["image"] = image if image and not EXCLUDED_STORES.search(image) else None
             deals.append(d)
     # dedupe mismo producto misma tienda
     best = {}
@@ -546,7 +470,7 @@ def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) ->
         "rules": {
             "deal": "Precio actual al menos 10% bajo la mediana del historial propio del producto (mín. 2 precios anteriores). EE.UU. sin historial: precio anterior publicado en la oferta.",
             "excluded_stores": ["Facebook Marketplace", "Micro Center"],
-            "excluded": ["celulares"],
+            "excluded": ["usados y reacondicionados", "planes", "tarjetas de regalo", "repuestos"],
         },
         "deals": deals,
     }

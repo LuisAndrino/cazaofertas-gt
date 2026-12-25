@@ -11,34 +11,13 @@ from datetime import timedelta
 
 import os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import gt_cats   # reglas compartidas con prefiltro.py: sin celulares; audífonos gama alta; wearables; RAM
+from gt_cats import categorize
+from images import photo, card_photo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.environ.get("SCRAPER_DB", os.path.join(ROOT, "data", ".work.db"))  # BD temporal, se reconstruye desde data/precios_history.json
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 DELAY = 1.0
 MAX_PAGES_JSONLD = 50   # tope de páginas de producto por tienda (sitemap + JSON-LD)
-
-# ---------- categorías ----------
-CATS = [
- ("handheld", r"steam ?deck|rog ally|legion go|nintendo switch|switch (oled|lite|2)\b|consola port[aá]til|msi claw"),
- ("consola", r"\bps5\b|playstation ?5|xbox series|consola"),
- ("laptop", r"laptop|notebook|port[aá]til|macbook|chromebook|ultrabook"),
- ("wearable", r"smart ?band|\bmi ?(smart )?band|huawei band|honor band|galaxy fit|smart ?watch|smartwach|galaxy watch|huawei watch|honor (magic )?watch|apple watch|xiaomi watch|redmi watch|moto watch|amazfit|fitbit|pixel watch|oneplus watch|oppo watch|realme watch|relojes? inteligentes?|pulsera inteligente|fit band|\bwatch (gt|fit|ultra|se|d2?)\b|forerunner|fenix ?\d|garmin\s*(venu|vivo|instinct|epix|lily|enduro)|\bvenu ?\d|vivoactive|ticwatch|whoop|polar\s*(pacer|vantage|grit|ignite)|suunto|haylou"),
- # audífonos: se captura todo lo que parezca audio, pero item() solo guarda gama alta (gt_cats.is_highend_audio)
- ("audifonos", r"aud[ií]fono|auricular|headset|headphone|earbud|earphone|buds|airpods|earpods|in-?ear|over-?ear|diadema gamer|\biem\b|free ?clip|free ?arc|\bw[fh]-[a-z0-9]+|nothing ear|quietcomfort|soundcore|blackshark|arctis"),
- ("teclado", r"teclado|keyboard|keychron|kinesis"),
- ("mouse", r"\bmouse\b|rat[oó]n|mx master|mx anywhere|mx vertical|lift vertical"),
- ("componentes", r"tarjeta (de )?video|tarjeta gr[aá]fica|\brtx ?\d|\bgtx\b|radeon|procesador|ryzen|core i[3579]|core ultra|motherboard|tarjeta madre|mother ?board|memorias? ram|\bddr[45]\b|\bsodimm\b|\bdimm\b|\bssd\b|nvme|m\.2|fuente de poder|power supply|\bpsu\b|disco duro interno|\bcase\b|gabinete|enfriamiento l[ií]quido|disipador|cpu cooler"),
- ("apple", r"\bipad\b|imac|mac mini|mac studio|apple"),
-]
-EXCLUDE = r"replacement|repuesto|ear ?pads|earpads|almohadillas|amiibo|housing|shell set|pedals|pedales|skins?\b|\bswitch (tp|de red|\d+ ?(port|puertos))|tp-?link|esc[aá]ner|scanner|clamshell|laptop case|malet[ií]n|tablet|optiplex|desktop|combo cpu|funda|folio|safecase|estuche(?!\s*de\s*carga)|case para (cel|iphone|galaxy)|protector|mica|vidrio templado|(?<!con )(?<!sin )\bcables?\b|cargador|adaptador|soporte|base para|mochila|stand|skin|sticker|repuesto|bater[ií]a para|lapicero|tinta|toner|juego para|videojuego|\bjuego\b|tarjeta de regalo|gift card|membres[ií]a|suscripci[oó]n|mouse ?pad|alfombrilla"
-def categorize(text):
-    t = (text or "").lower()
-    if re.search(EXCLUDE, t) or gt_cats.is_phone(t) or gt_cats.is_strap(t): return None   # sin celulares ni correas/pulseras de repuesto
-    if gt_cats.is_ram_module(t): return "componentes"   # RAM suelta (incluye SODIMM "para laptop")
-    for c, rx in CATS:
-        if re.search(rx, t): return c
-    return None
 
 # ---------- red ----------
 def _robots_rules(txt):
@@ -61,11 +40,14 @@ class Fetcher:
     def __init__(self):
         self.s = requests.Session(); self.s.headers.update({"User-Agent": UA, "Accept-Language": "es-GT,es;q=0.9", "Accept-Encoding": "gzip, deflate", "Connection": "keep-alive"})
         self.robots, self.last, self.delay = {}, {}, DELAY
+        self.deadline = time.monotonic() + 15 * 60
+    def set_delay(self, seconds): self.delay = max(self.delay, seconds)
     def set_ua(self, ua): self.s.headers["User-Agent"] = ua
     def allowed(self, url):
         p = urlparse(url); base = f"{p.scheme}://{p.netloc}"
         if base not in self.robots:
             try:
+                self._wait(p.netloc)
                 resp = self.s.get(base + "/robots.txt", timeout=20)
                 self.robots[base] = _robots_rules(resp.text) if resp.status_code == 200 else []
             except Exception: self.robots[base] = []
@@ -75,6 +57,8 @@ class Fetcher:
             if rx.match(path) and (best is None or len(pat) > len(best[1]) or (len(pat) == len(best[1]) and al)): best = (al, pat)
         return True if best is None else best[0]
     def _wait(self, host):
+        if time.monotonic() >= self.deadline:
+            raise Blocked("Tiempo de rastreo agotado para esta fuente")
         wait = self.delay - (time.time() - self.last.get(host, 0))
         if wait > 0: time.sleep(wait)
         self.last[host] = time.time()
@@ -82,8 +66,8 @@ class Fetcher:
         if not self.allowed(url): raise Blocked(f"robots.txt no permite {url}")
         host = urlparse(url).netloc
         for attempt in range(3):
-            self._wait(host)
             for net in range(3):
+                self._wait(host)
                 try:
                     r = self.s.get(url, timeout=30, **kw); break
                 except requests.RequestException:
@@ -118,24 +102,26 @@ def money(x):
     try: return float(x)
     except ValueError: return None
 
-def item(store, title, url, price, compare=None, brand=None, sku=None, avail=None, cat=None):
-    if gt_cats.is_phone(title): return None   # celulares fuera (regla 12-dic-2026)
-    cat = cat or categorize(title)
-    if not cat or cat == "celular" or price is None or price <= 0: return None
-    if cat == "audifonos" and not gt_cats.is_highend_audio(title): return None   # solo TWS/cableados de gama alta / marcas reconocidas
-    if cat == "wearable" and not gt_cats.is_wearable(title): return None         # solo smart bands/smartwatches de marca
+def item(store, title, url, price, compare=None, brand=None, sku=None, avail=None, cat=None, image=None):
+    cat = categorize(title, cat)
+    if not cat or price is None or price <= 0:
+        return None
     if compare is not None and compare <= price: compare = None
     return dict(store=store, title=html.unescape(title.strip()), brand=brand, sku=sku, url=url,
-                price=round(price, 2), compare_at=compare, available=avail, category=cat)
+                price=round(price, 2), compare_at=compare, available=avail, category=cat, image=photo(url, image))
 
 # ---------- métodos ----------
 def shopify(store, base):
     out, page = [], 1
     while page <= 60:
-        js = F.get(f"{base}/products.json?limit=250&page={page}").json()["products"]
+        try:
+            js = F.get(f"{base}/products.json?limit=250&page={page}").json()["products"]
+        except (Blocked, ValueError, requests.RequestException) as exc:
+            if not out:
+                raise
+            return out, f"Parcial: Shopify página {page}, {exc}"
         if not js: break
         for p in js:
-            text = " ".join([p["title"], p.get("product_type", ""), " ".join(p.get("tags", []) if isinstance(p.get("tags"), list) else [str(p.get("tags"))])])
             cat = categorize(p["title"])
             vs = p.get("variants") or []
             if not vs: continue
@@ -143,12 +129,12 @@ def shopify(store, base):
             v = min(avail or vs, key=lambda v: money(v["price"]) or 9e9)
             it = item(store, p["title"] + ("" if v.get("title") in (None, "Default Title") else f" - {v['title']}"),
                       f"{base}/products/{p['handle']}", money(v["price"]), money(v.get("compare_at_price")),
-                      p.get("vendor"), v.get("sku") or str(v["id"]), bool(avail), cat)
+                      p.get("vendor"), v.get("sku") or str(v["id"]), bool(avail), cat, image=[p.get("images"), p.get("image")])
             if it: out.append(it)
         page += 1
     return out, "Shopify /products.json"
 
-VTEX_TERMS = ["laptop", "audifonos", "audifonos bluetooth", "auriculares", "galaxy buds", "freebuds", "moto buds", "airpods", "earpods", "audifonos sony", "audifonos jbl", "audifonos bose", "audifonos beats",
+VTEX_TERMS = ["celular", "tablet", "monitor", "router", "bocina", "smart tv", "camara", "microSD", "disco duro", "webcam", "laptop", "audifonos", "audifonos bluetooth", "auriculares", "galaxy buds", "freebuds", "moto buds", "airpods", "earpods", "audifonos sony", "audifonos jbl", "audifonos bose", "audifonos beats",
               "smartwatch", "smart band", "galaxy watch", "apple watch", "huawei watch", "amazfit", "consola", "playstation", "xbox",
               "nintendo switch", "teclado", "mouse", "tarjeta de video", "procesador", "memoria ram", "ddr5", "ddr4", "ssd", "ipad", "macbook", "steam deck", "rog ally", "legion go", "logitech", "keychron", "teclado mecanico"]
 def vtex(store, base, cat_ids=()):
@@ -163,7 +149,8 @@ def vtex(store, base, cat_ids=()):
             catpath = " ".join(p.get("categories", []))
             it = item(store, p["productName"], f"{base}/{p['linkText']}/p", off.get("Price"), off.get("ListPrice"),
                       p.get("brand"), p.get("productReference") or sk.get("itemId"), (off.get("AvailableQuantity") or 0) > 0,
-                      categorize(p["productName"]) or (categorize(catpath) if re.search(r"comput|audio|aud[ií]fono|videojuego|gaming|consola|wearable|smartwatch", catpath, re.I) else None))
+                      categorize(p["productName"]) or (categorize(catpath) if re.search(r"comput|audio|aud[ií]fono|videojuego|gaming|consola|wearable|smartwatch", catpath, re.I) else None),
+                      image=[sku.get("images") for sku in p["items"]])
             if it: out.append(it)
     ncat = 0
     for cid in cat_ids:   # catálogo completo por categoría (cid = ruta de ids del árbol, p. ej. "13/107")
@@ -212,7 +199,7 @@ def from_jsonld(store, url, h):
         brand = p.get("brand"); brand = brand.get("name") if isinstance(brand, dict) else brand
         av = offers.get("availability"); av = None if av is None else ("InStock" in av)
         text = p.get("name", "") + " " + str(p.get("category", ""))
-        return item(store, p.get("name", ""), url, price, comp, brand, p.get("sku") or p.get("mpn"), av, categorize(p.get("name", "")) or categorize(text))
+        return item(store, p.get("name", ""), url, price, comp, brand, p.get("sku") or p.get("mpn"), av, categorize(p.get("name", "")) or categorize(text), image=p.get("image"))
     return None
 
 def sitemap_entries(index):
@@ -234,7 +221,7 @@ def sitemap_entries(index):
     return out
 def sitemap_urls(index): return [u for u, _ in sitemap_entries(index)]
 
-INTELAF_PREFIX = r"^(aud|audif|audf|tec|tecla|mou|mb|ssd|vd|amd|cas|case|slv\d*|sl15|not|lap|mid\d*|md10|led[a-z]{2,}|ddr[45]|notddr[45]|d[45]kn|ntkn|ps5|xbx|nin|fuente|ventcor|cor|proc|msi|asu|msft|len|hp\d|wlm|wlt|tmwl|gmkit|te1|steam|rog)$"
+INTELAF_PREFIX = r"^(cel|tab|spkr|cam|wl|led|fla|mpad|vdj|micro|gampd|juego|sw|wlrtr|wcam|ssdex|hdd|aud|audif|audf|tec|tecla|mou|mb|ssd|vd|amd|cas|case|slv\d*|sl15|not|lap|mid\d*|md10|led[a-z]{2,}|ddr[45]|notddr[45]|d[45]kn|ntkn|ps5|xbx|nin|fuente|ventcor|cor|proc|msi|asu|msft|len|hp\d|wlm|wlt|tmwl|gmkit|te1|steam|rog)$"
 TECH_SLUG = r"laptop|notebook|galaxy-buds|galaxy-watch|smartwatch|smart-band|freebuds|audifon|auricular|headset|airpods|buds|consola|playstation|ps5|xbox|nintendo-switch|steam-deck|rog-ally|legion-go|monitor|teclado|keyboard|mouse|logitech|tarjeta-de-video|rtx|radeon|procesador|ryzen|intel-core|memoria-ram|ddr5|ddr4|ssd|nvme|fuente-de-poder|motherboard|tarjeta-madre|macbook|ipad|keychron"
 REFRESH_DAYS = 7
 def sitemap_jsonld(store, index, url_filter, max_pages=MAX_PAGES_JSONLD, refresh_hours=REFRESH_DAYS * 24):
@@ -254,7 +241,11 @@ def sitemap_jsonld(store, index, url_filter, max_pages=MAX_PAGES_JSONLD, refresh
     out = []
     for u, lm in todo:
         try: r = F.get(u)
-        except Blocked: raise
+        except Blocked as exc:
+            db.close()
+            if not out:
+                raise
+            return out, f"Parcial: {exc}"
         except Exception: continue
         db.execute("INSERT OR REPLACE INTO paginas VALUES(?,?,?,?)", (u, store, lm, datetime.now(timezone.utc).isoformat()))
         db.commit()   # no retener el lock de escritura mientras se descargan páginas (evita 'database is locked')
@@ -265,17 +256,22 @@ def sitemap_jsonld(store, index, url_filter, max_pages=MAX_PAGES_JSONLD, refresh
     return out, (f"sitemap + JSON-LD incremental ({len(ents)} URLs tech; leídas {len(todo)}: {len(changed)} cambiadas, "
                  f"{len(new)} nuevas, {len(stale)} vencidas >{refresh_hours:g}h; tope {max_pages})")
 
-PACIFIKO_CATS = ["laptops", "laptops-gaming", "audifonos", "relojes-inteligentes", "memorias-ram", "apple", "componentes-para-computadoras", "perifericos-gaming",
+PACIFIKO_CATS = ["celulares-y-smartphones-desbloqueados", "tablets", "monitores", "monitores-gaming", "almacenamiento", "camara-y-fotografia", "laptops", "laptops-gaming", "audifonos", "relojes-inteligentes", "memorias-ram", "apple", "componentes-para-computadoras", "perifericos-gaming",
   "playstation-consolas", "nintendo-consolas", "videojuegos", "tienda-logitech"]
 def opencart_listing(store, base):
     """Pacifiko (sin lastmod): precios en lote desde páginas de categoría, 100 productos por página."""
     out, seen = [], set()
     for c in PACIFIKO_CATS:
-        for pg in range(1, 60):
+        for pg in range(1, 26):
             r = F.get(f"{base}/{c}?limit=100&page={pg}")
             if r.status_code != 200: break
             new = 0
+            previous = 0
             for m in re.finditer(r'<h4><a class="listing-product-link" href="([^"]+)">([^<]+)</a></h4>(.*?)(?=<h4><a class="listing-product-link"|$)', r.text, re.S):
+                prefix = r.text[previous:m.start()]
+                # La foto precede al título y el precio lo sigue.
+                prefix = prefix.rsplit("product-image-container", 1)[-1]
+                previous = m.start()
                 href = html.unescape(m.group(1)).split("?ref=")[0]
                 if href in seen: continue
                 seen.add(href); new += 1
@@ -287,7 +283,8 @@ def opencart_listing(store, base):
                 pid = re.search(r"pid=([A-Za-z0-9]+)", href)
                 it = item(store, title, urljoin(base, href), money(pn.group(1)) if pn else None, money(po.group(1)) if po else None,
                           None, pid.group(1) if pid else None, None if "agotado" not in blk.lower() else False,
-                          categorize(title) or (categorize(c.replace("-", " ")) if c.startswith(("laptops", "relojes", "memorias")) else None))
+                          categorize(title) or (categorize(c.replace("-", " ")) if c.startswith(("laptops", "relojes", "memorias")) else None),
+                          image=card_photo(base, prefix))
                 if it: out.append(it)
             if new == 0: break
     out, n = confirm(store, list({i["url"]: i for i in out}.values()))
@@ -311,12 +308,17 @@ def nextjs_categories(store, base, cat_rx):
             sp = (p.get("salesPrice") or {}).get("value"); rg = (p.get("regularPrice") or {}).get("value")
             cattxt = " ".join(x["title"] for x in p.get("categories", []))
             it = item(store, p["title"], f"{base}/{p['slug']}", money(sp), money(rg), (p.get("brand") or {}).get("name"),
-                      p["sku"], p.get("status") == "IN_STOCK", categorize(p["title"]) or categorize(cattxt + " " + c))
+                      p["sku"], p.get("status") == "IN_STOCK", categorize(p["title"]) or categorize(cattxt + " " + c),
+                      image=[p.get(k) for k in ("thumbnailImage", "image", "images", "smallImage")])
             if it: out.append(it)
     return out, f"subcategorías Next.js (__NEXT_DATA__; {len(cats)} subcategorías, 1a pág c/u: robots.txt prohíbe '?page')"
 MAX_CATS = r"/(electronicos/(computacion(/(laptops|desktops|pc-alto-rendimiento|mac))?|gaming[a-z0-9/-]*|tablets/ipad|prendas-electronicas/(galaxy-watch|apple-watch|relojes|bandas))|videojuegos(/[a-z0-9-]+)?(/(consolas[a-z0-9-]*|pc-gaming[a-z0-9-]*|consolas-portatiles|consolas-realidad-virtual))?|audio/audifonos[a-z0-9/-]*|ofertas-web/ofertas-(videojuegos|computacion))$"
 
 TF_CATS = r"/(electronicos-en-guatemala/(computacion(/(computadoras|pc-alto-rendimiento|accesorios))?|gaming[a-z0-9/-]*|prendas-electronicas/(relojes|bandas))|videojuegos-en-guatemala(/[a-z0-9-]+)?(/(consola[a-z0-9-]*|pc-gaming[a-z0-9-]*))?|audio-en-guatemala/audifonos[a-z0-9/-]*|ofertas[a-z0-9-]*/[a-z0-9-]*(audifonos|reloj|videojuego|computacion|tecnolog)[a-z0-9-]*)$"
+EXTRA_CATS = r"/(?:celulares(?:-en-guatemala)?/(?:liberados|prepago)|tablets|monitores|bocinas|televisores|camaras|smart-home|redes)(?:/[a-z0-9-]+){0,2}$"
+MAX_CATS += "|" + EXTRA_CATS
+TF_CATS += "|" + EXTRA_CATS
+
 SPIRIT_CATS = ["portatiles", "tablets-y-moviles/smartwach", "audio/auriculares", "audio/headset-cascos", "entretenimiento/consolas",
                "partes-de-computadora/teclados", "partes-de-computadora/mouse",
                "partes-de-computadora/tarjetas-graficas", "partes-de-computadora/procesador", "partes-de-computadora/memoria-ram",
@@ -325,12 +327,12 @@ SPIRIT_CATS = ["portatiles", "tablets-y-moviles/smartwach", "audio/auriculares",
 def spirit(store, base):
     out, seen = [], set()
     for c in SPIRIT_CATS:
-        for start in range(0, 2400, 24):
+        for start in range(0, 720, 24):
             r = F.get(f"{base}/productos/{c}" + (f"?start={start}" if start else ""))
-            blocks = r.text.split('<div class="product-container')[1:]
+            blocks = re.split(r'<div\s+class="product-container\b', r.text, flags=re.I)[1:]
             new = 0
             for b in blocks:
-                m = re.search(r'class="item-title" href="([^"]+)">([^<]+)</a>', b)
+                m = re.search(r'class="item-title"[^>]*href="([^"]+)"[^>]*>([^<]+)</a>', b)
                 if not m or m.group(1) in seen: continue
                 seen.add(m.group(1)); new += 1
                 pr = re.search(r'<span class="PricesalesPrice">([^<]+)</span>', b)
@@ -338,14 +340,14 @@ def spirit(store, base):
                 pid = re.search(r'name="pid" value="(\d+)"', b)
                 it = item(store, m.group(2), urljoin(base, m.group(1)), money(pr.group(1)) if pr else None,
                           money(base_p.group(1)) if base_p else None, None, pid.group(1) if pid else None, None,
-                          categorize(m.group(2)) or categorize(c.replace("-", " ")))
+                          categorize(m.group(2)) or categorize(c.replace("-", " ")), image=card_photo(base, b))
                 if it: out.append(it)
             if new == 0: break
     return out, "páginas de categoría VirtueMart (HTML; sin sitemap ni API)"
 
 def claro(store, base):
     out, seen, pages = [], set(), 0
-    for c in ["equipos-y-accesorios", "audifonos", "smartwatch"]:   # sin telefono/prepago/postpago/renovacion (solo celulares)
+    for c in ["equipos-y-accesorios", "audifonos", "smartwatch", "telefonos", "tablets"]:
         total, off = None, 0
         while off < 600:
             try: r = F.get(f"{base}/personas/tiendaenlinea/category/{c}" + (f"?offset={off}" if off else ""))
@@ -362,35 +364,44 @@ def claro(store, base):
                 pm = re.findall(r'"price":([\d.]+)', pre); om = re.findall(r'"orderable":(true|false)', pre)
                 if not pm or pid in seen: continue
                 seen.add(pid); new += 1
+                links = re.findall(r'"link":"([^"]+)"', pre)
+                image = links[-1].replace(r"\u002F", "/") if links else None
                 brand = re.findall(r'"c_brand":"([^"]+)"', r.text[m.end():m.end() + 3000])
                 link = re.search(r'href="(/personas/tiendaenlinea/product/[^"]*/' + re.escape(pid) + r'\.html)"', r.text)
                 url = base + link.group(1) if link else f"{base}/personas/tiendaenlinea/category/{c}#{pid}"
                 it = item(store, m.group(2), url, float(pm[-1]), None, brand[0] if brand else None, pid, (om[-1] == "true") if om else None,
-                          categorize(m.group(2)) or {"audifonos": "audifonos", "smartwatch": "wearable"}.get(c))
+                          categorize(m.group(2)) or {"audifonos": "audio", "smartwatch": "wearables", "telefonos": "celulares_tablets", "tablets": "celulares_tablets"}.get(c), image=image)
                 if it: out.append(it)
             off += 12
             if off >= (total or 0) or new == 0 and off > 12: break
     return out, f"categorías Salesforce Commerce (JSON embebido, ?offset de 12 en 12; {pages} páginas)"
 
 
-SAMSUNG_CATS = ["audio", "wearables", "informatica"]   # sin smartphones
-def samsung(store, base):
+SAMSUNG_CATS = ["audio", "wearables", "informatica", "smartphones", "tablets", "televisores"]
+STEREN_CATS = ["audio/audifonos", "audio/bocinas", "audio/microfonos", "computacion/mouse-y-teclados",
+               "computacion/memorias-usb-y-sd", "computacion/equipo-y-cables-de-red",
+               "smart-home/camaras-de-seguridad-wifi", "smart-home/repetidores-y-routers-wifi",
+               "smart-home/asistentes-de-voz", "smart-home/casa-y-oficina-smart"]
+
+
+def magento(store, base, cats, path):
     out, seen = [], set()
-    for c in SAMSUNG_CATS:
-        for pg in range(1, 15):
-            r = F.get(f"{base}/shop/{c}.html?product_list_limit=36&p={pg}")
-            blocks = r.text.split('product details product-item-details')[1:]
+    for c in cats:
+        for pg in range(1, 15 if "{pg}" in path else 2):
+            r = F.get(base + path.format(c=c, pg=pg))
+            blocks = r.text.split('<li class="item product product-item"')[1:]
             new = 0
             for b in blocks:
-                m = re.search(r'class="product-item-link"[^>]*href="([^"]+)">\s*([^<]+?)\s*</a>', b)
+                m = re.search(r'class="product-item-link[^"]*"[^>]*href="([^"]+)">\s*(?:<h2>)?([^<]+)', b)
                 if not m or m.group(1) in seen: continue
                 seen.add(m.group(1)); new += 1
                 fp = re.search(r'data-price-amount="([\d.]+)" data-price-type="finalPrice"', b)
                 op = re.search(r'data-price-amount="([\d.]+)" data-price-type="oldPrice"', b)
                 sku = re.search(r'data-flix-sku="([^"]+)"', b)
                 it = item(store, m.group(2), m.group(1), money(fp.group(1)) if fp else None, money(op.group(1)) if op else None,
-                          "Samsung", sku.group(1) if sku else None, "Agotado" not in b[:4000],
-                          categorize(m.group(2)) or {"audio": "audifonos", "wearables": "wearable"}.get(c))
+                          None, sku.group(1) if sku else None, "Agotado" not in b[:4000],
+                          categorize(m.group(2)) or {"audio": "audio", "wearables": "wearables", "smartphones": "celulares_tablets", "tablets": "celulares_tablets"}.get(c),
+                          image=card_photo(base, b, "product-image-photo"))
                 if it: out.append(it)
             if new == 0: break
     return out, "páginas de categoría Magento (HTML)"
@@ -401,7 +412,14 @@ def woocommerce(store, base):
     while page <= 80:
         r = F.get(f"{base}/wp-json/wc/store/v1/products", params={"per_page": 100, "page": page})
         if r.status_code != 200: break
-        js = r.json()
+        try:
+            js = r.json()
+            if not isinstance(js, list):
+                raise ValueError("respuesta inesperada")
+        except ValueError:
+            if not out:
+                raise
+            return out, f"Parcial: WooCommerce sin JSON válido en página {page}"
         if not js: break
         for p in js:
             pr = p.get("prices") or {}; div = 10 ** int(pr.get("currency_minor_unit", 2))
@@ -412,7 +430,8 @@ def woocommerce(store, base):
             brand = (p.get("brands") or [{}])[0].get("name") if p.get("brands") else None
             name = html.unescape(p["name"])
             it = item(store, name, p["permalink"], price, reg, brand, p.get("sku") or str(p["id"]), p.get("is_in_stock"),
-                      categorize(name) or (categorize(cats) if re.search(r"laptop|consola|aud|reloj|wearable|smart ?watch|monitor|teclado|mouse|component|tarjeta|procesador|memoria|gaming", cats, re.I) else None))
+                      categorize(name) or categorize(cats),
+                      image=p.get("images"))
             if it: out.append(it)
         if len(js) < 100: break
         page += 1
@@ -433,6 +452,7 @@ def confirm(store, items):
                 r = F.get(it["url"]); c = from_jsonld(store, it["url"], r.text) if r.status_code == 200 else None
                 if c:
                     c["compare_at"] = c["compare_at"] or it["compare_at"]; c["category"] = it["category"]
+                    c["image"] = c["image"] or it["image"]
                     if c["compare_at"] and c["compare_at"] <= c["price"]: c["compare_at"] = None
                     it = c
             except Blocked: raise
@@ -463,7 +483,7 @@ def itemlist_listing(store, base, cat_sitemap, cat_rx):
                     off = p.get("offers") or {}
                     brand = p.get("brand"); brand = brand.get("name") if isinstance(brand, dict) else brand
                     it = item(store, p.get("name", ""), u, money(off.get("price")), None, brand, p.get("sku"),
-                              "InStock" in str(off.get("availability")) if off.get("availability") else None)
+                              "InStock" in str(off.get("availability")) if off.get("availability") else None, image=p.get("image"))
                     if it: out.append(it)
             if new == 0: break
     out, n = confirm(store, list({i["url"]: i for i in out}.values()))
@@ -480,7 +500,7 @@ def rech(store):
         try: r = F.get(pg)
         except Blocked: raise
         except Exception: continue
-        soup = BeautifulSoup(r.text, "lxml")
+        soup = BeautifulSoup(r.text, "html.parser")
         for p in soup.select("div.product"):
             a = p.select_one("h2.product-title a") or p.select_one("a[href*=detalle_producto]")
             if not a or not a.get("href"): continue
@@ -491,7 +511,7 @@ def rech(store):
             prices = [x for x in p.select(".product-price") if "product-price-normal" not in x.get("class", [])]
             pid = re.search(r"id=(\d+)", url)
             it = item(store, a.get_text(" ", strip=True), url, money(prices[-1].get_text()) if prices else None,
-                      money(normal.get_text()) if normal else None, None, pid.group(1) if pid else None, None)
+                      money(normal.get_text()) if normal else None, None, pid.group(1) if pid else None, None, image=card_photo(base, str(p)))
             if it: out.append(it)
     return out, f"HTML propio con BeautifulSoup (portada + {len(pages)-1} categorías)"
 
@@ -551,7 +571,7 @@ def hybris_listing(store, base):
                 price = money(pr.group(1) + "." + pr.group(2)) if pr else money(m.group(5))
                 title = html.unescape(m.group(2))
                 it = item(store, title, urljoin(base, h.group(1)), price, money(bf.group(1) + "." + bf.group(2)) if bf else None,
-                          m.group(4) or None, m.group(1), f'id="item-agotado{m.group(1)}"' not in b)
+                          m.group(4) or None, m.group(1), f'id="item-agotado{m.group(1)}"' not in b, image=card_photo(base, b))
                 if it: out.append(it)
             if new == 0: break
     return out, f"páginas de categoría SAP Hybris (48/pág; {pages} páginas; el sitemap trae URLs viejas que dan 404)"
@@ -573,19 +593,22 @@ def silvergames(store):
             u = urljoin(base, m.group(1))
             if u in seen: continue
             seen.add(u)
-            it = item(store, html.unescape(m.group(2)), u, money(m.group(3)))
+            it = item(store, html.unescape(m.group(2)), u, money(m.group(3)), image=card_photo(base, m.group()))
             if it: out.append(it)
     return out, f"categorías HTML del sitemap ({len(cats)} páginas, 1 req/10 s{nota})"
 
 WIZARD_CATS = ["laptops", "complementos-pc", "complementos-pc/tarjetas-de-video", "complementos-pc/fuentes-de-poder",
-               "unidades-de-almacenamiento", "gaming", "accesorios/monitores", "accesorios/mouse", "accesorios/teclados", "audio/audifonos-audio", "accesorios/audifonos", "complementos-pc/memorias-ram", "reloj", "tablet"]
+               "unidades-de-almacenamiento", "gaming", "accesorios/monitores", "accesorios/mouse", "accesorios/teclados", "audio/audifonos-audio", "accesorios/audifonos", "complementos-pc/memorias-ram", "reloj", "tablet", "celulares", "redes", "audio/bocinas", "accesorios/webcams"]
 def woo_html(store, base, cats):
     """WooCommerce por HTML de categorías (/cat/page/N/) cuando la Store API responde 429."""
     out, seen, pages, nota = [], set(), 0, ""
-    F.delay = max(F.delay, 8.0)
+    F.set_delay(8.0)
     for c in cats:
         if nota: break
         for pg in range(1, 40):
+            if pages >= 100:
+                nota = "; cortado por límite de páginas"
+                break
             try: r = F.get(f"{base}/{c}/" + (f"page/{pg}/" if pg > 1 else ""))
             except Blocked:
                 if not out: raise
@@ -606,7 +629,7 @@ def woo_html(store, base, cats):
                 pid = re.search(r'data-id="(\d+)"', b)
                 it = item(store, html.unescape(m.group(2)), m.group(1), price, money(cl(dl.group(1))) if dl else None, None,
                           pid.group(1) if pid else None, "outofstock" not in b[:400],
-                          categorize(m.group(2)) or (categorize(c.replace("-", " ").replace("/", " ")) if c.startswith(("laptops", "complementos", "unidades")) else None))
+                          categorize(m.group(2)) or (categorize(c.replace("-", " ").replace("/", " ")) if c.startswith(("laptops", "complementos", "unidades")) else None), image=card_photo(base, b))
                 if it: out.append(it)
             if new == 0 or f"/{c}/page/{pg + 1}/" not in r.text: break
     return out, f"WooCommerce HTML de categorías ({pages} páginas, 1 req/8 s; la Store API responde 429{nota})"
@@ -624,20 +647,82 @@ def techmania(store, base="https://www.techmaniagt.com"):
         if i.get("st") != "ok" or not price: sin_precio += 1; continue
         full = f"{name} · {specs}" if specs else name
         if cond and not re.match(r"^sellad", cond, re.I): full += f" ({'Open Box' if re.match(r'^open', cond, re.I) else cond})"
-        if re.search(r"all-in-one|\baio\b|monitor|impresora", f"{name} {specs}", re.I): continue
         cat = "laptop" if i.get("cat") == "Laptops" else (categorize(f"{name} {specs}") or ("apple" if i.get("cat") == "Apple" else None))
         it = item(store, full, f"{base}/catalogo.html#p-{i.get('id')}", price, None, name.split()[0] if name else None,
-                  i.get("id"), True, cat)
+                  i.get("id"), True, cat, image=[i.get(k) for k in ("image", "img", "photo", "images", "imageUrl")])
         if it: out.append(it)
     return out, f"JSON /data.json del catálogo (actualizado {d.get('updated')}; {sin_precio} 'en camino' sin precio omitidos)"
 
+def odoo(store, base, categories=()):
+    from bs4 import BeautifulSoup
+    out = []
+    for path in ["shop"] + [f"shop/category/{cid}" for cid in categories]:
+        for page in range(1, 16):
+            r = F.get(f"{base}/{path}" + (f"/page/{page}" if page > 1 else ""))
+            soup = BeautifulSoup(r.text, "html.parser")
+            for block in soup.select("form[itemtype$=Product]"):
+                a = block.select_one("[itemprop=url][href]")
+                name = block.select_one("[itemprop=name]")
+                price = block.select_one("[itemprop=price]")
+                currency = block.select_one("[itemprop=priceCurrency]")
+                if not (a and name and price and currency and currency.text.strip() == "GTQ"):
+                    continue
+                it = item(store, name.get_text(strip=True), urljoin(base, a["href"]), money(price.text),
+                          image=card_photo(base, str(block)))
+                if it:
+                    out.append(it)
+            if not soup.select_one(f'a[href*="/page/{page+1}"]'):
+                break
+    return out, "Odoo, catálogo público en GTQ"
+
+
+def featured(store, base, selector, title_css, price_css, image_css, path="/"):
+    """Productos destacados con precio en quetzales y enlace individual."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(F.get(base + path).content.decode("utf-8", "replace"), "html.parser")
+    out = []
+    for block in soup.select(selector):
+        link = block if block.name == "a" else block.select_one("a[href]")
+        name = block.select_one(title_css)
+        price = block.select_one(price_css)
+        img = block.select_one(image_css)
+        if not (link and link.get("href") and name and price and img):
+            continue
+        match = re.search(r"Q\s*([\d,.]+)", price.get_text(" ", strip=True))
+        if not match:
+            continue
+        title = img.get("alt") if name == img else name.get_text(" ", strip=True)
+        if not title:
+            continue
+        it = item(store, title, urljoin(base, link["href"]), money(match.group(1)), image=card_photo(base, str(img)))
+        if it and it["image"]:
+            out.append(it)
+    return out, "Productos destacados de portada en GTQ"
+
+
 STORES = {
+ "DCI Tech":     lambda s: shopify(s, "https://shop.dcitech.com.gt"),
+ "PCI Guatemala": lambda s: shopify(s, "https://pcigt.com"),
+ "La Electrónica": lambda s: shopify(s, "https://laelectronica.com.gt"),
+ "Tiendas TS":   lambda s: woocommerce(s, "https://tiendasts.com.gt"),
+ "Romiplus":     lambda s: odoo(s, "https://www.romiplus.com"),
+ "Todotek":      lambda s: odoo(s, "https://www.todotek.com.gt"),
+ "IMEQMO":       lambda s: odoo(s, "https://www.imeqmo.com", (372, 58, 53, 66, 8)),
+ "Nexotech GT":  lambda s: featured(s, "https://nexotechgt.com", "article.bm-banner",
+                                   ".bm-producto img", ".bm-ahora", ".bm-producto img"),
+ "Mercado Tecnológico": lambda s: featured(s, "https://mercadotecnologico.com.gt", "a.ins-tile__product-link",
+                                         ".ins-tile__product-name", ".ins-tile__product-current-price", "img"),
+ "Izzy":         lambda s: featured(s, "https://izzy.com.gt", "article", "h3 a", "span.tabular-nums", "img",
+                                   "/categoria/tecnologia"),
+ "Siman GT":     lambda s: vtex(s, "https://gt.siman.com"),
+ "Cemaco":       lambda s: vtex(s, "https://www.cemaco.com"),
+ "Steren GT":    lambda s: magento(s, "https://www.steren.com.gt", STEREN_CATS, "/{c}"),
  "Click":        lambda s: shopify(s, "https://click.gt"),
  "iShop":        lambda s: shopify(s, "https://ishop.gt"),
  "Tienda Xiaomi": lambda s: shopify(s, "https://xiaomistore.com.gt"),
- "Walmart":      lambda s: vtex(s, "https://www.walmart.com.gt", ("13/107/498", "13/108/502", "13/110", "13/111")),   # 498=Smartwatch y Wearables, 502=Audífonos (sin celulares)
-    "Maxi Despensa": lambda s: vtex(s, "https://www.maxidespensa.com.gt", ("13/107/498", "13/108/502", "13/110", "13/111")),
- "Elektra":      lambda s: vtex(s, "https://www.elektra.com.gt", ("8", "28", "123/33", "123/127", "367")),   # 123/33=Audífonos, 123/127=Prendas inteligentes (sin teléfonos)
+ "Walmart":      lambda s: vtex(s, "https://www.walmart.com.gt", ("13/107", "13/108", "13/109", "13/110", "13/111", "13/819", "13/822", "13/843", "13/956")),
+    "Maxi Despensa": lambda s: vtex(s, "https://www.maxidespensa.com.gt", ("13/107", "13/108", "13/109", "13/110", "13/111", "13/819", "13/822", "13/843", "13/956")),
+ "Elektra":      lambda s: vtex(s, "https://www.elektra.com.gt", ("8", "28", "123/33", "123/127", "123/129", "473/474", "367")),
  "Max":          lambda s: nextjs_categories(s, "https://www.max.com.gt", MAX_CATS),
  "Tecnofacil":   lambda s: nextjs_categories(s, "https://www.tecnofacil.com.gt", TF_CATS),
  "Intelaf":      lambda s: sitemap_jsonld(s, "https://www.intelaf.com/sitemap.xml",
@@ -648,7 +733,7 @@ STORES = {
  "Spirit":       lambda s: spirit(s, "https://spiritcomputacion.com"),
  "Claro":        lambda s: claro(s, "https://www.claro.com.gt"),
 # DESACTIVADA 15-dic-2026 (bloquea siempre, pedido de Boss): "Curacao":      curacao,
- "Samsung":      lambda s: samsung(s, "https://shop.samsung.com/latin/cac/gt"),
+ "Samsung":      lambda s: magento(s, "https://shop.samsung.com/latin/cac/gt", SAMSUNG_CATS, "/shop/{c}.html?product_list_limit=36&p={pg}"),
  "Tera":         lambda s: shopify(s, "https://www.tera.com.gt"),
  "Fons":         lambda s: shopify(s, "https://www.fons.gt"),
  "XD Videogames": lambda s: woocommerce(s, "https://xdvideogames.com"),
@@ -692,9 +777,11 @@ def save(db, items):
 
 def run_store(name):
     t0 = now(); start = time.time()
+    _tl.f = Fetcher()
     try:
         items, method = STORES[name](name)
-        return name, t0, start, "ok", method, list({i["url"]: i for i in items}.values()), ""
+        state = "parcial" if method.startswith("Parcial:") or "cortado por" in method else "ok"
+        return name, t0, start, state, method, list({i["url"]: i for i in items}.values()), ""
     except Blocked as e: return name, t0, start, "bloqueada", "", [], str(e)
     except Exception as e: return name, t0, start, "error", "", [], f"{type(e).__name__}: {e}"
 

@@ -23,6 +23,8 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from scraper.gt_cats import LABELS as CAT_LABEL, LEGACY
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DEALS = os.path.join(ROOT, "docs", "data", "deals.json")
 SEEN = os.path.join(ROOT, "data", "seen_alerts.json")
@@ -30,11 +32,20 @@ GT = timezone(timedelta(hours=-6))
 REPEAT_DAYS = 7
 MAX_ALERTS = 25
 
-CAT_ORDER = ["laptops_mac", "consolas", "componentes", "ram", "perifericos", "audifonos", "wearables"]
-CAT_LABEL = {
-    "laptops_mac": "Laptops / Mac", "consolas": "Consolas / Handhelds", "componentes": "Componentes PC",
-    "ram": "RAM", "perifericos": "Periféricos", "audifonos": "Audífonos", "wearables": "Smartwatches / Bands",
-}
+CAT_ORDER = list(CAT_LABEL)
+MONTHS = "ene feb mar abr may jun jul ago sep oct nov dic".split()
+
+
+def updated(data):
+    dt = parse_dt(data.get("generated_at"))
+    if dt is None:
+        try:
+            dt = datetime.strptime(data["generated_at_gt"], "%d/%m/%Y %H:%M GT").replace(tzinfo=GT)
+        except (KeyError, ValueError, TypeError):
+            return "Actualizado: fecha no disponible"
+    dt = dt.astimezone(GT)
+    return (f"Actualizado: {dt.day} {MONTHS[dt.month-1]} {dt.year}, "
+            f"{dt.hour % 12 or 12}:{dt.minute:02d} {'AM' if dt.hour < 12 else 'PM'} GT")
 
 
 def money(v, cur):
@@ -106,11 +117,10 @@ def line(d, n=None):
     if d.get("ref_price"):
         label = "historial" if d.get("ref_basis") == "historial" else "antes publicado"
         ref = " (antes {}, {})".format(money(d["ref_price"], d["currency"]), label)
-    disc = " · <b>-{:.0f}%</b>".format(d["discount_pct"]) if d.get("discount_pct") else ""
-    out.append("   " + price + ref + disc)
-    tags = " · 🎯 " + e(", ".join(d["targets"])) if d.get("targets") else ""
-    out.append("   🏬 " + e(d["store"]) + " · " + e(d["category_label"]) + tags)
-    out.append("   🔗 " + e(d["url"]))
+    disc = " · <b>-{:.0f}%</b>".format(d.get("discount_pct") or 0)
+    out.append("   " + e(d["store"][:90]) + " · " + price + ref + disc)
+    if d.get("targets"):
+        out.append("   " + e(", ".join(d["targets"])[:160]))
     return "\n".join(out)
 
 
@@ -118,24 +128,47 @@ def store_warning(data) -> str:
     failed = [s["name"] + ("" if s.get("status") in ("error", "bloqueada") else " (parcial)") for s in data.get("stores", []) if s.get("status") != "ok"]
     if not failed:
         return ""
-    return "\n\n⚠️ Tiendas con falla en esta corrida (sus datos viejos no se muestran como en vivo): " + html.escape(", ".join(failed))
+    return "Fuentes con fallas o resultados parciales: " + html.escape(", ".join(failed))
 
 
-def chunk(lines, header, footer="", limit=3900):
-    msgs, cur = [], header
-    for ln in lines:
-        if len(cur) + len(ln) + 2 > limit:
-            msgs.append(cur)
-            cur = ""
-        cur += ("\n\n" if cur else "") + ln
-    if footer:
-        if len(cur) + len(footer) > limit:
-            msgs.append(cur)
-            cur = ""
-        cur += footer
-    if cur.strip():
-        msgs.append(cur)
-    return msgs
+def grouped_messages(data, deals, header, site_url, digest=False, note=""):
+    groups = {}
+    for d in deals:
+        cat = LEGACY.get(d["category"], d["category"])
+        region = d.get("region") or ("US" if d["currency"] == "USD" else "GT")
+        groups.setdefault((region, cat), []).append(d)
+
+    footer = "\n\n" + updated(data)
+    messages = []
+    current = header
+    for region, country in (("GT", "Guatemala"), ("US", "Estados Unidos")):
+        for cat in CAT_ORDER:
+            group = groups.get((region, cat), [])
+            if digest:
+                group = sorted(group, key=lambda d: -d.get("discount_pct", 0))[:5]
+            heading = f"<b>{country} — {CAT_LABEL[cat]}</b>\n"
+            for i, deal in enumerate(group):
+                body = line(deal, i + 1 if digest else None)
+                part = ("\n\n" + heading if not i else "\n") + body
+                if len(current + part + footer) > 4096:
+                    messages.append(current + footer)
+                    current = header
+                    part = "\n\n" + heading + body
+                if len(current + part + footer) > 4096:
+                    raise ValueError("Enlace demasiado largo para un mensaje de Telegram")
+                current += part
+    link = f'<a href="{html.escape(site_url, quote=True)}">Ver catálogo completo</a>' if site_url else ""
+    for extra in (note, store_warning(data), link):
+        if not extra:
+            continue
+        if len(current + "\n\n" + extra + footer) > 4096:
+            messages.append(current + footer)
+            current = header
+        current += "\n\n" + extra
+    messages.append(current + footer)
+    if any(len(msg) > 4096 for msg in messages):
+        raise ValueError("Aviso demasiado largo para Telegram")
+    return messages
 
 
 def build_alerts(data, seen, now, site_url):
@@ -145,31 +178,15 @@ def build_alerts(data, seen, now, site_url):
         return [], []
     shown = new[:MAX_ALERTS]
     plural = "s" if len(new) != 1 else ""
-    header = "🔥 <b>Cazaofertas: {} oferta{} nueva{}</b> · {}".format(len(new), plural, plural, html.escape(data.get("generated_at_gt", "")))
-    footer = store_warning(data)
-    if len(new) > MAX_ALERTS:
-        footer = "\n\n… y {} más.".format(len(new) - MAX_ALERTS) + footer
-    if site_url:
-        footer += '\n\n📊 <a href="{}">Ver catálogo completo</a>'.format(html.escape(site_url, quote=True))
-    return chunk([line(d) for d in shown], header, footer), new
+    header = f"<b>Cazaofertas · {len(new)} oferta{plural} nueva{plural}</b>"
+    note = f"… y {len(new) - MAX_ALERTS} más." if len(new) > MAX_ALERTS else ""
+    return grouped_messages(data, shown, header, site_url, note=note), new
 
 
 def build_digest(data, site_url):
     deals = data.get("deals", [])
-    lines = []
-    for cat in CAT_ORDER:
-        group = sorted([d for d in deals if d["category"] == cat], key=lambda d: -d.get("discount_pct", 0))[:5]
-        if not group:
-            lines.append("<b>{}</b>\n   Sin ofertas verificadas hoy.".format(CAT_LABEL[cat]))
-            continue
-        body = "\n".join(line(d, i + 1) for i, d in enumerate(group))
-        note = "" if len(group) == 5 else "\n   (solo {} oferta{} real{} en esta categoría)".format(len(group), "s" if len(group) != 1 else "", "es" if len(group) != 1 else "")
-        lines.append("<b>{}</b>\n{}{}".format(CAT_LABEL[cat], body, note))
-    header = "☀️ <b>Cazaofertas · resumen diario</b> · {}\n{} ofertas verificadas".format(html.escape(data.get("generated_at_gt", "")), data.get("total_deals", 0))
-    footer = store_warning(data)
-    if site_url:
-        footer += '\n\n📊 <a href="{}">Ver catálogo completo</a>'.format(html.escape(site_url, quote=True))
-    return chunk(lines, header, footer)
+    header = f"<b>Cazaofertas · resumen diario</b>\n{len(deals)} ofertas verificadas"
+    return grouped_messages(data, deals, header, site_url, digest=True)
 
 
 def send(token, chat_id, text):

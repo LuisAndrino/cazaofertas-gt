@@ -43,7 +43,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .mono{font-family:var(--mono);font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
@@ -59,7 +59,7 @@ svg.i{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .top-actions{display:flex;align-items:center;gap:18px}
 .live{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);display:inline-block;flex:none}
-.dot.warn{background:var(--signal)}
+.dot.warn{background:var(--ink)}
 .theme{display:inline-flex;border:1px solid var(--rule-strong);border-radius:3px;overflow:hidden;background:var(--surface)}
 .theme button{appearance:none;border:0;background:transparent;padding:5px 10px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);line-height:1.3}
 .theme button+button{border-left:1px solid var(--rule-strong)}
@@ -68,7 +68,7 @@ svg.i{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .mast{padding-top:clamp(22px,3vw,40px);padding-bottom:clamp(18px,2.4vw,28px)}
 .mast-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 56px;align-items:end}
 .kicker{display:flex;gap:12px;align-items:center;margin-bottom:14px}
-.kicker .n{font-family:var(--mono);font-size:11px;color:var(--signal);letter-spacing:.1em}
+.kicker .n{font-family:var(--mono);font-size:11px;color:var(--ink);letter-spacing:.1em}
 h1{font-family:var(--disp);font-weight:600;letter-spacing:-.03em;font-size:clamp(34px,4.6vw,58px);line-height:.98;margin:0;max-width:14ch}
 h1 em{font-style:normal;color:var(--ink-3)}
 .lede{margin:16px 0 0;max-width:52ch;color:var(--ink-2);font-size:14.5px}
@@ -90,9 +90,9 @@ h1 em{font-style:normal;color:var(--ink-3)}
 .notice .src-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));border-top:1px solid var(--rule);padding:6px 0 14px}
 .notice .src{display:grid;grid-template-columns:10px 1fr auto;gap:8px;align-items:baseline;padding:6px 12px 6px 0;border-bottom:1px solid var(--rule);font-size:12.5px}
 .notice .src .st{width:6px;height:6px;border-radius:50%;background:var(--ok);display:inline-block}
-.notice .src.bad .st{background:var(--signal)}
+.notice .src.bad .st{background:var(--ink)}
 .notice .src .m{font-family:var(--mono);font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
-.notice .src.bad .m{color:var(--signal)}
+.notice .src.bad .m{color:var(--ink)}
 .notice .src .d{grid-column:2/4;color:var(--ink-3);font-size:11.5px;overflow-wrap:anywhere}
 .notice .note{color:var(--ink-2);font-size:12px;padding-bottom:14px}
 
@@ -103,9 +103,9 @@ h1 em{font-style:normal;color:var(--ink-3)}
 .tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:13px 0 11px;margin-right:22px;white-space:nowrap;font-family:var(--disp);font-weight:500;font-size:13.5px;letter-spacing:-.005em;color:var(--ink-2);display:inline-flex;gap:6px;align-items:baseline}
 .tab:hover{color:var(--ink)}
 .tab .n{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
-.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--signal)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
 .tab[aria-selected="true"] .n{color:var(--ink-2)}
-.controls{display:grid;grid-template-columns:minmax(220px,1.6fr) auto minmax(150px,1fr) minmax(160px,1fr) auto;gap:10px;align-items:center;padding:10px 0}
+.controls{display:grid;grid-template-columns:minmax(220px,1.6fr) minmax(150px,1fr) minmax(160px,1fr) auto;gap:10px;align-items:center;padding:10px 0}
 .search{position:relative;display:flex;align-items:center}
 .search svg{position:absolute;left:11px;color:var(--ink-3);pointer-events:none}
 .search input{width:100%;height:36px;padding:0 12px 0 34px;background:var(--surface);border:1px solid var(--rule-strong);border-radius:3px;font-size:13.5px;outline:none}
@@ -155,7 +155,7 @@ h1 em{font-style:normal;color:var(--ink-3)}
 .title a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .sub{margin-top:6px;font-size:11.5px;color:var(--ink-3);min-height:1.3em;display:flex;gap:8px;flex-wrap:wrap}
 .sub .tgt{color:var(--ink-2)}
-.sub .tgt::before{content:"";display:inline-block;width:6px;height:6px;background:var(--signal);margin-right:6px;vertical-align:1px}
+.sub .tgt::before{content:"";display:inline-block;width:6px;height:6px;background:var(--ink);margin-right:6px;vertical-align:1px}
 .rail{margin-top:12px;border-top:1px solid var(--rule);padding:11px 14px 12px;display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:end}
 .rail .price{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600;font-size:21px;letter-spacing:-.02em;line-height:1}
 .rail .ref{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:12px;color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px;margin-top:5px;display:block}
@@ -235,7 +235,6 @@ footer p{margin:0}
   .rail{grid-column:1/3;margin-top:0;padding:10px 12px}
   .rail .price{font-size:20px}
   .controls{grid-template-columns:1fr 1fr}
-  .controls .seg.origin{grid-column:1/3;justify-self:start}
   .controls .seg.view{grid-column:1/3;justify-self:start}
   .controls .sel.store{grid-column:1/2}
   .controls .sel.sort{grid-column:2/3}
@@ -245,6 +244,28 @@ footer p{margin:0}
   td.t{min-width:220px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+#edition{text-transform:none;letter-spacing:0;font-size:12px;color:var(--ink-2)}
+.kicker{flex-wrap:wrap}
+.regions{display:grid;grid-template-columns:1fr 1.35fr .8fr;border-bottom:1px solid var(--rule)}
+.regions button{min-width:0;padding:17px 0;border:0;background:none;font:500 clamp(16px,2vw,25px) var(--disp);letter-spacing:-.025em;color:var(--ink-2)}
+.regions button+button{border-left:1px solid var(--rule)}
+.regions button[aria-selected=true]{background:var(--surface);color:var(--ink);box-shadow:inset 0 -2px currentColor}
+.regions .n,.region-title span{font:400 13px var(--mono);color:var(--ink-2);letter-spacing:0}
+.region-title{font:500 clamp(20px,2vw,26px) var(--disp);letter-spacing:-.03em;border-top:1px solid var(--ink);margin:0 0 14px;padding-top:12px}
+.region+.region{margin-top:32px}
+.plate img{opacity:0;z-index:1}
+.plate img.loaded{opacity:1}
+.plate img.loaded~.spec,.plate img.loaded~i{display:none}
+.plate img.loaded~.idx-no{color:#52524f}
+@media(max-width:600px){
+  .regions button{font-size:13px;padding:12px 0}
+  .regions .n{display:block;margin-top:3px;font-size:11px}
+  .controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .region-title span{font-size:11px}
+  .plate img{padding:20px 8px}
+  #edition{font-size:11px}
+  td.num{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -282,17 +303,17 @@ footer p{margin:0}
 
 <div class="toolbar">
   <div class="wrap">
+    <nav class="regions" id="regions" role="tablist" aria-label="Región">
+      <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="GT">Guatemala <span class="n"></span></button>
+      <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="US">Estados Unidos <span class="n"></span></button>
+      <button type="button" role="tab" aria-controls="results" aria-selected="true" data-origin="">Todas <span class="n"></span></button>
+    </nav>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Categorías"></nav>
     <div class="controls">
       <label class="search">
         <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
         <input id="q" type="search" placeholder="Buscar producto, modelo o tienda" autocomplete="off" aria-label="Buscar">
       </label>
-      <div class="seg origin" role="group" aria-label="Origen">
-        <button type="button" data-origin="" aria-pressed="true">Todas</button>
-        <button type="button" data-origin="GT" aria-pressed="false">Guatemala</button>
-        <button type="button" data-origin="US" aria-pressed="false">USA</button>
-      </div>
       <div class="sel store">
         <select id="store" aria-label="Tienda"><option value="">Todas las tiendas</option></select>
         <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.5 8 10.5 12 6.5"/></svg>
@@ -322,8 +343,7 @@ footer p{margin:0}
     <span class="count" id="count"></span>
     <span class="legend" id="legend"></span>
   </div>
-  <section class="grid" id="grid" aria-label="Ofertas"></section>
-  <div class="tablewrap" id="tablewrap" hidden></div>
+  <div id="results" role="tabpanel" aria-label="Ofertas" tabindex="0"></div>
   <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas verificadas con estos filtros.</div>
 </main>
 
@@ -354,12 +374,32 @@ footer p{margin:0}
     return (cur==="USD"?"US$ ":"Q ")+num(n,dec);
   }
   function pct(v){return v==null?"—":"−"+Math.round(Number(v))+"%";}
-  function gtTime(iso){try{return new Date(iso).toLocaleString("es-GT",{timeZone:"America/Guatemala",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})+" GT";}catch(e){return iso||"";}}
+  function gtTime(iso){
+    var date=new Date(iso);
+    if(isNaN(date))return "fecha no disponible";
+    var fmt=new Intl.DateTimeFormat("en-US",{timeZone:"America/Guatemala",day:"numeric",month:"numeric",year:"numeric",hour:"numeric",minute:"2-digit",hour12:true});
+    var p=Object.fromEntries(fmt.formatToParts(date).map(x=>[x.type,x.value]));
+    var month="ene feb mar abr may jun jul ago sep oct nov dic".split(" ")[p.month-1];
+    return p.day+" "+month+" "+p.year+", "+p.hour+":"+p.minute+" "+p.dayPeriod+" GT";
+  }
   function shortDate(s){if(!s)return "";var m=String(s).match(/^(\d{4})-(\d{2})-(\d{2})/);return m?m[3]+"/"+m[2]+"/"+m[1].slice(2):s;}
   function pad(n,w){n=String(n);while(n.length<w)n="0"+n;return n;}
   function dropped(x){return x.prev_price!=null&&Number(x.price)<Number(x.prev_price);}
   function basisTxt(x){return x.ref_basis==="historial"?"vs. mediana de su historial":(x.ref_basis?"vs. precio anterior publicado":"");}
-  var CAT_CODE={laptops_mac:"Laptop / Mac",consolas:"Consola",componentes:"Componente",ram:"Memoria RAM",perifericos:"Periférico",audifonos:"Audio",wearables:"Wearable"};
+  var CAT_CODE={
+    "laptops_mac": "Laptops y Mac",
+    "componentes": "Componentes PC",
+    "ram": "RAM y Almacenamiento",
+    "monitores": "Monitores",
+    "consolas": "Consolas y Gaming",
+    "perifericos": "Periféricos",
+    "audio": "Audio",
+    "wearables": "Wearables",
+    "celulares_tablets": "Celulares y Tablets",
+    "redes": "Redes y Smart Home",
+    "otros": "Cámaras y Otros"
+};
+  var LEGACY={"laptop": "laptops_mac", "mac": "laptops_mac", "consola": "consolas", "handheld": "consolas", "audifonos": "audio", "wearable": "wearables", "celular": "celulares_tablets", "tablet": "celulares_tablets", "teclado": "perifericos", "mouse": "perifericos", "monitor": "monitores", "ssd": "ram", "gpu": "componentes", "cpu": "componentes", "mobo": "componentes", "psu": "componentes"};
   function maker(t){
     var w=String(t||"").trim().split(/\s+/);
     var first=w[0]||"—";
@@ -372,9 +412,9 @@ footer p{margin:0}
   function renderMast(d){
     var st=d.stores||[],ok=st.filter(function(s){return s.status==="ok";}).length;
     var total=d.stores_checked||st.length, okN=(d.stores_ok!=null?d.stores_ok:ok);
-    var when=d.generated_at_gt||gtTime(d.generated_at);
-    $("edition").textContent="Edición "+when;
-    $("liveTxt").textContent="Actualizado "+when+" · "+(d.total_deals!=null?d.total_deals:(d.deals||[]).length)+" ofertas · "+okN+"/"+total+" fuentes";
+    var when=gtTime(d.generated_at);
+    $("edition").textContent="Actualizado: "+when;
+    $("liveTxt").textContent=(d.total_deals!=null?d.total_deals:(d.deals||[]).length)+" ofertas · "+okN+"/"+total+" fuentes";
     $("liveDot").className="dot"+(okN<total?" warn":"");
     var b=d.biggest_discount, deals=d.deals||[];
     var nuevos=deals.filter(function(x){return x.new_today;}).length;
@@ -382,7 +422,7 @@ footer p{margin:0}
     $("stats").innerHTML=
       '<div class="stat"><div class="lbl">Ofertas verificadas</div><div class="v">'+esc(d.total_deals!=null?d.total_deals:deals.length)+'</div><div class="s">≥ 10% bajo su referencia real</div></div>'+
       '<div class="stat"><div class="lbl">Mayor descuento</div><div class="v signal">'+(b?pct(b.pct):"—")+'</div><div class="s">'+(b?esc(b.title)+(b.store?" · "+esc(b.store):""):"")+'</div></div>'+
-      '<div class="stat"><div class="lbl">Fuentes OK</div><div class="v">'+okN+'<span style="color:var(--ink-3)"> / '+total+'</span></div><div class="s">'+(okN<total?(total-okN)+' sin respuesta en esta corrida':"todas respondieron")+'</div></div>'+
+      '<div class="stat"><div class="lbl">Fuentes OK</div><div class="v">'+okN+'<span style="color:var(--ink-3)"> / '+total+'</span></div><div class="s">'+(okN<total?(total-okN)+' con fallas o datos parciales':"todas respondieron")+'</div></div>'+
       '<div class="stat"><div class="lbl">Nuevas hoy · Bajaron</div><div class="v">'+nuevos+'<span style="color:var(--ink-3)"> · </span>'+bajaron+'</div><div class="s">nuevas en el índice · bajo su precio previo</div></div>';
   }
 
@@ -398,32 +438,39 @@ footer p{margin:0}
       return '<div class="src'+(ok?"":" bad")+'" title="'+esc(s.detail||"")+'"><span class="st"></span><span>'+esc(s.name)+(s.region==="US"?' <span class="m">US</span>':"")+'</span><span class="m">'+m+'</span>'+
         (!ok&&s.detail?'<span class="d">'+esc(s.detail)+'</span>':"")+'</div>';
     }).join("");
-    $("noticeDetails").innerHTML='<summary><span class="dot warn"></span><span>'+n+' fuente'+(n>1?"s":"")+' sin respuesta: '+esc(failedNames.join(", "))+'</span><span class="more"><span class="c">Ver</span> estado de fuentes</span></summary>'+
-      '<div class="src-list">'+rows+'</div><div class="note">Las fuentes con falla no aportan ofertas en esta corrida; sus precios anteriores no se muestran como si fueran en vivo.</div>';
+    $("noticeDetails").innerHTML='<summary><span class="dot warn"></span><span>'+n+' fuente'+(n>1?"s":"")+' con fallas o datos parciales: '+esc(failedNames.join(", "))+'</span><span class="more"><span class="c">Ver</span> estado de fuentes</span></summary>'+
+      '<div class="src-list">'+rows+'</div><div class="note">Algunas fuentes no se actualizaron por completo. El catálogo puede incluir precios de los últimos tres días.</div>';
     $("notice").hidden=false;
   }
 
-  function baseList(){
+  function baseList(allRegions){
     var d=state.data;var q=state.q.toLowerCase();
     return ((d&&d.deals)||[]).filter(function(x){
-      if(state.origin&&x.region!==state.origin)return false;
+      if(!allRegions&&state.origin&&x.region!==state.origin)return false;
       if(state.store&&x.store!==state.store)return false;
       if(q&&(x.title+" "+x.store+" "+(x.category_label||"")+" "+(x.targets||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;
       return true;});
   }
   function renderTabs(){
     var d=state.data;if(!d)return;
+    var all=baseList(true).filter(x=>!state.cat||x.category===state.cat);
+    document.querySelectorAll("[data-origin]").forEach(function(b){
+      var region=b.dataset.origin, selected=region===state.origin;
+      b.setAttribute("aria-selected",String(selected));
+      b.tabIndex=selected?0:-1;
+      b.querySelector(".n").textContent="("+all.filter(x=>!region||x.region===region).length+")";
+    });
     var base=baseList();
     var cats=[{id:"",label:"Todas"}].concat(d.categories||[]);
     $("tabs").innerHTML=cats.map(function(c){
       var n=base.filter(function(x){return !c.id||x.category===c.id;}).length;
-      var label=c.id==="consolas"?"Consolas":(c.label||c.id);
-      return '<button type="button" class="tab" role="tab" data-cat="'+esc(c.id)+'" aria-selected="'+(state.cat===c.id)+'">'+esc(label)+'<span class="n">'+n+'</span></button>';
+      var label=c.label||c.id;
+      return '<button type="button" class="tab" role="tab" aria-controls="results" tabindex="'+(state.cat===c.id?0:-1)+'" data-cat="'+esc(c.id)+'" aria-selected="'+(state.cat===c.id)+'">'+esc(label)+'<span class="n">'+n+'</span></button>';
     }).join("");
   }
   function renderStoreSelect(){
     var d=state.data;if(!d)return;
-    var stores=Array.from(new Set((d.deals||[]).filter(function(x){return !state.origin||x.region===state.origin;}).map(function(x){return x.store;}))).sort(function(a,b){return a.localeCompare(b,"es");});
+    var stores=Array.from(new Set((d.deals||[]).filter(function(x){return !state.origin||x.region===state.origin||x.store===state.store;}).map(function(x){return x.store;}))).sort(function(a,b){return a.localeCompare(b,"es");});
     if(state.store&&stores.indexOf(state.store)<0)state.store="";
     $("store").innerHTML='<option value="">Todas las tiendas</option>'+stores.map(function(s){return '<option value="'+esc(s)+'"'+(state.store===s?" selected":"")+'>'+esc(s)+'</option>';}).join("");
   }
@@ -436,11 +483,18 @@ footer p{margin:0}
     return out.join(" · ");
   }
 
+  $("results").addEventListener("load",function(e){
+    if(e.target.matches(".plate img"))e.target.classList.add("loaded");
+  },true);
+  $("results").addEventListener("error",function(e){
+    if(e.target.matches(".plate img"))e.target.remove();
+  },true);
+
   function card(x,i){
     var img=x.image||x.image_url||x.img||"";
     var flags=(x.new_today?'<span class="flag new">Nuevo</span>':"")+(dropped(x)?'<span class="flag drop">Bajó</span>':"");
     var plate='<div class="plate">'+
-      (/^https?:\/\//i.test(img)?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':"")+
+      (/^https:\/\//i.test(img)?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':"")+
       '<span class="idx-no">'+pad(i+1,3)+'</span><span class="flags">'+flags+'</span>'+
       '<i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i><i class="rule-b"></i>'+
       '<div class="spec"><span class="mk">'+esc(maker(x.title))+'</span><span class="code">'+esc(CAT_CODE[x.category]||x.category_label||"")+'</span></div></div>';
@@ -487,18 +541,39 @@ footer p{margin:0}
     $("count").innerHTML='<b>'+list.length+'</b> de '+total+' ofertas'+(state.sort==="price"&&!state.origin?" · quetzales primero, luego dólares":"");
     $("empty").hidden=list.length>0;
     var isTable=state.view==="table";
-    $("grid").hidden=isTable||!list.length;
-    $("tablewrap").hidden=!isTable||!list.length;
-    if(isTable)$("tablewrap").innerHTML=table(list);else $("grid").innerHTML=list.map(card).join("");
+    $("results").innerHTML=(state.origin?[state.origin]:["GT","US"]).map(function(region){
+      var rows=list.filter(x=>x.region===region);
+      if(!rows.length&&!state.origin)return "";
+      var name=region==="GT"?"Guatemala":"Estados Unidos";
+      var unit=region==="GT"?"Q":"US$";
+      var content=!rows.length?"":isTable?'<div class="tablewrap">'+table(rows)+'</div>':'<div class="grid">'+rows.map(card).join("")+'</div>';
+      return '<section class="region"><h2 class="region-title">'+name+' <span>· precios en '+unit+'</span></h2>'+content+'</section>';
+    }).join("");
     document.querySelectorAll("[data-view]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.view===state.view));});
-    document.querySelectorAll("[data-origin]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.origin===state.origin));});
   }
 
-  $("tabs").addEventListener("click",function(e){var b=e.target.closest(".tab");if(!b)return;state.cat=b.dataset.cat;render();});
+  ["regions","tabs"].forEach(function(id){
+    var nav=$(id);
+    nav.addEventListener("keydown",function(e){
+      var buttons=Array.from(nav.querySelectorAll("button")), i=buttons.indexOf(e.target);
+      if(i<0)return;
+      var next={ArrowLeft:(i+buttons.length-1)%buttons.length,ArrowRight:(i+1)%buttons.length,Home:0,End:buttons.length-1}[e.key];
+      if(next===undefined)return;
+      e.preventDefault();
+      buttons[next].click();
+    });
+    nav.addEventListener("click",function(e){
+      var b=e.target.closest("button");
+      if(!b)return;
+      if(id==="regions"){state.origin=b.dataset.origin;renderStoreSelect();}
+      else state.cat=b.dataset.cat;
+      render();
+      nav.querySelector('[aria-selected="true"]').focus();
+    });
+  });
   $("q").addEventListener("input",function(e){state.q=e.target.value.trim();render();});
   $("store").addEventListener("change",function(e){state.store=e.target.value;render();});
   $("sort").addEventListener("change",function(e){state.sort=e.target.value;render();});
-  document.querySelector(".seg.origin").addEventListener("click",function(e){var b=e.target.closest("[data-origin]");if(!b)return;state.origin=b.dataset.origin;renderStoreSelect();render();});
   document.querySelector(".seg.view").addEventListener("click",function(e){var b=e.target.closest("[data-view]");if(!b)return;state.view=b.dataset.view;try{localStorage.setItem("cz-view",state.view);}catch(err){}render();});
 
   function renderFooter(d){
@@ -509,6 +584,11 @@ footer p{margin:0}
   }
 
   fetch("./data/deals.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(d){
+    d.categories=Object.entries(CAT_CODE).map(([id,label])=>({id,label}));
+    d.deals.forEach(function(x){
+      x.category=LEGACY[x.category]||x.category;
+      x.category_label=CAT_CODE[x.category]||x.category_label;
+    });
     state.data=d;renderMast(d);renderNotice(d);renderStoreSelect();render();renderFooter(d);
   }).catch(function(err){
     $("liveTxt").textContent="No se pudo cargar data/deals.json ("+err.message+")";

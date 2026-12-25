@@ -1,0 +1,108 @@
+"""Pruebas locales del catálogo. No acceden a tiendas ni envían mensajes."""
+import unittest
+
+import notify_telegram as telegram
+from scraper import run, scraper as gt, scraper_us as us
+from scraper.images import card_photo, photo
+
+TS = "2026-12-25T21:38:00+00:00"
+URL = "https://example.org/product/1"
+
+
+class CatalogTest(unittest.TestCase):
+    def test_games_never_use_legacy_category(self):
+        for title in [
+            "CONTROL Ultimate Edition - PlayStation 5", "MAFIA THE OLD COUNTRY PS5",
+            "Star Ocean (NSW) - Plataforma para visualización Nintendo Switch",
+            "Elden Ring (PS5)", "Just Dance 2024 (Code in Box)", "Halo - Xbox Series X",
+            "Hoa - Nintendo Switch", "Nioh SteelBook", "Witcher 3 Base Game",
+            "Zelda (European Version)", "Fallout Game of the Year", "Sifu Edición Deluxe",
+            "Death Stranding Directors Cut - Playstation 5", "MLB - Plataforma PlayStation 5",
+        ]:
+            with self.subTest(title=title):
+                self.assertIsNone(run.out_category("consolas", title))
+                self.assertIsNone(us.clasificar(title, 50)[0])
+
+    def test_gaming_hardware_and_compatibility(self):
+        for title in [
+            "Steam Deck OLED", "Legion Go 1TB SSD", "ASUS ROG Ally", "MSI Claw",
+            "PS5 Slim Digital Edition", "Nintendo Switch 2 + Mario Kart Bundle",
+            "Xbox Series X - Forza Bundle", "Control inalámbrico", "DualSense (PS5)",
+            "8BitDo Ultimate", "PDP Controller for Switch", "Nacon Gamepad",
+            "Hori HORIPAD - Nintendo Switch", "PowerA Mando Xbox",
+        ]:
+            self.assertEqual(run.out_category("", title), "consolas", title)
+        for title, cat in [
+            ("Silicon Power NVMe SSD Compatible with Steam Deck", "ram"),
+            ("Lexar Internal SSD Compatible with PC Laptops", "ram"),
+            ("Keyboard compatible with Steam Deck", "perifericos"),
+            ("GPD Pocket Mini Laptop Modular Handheld PC", "laptops_mac"),
+            ("Audio Mixer PS5", "audio"), ("Capture Card for PS5", "perifericos"),
+            ("Pocket eBook Reader", "otros"),
+        ]:
+            self.assertEqual(run.out_category("consolas", title), cat, title)
+
+    def test_categories(self):
+        examples = {
+            "laptops_mac": ["Laptop 16GB DDR5 SSD RTX 4070", "Mac Mini"],
+            "componentes": ["mini PC con SSD", "Motherboard DDR5", "Gabinete ATX", "CPU Ryzen 5"],
+            "ram": ["Memoria USB", "SSD NVMe", "microSD para Nintendo Switch", "Disco duro externo", "RAM para laptop"],
+            "monitores": ["Monitor 27 pulgadas"],
+            "consolas": ["Steam Deck 512GB SSD", "Nintendo Switch OLED", "Mando Xbox"],
+            "perifericos": ["Teclado en español", "Mousepad", "Webcam"],
+            "audio": ["Audífonos económicos", "Soundbar", "Galaxy Buds", "Bocina portátil"],
+            "wearables": ["Apple Watch", "Galaxy Watch"],
+            "celulares_tablets": ["Samsung Galaxy S25 8GB RAM", "iPhone 16", "iPad", "Tablet Android"],
+            "redes": ["Switch de red 8 puertos", "Router mesh", "Access point"],
+            "otros": ["Cámara de seguridad wifi", "Proyector", "Smart TV"],
+        }
+        for cat, titles in examples.items():
+            for title in titles:
+                with self.subTest(title=title):
+                    self.assertEqual(gt.item("GT", title, URL, 100)["category"], cat)
+                    self.assertEqual(us.clasificar(title, 100)[0], cat)
+                    self.assertEqual(run.out_category("", title), cat)
+        self.assertEqual(run.out_category("audifonos", "Modelo X"), "audio")
+        for title in ["iPhone usado", "Refurbished laptop", "Galaxy S25 con plan", "Xbox gift card", "Repuesto tablet"]:
+            self.assertIsNone(gt.item("GT", title, URL, 100, cat="consolas"))
+            self.assertIsNone(us.clasificar(title, 100)[0])
+
+    def test_images(self):
+        for value in ["data:image/png;base64,AB", "loading.gif", "1x1.png", "placeholder.jpg", "javascript:test"]:
+            self.assertIsNone(photo(URL, value))
+        self.assertEqual(photo(URL, [{"src": "//cdn.example.org/i.jpg"}]), "https://cdn.example.org/i.jpg")
+        self.assertEqual(card_photo(URL, '<img src="data:," data-lazy-src="../i.jpg">'), "https://example.org/i.jpg")
+        self.assertEqual(card_photo(URL, '<img srcset="/i.jpg 1x, /large.jpg 2x">'), "https://example.org/i.jpg")
+        for markup in ['<enclosure url="/i.jpg"/>', '<media:content url="/i.jpg"/>',
+                       '<media:thumbnail url="/i.jpg"/>', '<description>&lt;img src="/i.jpg"&gt;</description>',
+                       '<content:encoded><![CDATA[<img src="/i.jpg">]]></content:encoded>']:
+            self.assertEqual(us.rss_image(f"<link>{URL}</link>" + markup), "https://example.org/i.jpg")
+
+    def test_backfill(self):
+        hist = {"products": {}}
+        args = (hist, URL, "US: Example", "iPhone 16", "celular", 800, 1000, True, "USD", TS)
+        run.record(*args)
+        original = hist["products"][URL].copy()
+        run.record(*args, image="/photo.jpg")
+        run.record(*args, image="placeholder.jpg")
+        self.assertEqual(hist["products"][URL], original)
+        deal = run.build_deals(hist, [], {}, TS)["deals"][0]
+        self.assertEqual(deal["image"], "https://example.org/photo.jpg")
+        self.assertEqual(deal["category"], "celulares_tablets")
+
+    def test_messages(self):
+        deals = [dict(id=str(i), title="Headphones & <A>" * 10, store="Test", price=100,
+                      currency="GTQ" if i % 2 else "USD", region="GT" if i % 2 else "US",
+                      url=URL, category="audifonos", discount_pct=20) for i in range(20)]
+        data = dict(deals=deals, generated_at=TS, stores=[dict(name="Test", status="parcial")])
+        now = telegram.parse_dt(TS)
+        seen = {d["id"]: dict(price=100, sent=TS) for d in deals}
+        self.assertEqual(telegram.build_alerts(data, seen, now, ""), ([], []))
+        for messages in [telegram.build_alerts(data, {}, now, "")[0], telegram.build_digest(data, "")]:
+            body = "".join(messages)
+            self.assertLess(body.index("Guatemala — Audio"), body.index("Estados Unidos — Audio"))
+            self.assertIn("Test (parcial)", body)
+            for msg in messages:
+                self.assertLessEqual(len(msg), 4096)
+                self.assertTrue(msg.endswith("Actualizado: 25 dic 2026, 3:38 PM GT"))
+                self.assertIn("— Audio", msg)
