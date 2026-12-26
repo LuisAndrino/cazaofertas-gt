@@ -8,9 +8,15 @@ Ofertas de tecnología (Guatemala + EE.UU.) con historial real de precios, catá
 - En Estados Unidos se consultan Slickdeals, DealNews, TechBargains, CamelCamelCamel, Ben’s Bargains, 9to5Toys, TechRadar, Tom’s Hardware, Android Authority, Tom’s Guide y 9to5Google. En los artículos con precio explícito, el enlace lleva a la publicación y se indica la fuente cuando el titular no identifica al vendedor.
 - Guarda el historial en `data/precios_history.json` (sembrado con el historial real de `scraper-gt/precios.db` hasta el 19-dic-2026 y `scraper-us/precios_us.db`). Solo se guardan cambios de precio.
 - Una oferta requiere al menos 10% de descuento frente a la mediana de dos o más precios anteriores. Con menos historial se usa el precio anterior publicado por la tienda. En Guatemala se descartan descuentos publicados de 65% o más. Para el historial y las referencias de EE.UU. se mantienen los controles de caídas atípicas.
-- El catálogo en `docs/index.html` lee `docs/data/deals.json`. Guatemala usa quetzales y Estados Unidos usa dólares. La vista Todas mantiene las dos regiones separadas en cuadrícula y tabla.
+- El catálogo en `docs/index.html` lee `docs/data/deals.json`. Guatemala usa quetzales y Estados Unidos usa dólares. La vista Todas ordena ambas regiones juntas en cuadrícula y tabla. Los precios se muestran en su moneda original y se comparan en quetzales.
 - Al migrar el historial, el scraper recupera las fotos ya publicadas por URL exacta. Cada vez que vuelve a aparecer un producto con foto, se guarda la URL HTTPS en `images` dentro del historial. La lista de precios de cada producto conserva su formato. Si la foto falta o falla, se muestra una placa con texto.
 - `notify_telegram.py` agrupa por región y categoría. Guarda silencio si no hay ofertas nuevas. El resumen `--digest` incluye hasta cinco ofertas por categoría en cada región. El catálogo y cada mensaje muestran la hora de actualización en Guatemala.
+
+## Cómo comparar ofertas
+- El índice distingue **Mínimo histórico** (al menos dos registros), **Bajada verificada** frente al historial propio y **Precio anterior publicado**. El gráfico muestra los últimos 24 cambios como máximo. Mínimo, promedio y máximo usan todos los registros disponibles, sin ponderar por días.
+- El índice suma 0.8 puntos por punto de descuento (hasta 40), 30 por referencia histórica o 12 en los demás casos, 18 por mínimo y un punto por registro desde dos hasta seis. Para referencias publicadas resta 12 desde 40% y otros 8 desde 55%. Desde 60% resta 6 si no es mínimo. Se redondea y limita a 0–100. El índice solo ordena ofertas ya seleccionadas.
+- **Puesto en GT** permite ajustar cambio, envío en dólares, DAI e IVA. El DAI se calcula sobre precio y envío. El IVA opcional del 12% incluye también el DAI en su base. Podés usar el total estimado en filtros y orden por precio. El ahorro siempre se convierte al cambio configurado.
+- Usá filtros rápidos, rangos de precio y descuento, guardá favoritos o compará hasta tres ofertas. Podés compartir una oferta o la búsqueda. Los favoritos y ajustes se guardan en el navegador de cada persona. **Estado de fuentes** muestra la última actualización y los problemas por tienda.
 
 ## Reglas aplicadas
 - El catálogo permite filtrar productos nuevos, reacondicionados y usados. Se excluyen planes, tarjetas de regalo, repuestos, Facebook Marketplace y Micro Center.
@@ -45,7 +51,7 @@ python3 -m http.server -d docs 8080
 
 ## Verificación
 
-Las pruebas locales se ejecutan con `python3 -m unittest discover -s tests`. El [informe de fuentes](AUDITORIA.md) detalla las peticiones reales y la cobertura de imágenes.
+Las pruebas locales se ejecutan con `python3 -m unittest discover -s tests` y `node tests/test_landed.mjs`. El [informe de fuentes](AUDITORIA.md) detalla las peticiones reales y la cobertura de imágenes.
 
 ## Límites conocidos
 - Newegg bloquea las peticiones directas (HTTP 403) desde servidores; sus ofertas solo entran si aparecen en los RSS de agregadores.

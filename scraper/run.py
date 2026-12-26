@@ -27,6 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from gt_cats import CATEGORIES, categorize, detect_condition
+from deal_quality import LABELS as QUALITY_LABELS, indicators
 from images import photo, card_photo
 
 if __package__:
@@ -421,6 +422,7 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     first_dt = parse_dt(first)
     new_today = bool(prior) and prior[-1] > price and last_dt is not None and (now - last_dt) < timedelta(hours=NEW_HOURS) and \
         len(hist) >= 2 and hist[-1][0] == (last_dt.astimezone(GT_TZ).date().isoformat() if last_dt else "")
+    discount = round(drop, 1) if ref else 0.0
     store_clean = store.removeprefix("US: ")
     return {
         "id": url,
@@ -435,7 +437,8 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
         "ref_price": round(float(ref), 2) if ref else None,
         "ref_basis": basis,
         "prev_price": round(float(prev), 2) if prev else None,
-        "discount_pct": round(drop, 1) if ref else 0.0,
+        "discount_pct": discount,
+        **indicators(prices, price, basis, discount),
         "savings": round(float(ref - price), 2) if ref else 0.0,
         "url": url,
         "targets": targets,
@@ -471,6 +474,7 @@ def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) ->
     return {
         "generated_at": generated,
         "generated_at_gt": (parse_dt(generated) or now_gt()).astimezone(GT_TZ).strftime("%d/%m/%Y %H:%M") + " GT",
+        "quality_counts": {k: sum(d["quality"] == k for d in deals) for k in QUALITY_LABELS},
         "total_deals": len(deals),
         "biggest_discount": {"pct": biggest["discount_pct"], "title": biggest["title"], "store": biggest["store"]} if biggest else None,
         "stores": statuses,
@@ -479,6 +483,8 @@ def build_deals(hist: dict, statuses: list[dict], meta: dict, generated: str) ->
         "stores_failed": failed,
         "categories": [{"id": c, "label": l} for c, l in CATEGORIES],
         "rules": {
+            "score": "Índice de 0 a 100 según descuento, referencia, mínimo y cantidad de registros, con ajustes por descuentos extremos.",
+            "quality": "Mínimo histórico con al menos dos registros, bajada verificada frente al historial propio o precio anterior publicado por la tienda.",
             "deal": "Precio actual al menos 10% bajo la mediana del historial propio del producto (mín. 2 precios anteriores). Con menos de 2 precios anteriores se usa el precio anterior publicado en ambas regiones (en Guatemala, descuento menor al 65%).",
             "excluded_stores": ["Facebook Marketplace", "Micro Center"],
             "excluded": ["planes", "tarjetas de regalo", "repuestos"],

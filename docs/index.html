@@ -269,6 +269,65 @@ footer p{margin:0}
   #edition{font-size:11px}
   td.num{font-size:11px}
 }
+button,.go{min-height:36px}
+.seg{height:38px}
+.tools,.actions,.fields,#tray,.chips,.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tools,.fields,.chips{padding:8px 0}
+.chips{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+.chips button{white-space:nowrap}
+.btn,summary{font:500 12px var(--sans);cursor:pointer}
+.btn,.fields input{background:var(--surface);border:1px solid var(--rule-strong);border-radius:3px;padding:7px 10px}
+.btn:hover,.btn:focus-visible{border-color:var(--ink)}
+.btn[aria-pressed=true],.primary{color:var(--btn-fg);background:var(--btn-bg)}
+.fields label{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;min-height:36px}
+.fields input[type=number]{width:98px;min-height:36px}
+.fields{gap:10px 18px}
+details p,.estimate,#legend{font-size:12px;color:var(--ink-2)}
+summary{padding:11px 0}
+.card{content-visibility:auto;contain-intrinsic-size:auto 530px}
+.extra{grid-column:1/-1;padding:10px 12px;border-top:1px solid var(--rule);font:11px/1.6 var(--mono);overflow-wrap:anywhere}
+td .extra{padding:6px 0;border:none}
+.badges{justify-content:space-between}
+.badges span{padding:2px 5px;background:var(--surface-2);color:var(--ink-2)}
+.badges .minimo_historico{color:var(--surface);background:var(--ok)}
+.badges .bajada_verificada{color:var(--ok);box-shadow:inset 0 0 0 1px}
+.badges b{cursor:help}
+.spark{display:block;width:100%;height:28px;color:var(--ok);margin-top:6px}
+.actions,.estimate{margin-top:7px}
+.actions .btn{padding:5px 8px;font-size:11.5px}
+.actions button:first-child{font-size:18px;min-width:36px;color:var(--signal)}
+#tray,#toast{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:var(--surface);border:1px solid var(--ink);padding:10px;z-index:30;max-width:96%;width:max-content;box-shadow:0 4px 22px #0002}
+#toast{bottom:90px}
+body:has(#tray:not([hidden])){padding-bottom:90px}
+dialog{color:var(--ink);background:var(--bg);border:1px solid var(--rule-strong);width:min(950px,96vw);padding:14px;overflow:auto}
+dialog::backdrop{background:#0007}
+#columns{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);overflow:auto}
+#columns article{padding:12px;overflow-wrap:anywhere;border:1px solid var(--rule);background:var(--surface)}
+#columns p{border-top:1px solid var(--rule);padding-top:7px}
+#columns small{display:block;color:var(--ink-2)}
+#more{display:block;margin:20px auto}
+.highlight{outline:2px solid var(--signal);outline-offset:-2px}
+.mobile{display:none}
+@media(max-width:760px){
+ .toolbar,.toolbar>.wrap{display:contents}
+ .toolbar nav{margin:0;padding-inline:var(--pad)}
+ .controls{position:sticky;top:0;z-index:20;background:var(--bg);padding:6px var(--pad);border-bottom:1px solid var(--rule)}
+ .controls .seg.view{grid-column:2;grid-row:1;justify-self:end}
+ .search{grid-row:1;grid-column:1/3;margin-right:149px;min-width:0}
+ .search input{min-width:0}
+ .controls .sel.store{grid-column:1}
+ .controls .sel.sort{grid-column:2}
+ .mobile{display:block;font-size:11px;color:var(--ink-2)}
+ td.t{min-width:0}
+ td.num{white-space:normal;overflow-wrap:anywhere}
+ .card{contain-intrinsic-size:auto 355px}
+ .plate .condition{bottom:auto;top:25px}
+}
+@media(max-width:600px){
+ #columns{grid-auto-flow:row;grid-template-columns:minmax(0,1fr);overflow:visible}
+ .search{margin-right:0}
+ .controls .seg.view{grid-row:3;grid-column:1/3;justify-self:start}
+}
 </style>
 </head>
 <body>
@@ -330,7 +389,9 @@ footer p{margin:0}
       </div>
       <div class="sel sort">
         <select id="sort" aria-label="Ordenar">
-          <option value="disc">Mayor descuento</option>
+          <option value="score">Mejor oferta real</option>
+          <option value="disc">Mayor % descuento</option>
+          <option value="saving">Mayor ahorro en Q</option>
           <option value="price">Menor precio</option>
           <option value="recent">Más recientes</option>
         </select>
@@ -349,24 +410,62 @@ footer p{margin:0}
 </div>
 
 <main class="wrap">
+  <nav id="presets" class="chips" aria-label="Filtros rápidos"></nav>
+  <div class="tools">
+    <button class="btn" id="filters" aria-controls="ranges" aria-expanded="false">Filtros</button>
+    <button class="btn" id="settings" aria-controls="cost" aria-expanded="false">Puesto en GT</button>
+    <button class="btn" id="copy">Copiar enlace</button>
+    <button class="btn" hidden id="reset">Limpiar filtros</button>
+  </div>
+  <div id="ranges" class="fields" hidden>
+    <label>Desde Q <input id="min" type="number" min="0" step="any"></label>
+    <label>Hasta Q <input id="max" type="number" min="0" step="any"></label>
+    <label>Descuento mínimo % <input id="mindisc" type="number" min="0" max="100" step="any"></label>
+  </div>
+  <section id="cost" hidden>
+    <div class="fields">
+      <label>Cambio Q por US$ <input id="rate" type="number" step="any" min="0.0001"></label>
+      <label>Envío courier US$ <input id="shippingUsd" type="number" min="0" step="any"></label>
+      <label>DAI % según producto <input id="daiPct" type="number" min="0" step="any"></label>
+      <label><input id="iva" type="checkbox"> IVA 12% sobre precio, envío y DAI</label>
+      <label><input id="land" type="checkbox"> Usar costo puesto en GT para filtrar y ordenar precios</label>
+    </div>
+    <small>Estimación: el tipo de cambio y el envío los ajustás vos; no es una cotización en vivo ni una tarifa de courier. El envío no se incluye hasta que ingresés un monto.</small>
+  </section>
+  <details><summary>¿Cómo se calcula el índice?</summary>
+    <p>Sumamos 0.8 puntos por cada punto porcentual de descuento (máximo 40), 30 por referencia histórica o 12 en los demás casos, 18 por igualar o bajar del mínimo con dos o más registros y un punto por registro desde dos hasta seis.</p>
+    <p>Con precio anterior publicado restamos 12 desde 40% y otros 8 desde 55%. Desde 60% restamos 6 si no es mínimo histórico. Redondeamos a un entero entre 0 y 100. El gráfico muestra hasta 24 cambios y el promedio usa todos los registros disponibles.</p>
+  </details>
+  <div id="missing" hidden>La oferta compartida ya no está disponible.</div>
   <div class="resultbar">
     <span class="count" id="count"></span>
     <span class="legend" id="legend"></span>
   </div>
   <div id="results" role="tabpanel" aria-label="Ofertas" tabindex="0"></div>
+  <button class="btn" id="more" hidden>Ver más ofertas</button>
   <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas verificadas con estos filtros.</div>
 </main>
 
+<aside id="tray" hidden><b></b><button class="btn primary" id="compare">Comparar</button><button class="btn" id="clear">Vaciar</button></aside>
+<dialog id="dialog" aria-label="Comparación de ofertas">
+  <div class="tools"><button class="btn" id="close">Cerrar</button><button class="btn" id="clearAll">Vaciar comparación</button></div>
+  <div id="columns"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="./landed.js"></script>
 <footer class="wrap" id="foot"></footer>
 
 <script>
 (function(){
   "use strict";
-  var state={cat:"",store:"",origin:"",condition:"",q:"",sort:"disc",view:"grid",data:null};
+  var state={cat:"",store:"",origin:"",condition:"",q:"",sort:"score",view:"grid",data:null};
   try{var v=localStorage.getItem("cz-view");if(v==="table"||v==="grid")state.view=v;}catch(e){}
   var $=function(id){return document.getElementById(id);};
 
   /* theme */
+  document.querySelectorAll("button:not([aria-label])").forEach(b=>{
+    b.setAttribute("aria-label",b.textContent.trim());
+  });
   function applyTheme(t){
     document.documentElement.setAttribute("data-theme",t);
     document.querySelectorAll("[data-theme-btn]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.themeBtn===t));});
@@ -383,7 +482,7 @@ footer p{margin:0}
     var n=Number(v),dec=(Math.round(n*100)%100===0)?0:2;
     return (cur==="USD"?"US$ ":"Q ")+num(n,dec);
   }
-  function pct(v){return v==null?"—":"−"+Math.round(Number(v))+"%";}
+  function pct(v){return v==null?"—":esc("−"+Math.round(Number(v))+"%");}
   function gtTime(iso){
     var date=new Date(iso);
     if(isNaN(date))return "fecha no disponible";
@@ -432,30 +531,35 @@ footer p{margin:0}
     $("stats").innerHTML=
       '<div class="stat"><div class="lbl">Ofertas verificadas</div><div class="v">'+esc(d.total_deals!=null?d.total_deals:deals.length)+'</div><div class="s">≥ 10% bajo su referencia real</div></div>'+
       '<div class="stat"><div class="lbl">Mayor descuento</div><div class="v signal">'+(b?pct(b.pct):"—")+'</div><div class="s">'+(b?esc(b.title)+(b.store?" · "+esc(b.store):""):"")+'</div></div>'+
-      '<div class="stat"><div class="lbl">Fuentes OK</div><div class="v">'+okN+'<span style="color:var(--ink-3)"> / '+total+'</span></div><div class="s">'+(okN<total?(total-okN)+' con fallas o datos parciales':"todas respondieron")+'</div></div>'+
-      '<div class="stat"><div class="lbl">Nuevas hoy · Bajaron</div><div class="v">'+nuevos+'<span style="color:var(--ink-3)"> · </span>'+bajaron+'</div><div class="s">nuevas en el índice · bajo su precio previo</div></div>';
+      '<div class="stat"><div class="lbl">Fuentes OK</div><div class="v">'+esc(okN)+'<span style="color:var(--ink-3)"> / '+esc(total)+'</span></div><div class="s">'+(okN<total?esc(total-okN)+' con fallas o datos parciales':"todas respondieron")+'</div></div>'+
+      '<div class="stat"><div class="lbl">Nuevas hoy · Bajaron</div><div class="v">'+esc(nuevos)+'<span style="color:var(--ink-3)"> · </span>'+esc(bajaron)+'</div><div class="s">nuevas en el índice · bajo su precio previo</div></div>';
   }
 
   function renderNotice(d){
     var st=d.stores||[];
     var bad=st.filter(function(s){return s.status!=="ok";});
     var failedNames=(d.stores_failed&&d.stores_failed.length)?d.stores_failed:bad.map(function(s){return s.name;});
-    if(!bad.length&&!failedNames.length){$("notice").hidden=true;return;}
-    var n=Math.max(bad.length,failedNames.length);
-    var rows=st.map(function(s){
-      var ok=s.status==="ok";
-      var m=ok?(s.products!=null?num(s.products,0)+" prod.":"ok"):esc(s.status)+(s.last_ok?" · último OK "+esc(gtTime(s.last_ok)):"");
-      return '<div class="src'+(ok?"":" bad")+'" title="'+esc(s.detail||"")+'"><span class="st"></span><span>'+esc(s.name)+(s.region==="US"?' <span class="m">US</span>':"")+'</span><span class="m">'+m+'</span>'+
-        (!ok&&s.detail?'<span class="d">'+esc(s.detail)+'</span>':"")+'</div>';
-    }).join("");
-    $("noticeDetails").innerHTML='<summary><span class="dot warn"></span><span>'+n+' fuente'+(n>1?"s":"")+' con fallas o datos parciales: '+esc(failedNames.join(", "))+'</span><span class="more"><span class="c">Ver</span> estado de fuentes</span></summary>'+
-      '<div class="src-list">'+rows+'</div><div class="note">Algunas fuentes no se actualizaron por completo. El catálogo puede incluir precios de los últimos tres días.</div>';
+    const rows=st.map(s=>`
+      <div class="src ${s.status==="ok"?"":"bad"}" title="${esc(s.detail)}">
+        <span class="st"></span><strong>${esc(s.name)} · ${esc(s.region||"GT")}</strong>
+        <span class="m">${esc(s.status)}</span>
+        <span class="d">${esc(s.products??"—")} productos · Último OK ${esc(s.last_ok?gtTime(s.last_ok):"—")}</span>
+        ${s.status!=="ok"&&s.detail?'<span class="d">'+esc(s.detail)+'</span>':""}
+      </div>`).join("");
+    $("noticeDetails").innerHTML=`<summary><strong>Estado de fuentes</strong> ${esc(d.stores_ok)} / ${esc(st.length)} OK
+      ${failedNames.length?" · Fallas o datos parciales en "+esc(failedNames.join(", ")):""}<span class="more">Detalles ▾</span></summary>
+      Última ejecución · ${esc(gtTime(d.generated_at))}<div class="src-list">${rows}</div>
+      ${failedNames.length?'<div class="note">Algunas fuentes no se actualizaron por completo. El catálogo puede incluir precios de los últimos tres días.</div>':""}`;
     $("notice").hidden=false;
   }
 
   function baseList(allRegions,allConditions){
     var d=state.data;var q=state.q.toLowerCase();
     return ((d&&d.deals)||[]).filter(function(x){
+      if(state.deal && state.deal!==x.id)return false;
+      if(state.saved&&!saved.has(x.id))return false;
+      if(state.min!==""&&x.gtq<+state.min || state.max!==""&&x.gtq>+state.max || x.discount_pct<+state.mindisc)return false;
+      if(state.preset&&!presets.get(state.preset)[1](x))return false;
       if(!allConditions&&state.condition&&(x.condition||"nuevo")!==state.condition)return false;
       if(!allRegions&&state.origin&&x.region!==state.origin)return false;
       if(state.store&&x.store!==state.store)return false;
@@ -483,7 +587,7 @@ footer p{margin:0}
     $("tabs").innerHTML=cats.map(function(c){
       var n=base.filter(function(x){return !c.id||x.category===c.id;}).length;
       var label=c.label||c.id;
-      return '<button type="button" class="tab" role="tab" aria-controls="results" tabindex="'+(state.cat===c.id?0:-1)+'" data-cat="'+esc(c.id)+'" aria-selected="'+(state.cat===c.id)+'">'+esc(label)+'<span class="n">'+n+'</span></button>';
+      return '<button type="button" class="tab" role="tab" aria-controls="results" tabindex="'+(state.cat===c.id?0:-1)+'" data-cat="'+esc(c.id)+'" aria-selected="'+(state.cat===c.id)+'">'+esc(label)+'<span class="n">'+esc(n)+'</span></button>';
     }).join("");
   }
   function renderStoreSelect(){
@@ -518,62 +622,289 @@ footer p{margin:0}
     var flags=(x.new_today?'<span class="flag new">Hoy</span>':"")+(dropped(x)?'<span class="flag drop">Bajó</span>':"");
     var plate='<div class="plate">'+conditionBadge(x)+
       (/^https:\/\//i.test(img)?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">':"")+
-      '<span class="idx-no">'+pad(i+1,3)+'</span><span class="flags">'+flags+'</span>'+
+      '<span class="idx-no">'+esc(pad(i+1,3))+'</span><span class="flags">'+flags+'</span>'+
       '<i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i><i class="rule-b"></i>'+
       '<div class="spec"><span class="mk">'+esc(maker(x.title))+'</span><span class="code">'+esc(CAT_CODE[x.category]||x.category_label||"")+'</span></div></div>';
     var sub=[];
-    if(x.ref_price)sub.push('<span>'+esc(basisTxt(x))+(x.history_points>1?" · "+x.history_points+" registros":"")+'</span>');
+    if(x.ref_price)sub.push('<span>'+esc(basisTxt(x))+'</span>');
     (x.targets||[]).forEach(function(t){sub.push('<span class="tgt">Objetivo: '+esc(t)+'</span>');});
     var url=esc(safeUrl(x.url));
     return '<article class="card" data-id="'+esc(x.id)+'">'+plate+
       '<div class="body"><div class="meta"><span class="store">'+esc(x.store)+(x.region==="US"?" · US":"")+'</span><span class="cat">'+esc(x.category_label||"")+'</span></div>'+
       '<h2 class="title"><a href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a></h2>'+
       '<div class="sub">'+sub.join("")+'</div></div>'+
-      '<div class="rail"><div><span class="price">'+money(x.price,x.currency)+'</span>'+(x.ref_price?'<span class="ref" title="Precio de referencia">'+money(x.ref_price,x.currency)+'</span>':"")+'</div>'+
+      '<div class="rail"><div><span class="price">'+esc(money(x.price,x.currency))+'</span>'+(x.ref_price?'<span class="ref" title="Precio de referencia">'+esc(money(x.ref_price,x.currency))+'</span>':"")+'</div>'+
       '<span class="pct">'+pct(x.discount_pct)+'</span>'+
-      '<span class="save">'+(x.savings?'Ahorrás '+money(x.savings,x.currency):"&nbsp;")+'</span>'+
+      '<span class="save">'+(x.savings?'Ahorrás '+esc(money(x.savings,x.currency)):"&nbsp;")+'</span>'+
       '<a class="go" href="'+url+'" target="_blank" rel="noopener noreferrer">Ver oferta <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg></a></div>'+
-      '</article>';
+      extras(x)+'</article>';
   }
 
-  function table(list){
-    var rows=list.map(function(x,i){
+  function rowsHtml(list,start){
+    return list.map(function(x,i){
+      i+=start;
       var url=esc(safeUrl(x.url));
-      return '<tr><td class="idx">'+pad(i+1,3)+'</td>'+
-        '<td class="t"><a href="'+url+'" target="_blank" rel="noopener noreferrer" title="'+esc(x.title)+'">'+esc(x.title)+'</a></td>'+
+      return '<tr data-id="'+esc(x.id)+'"><td class="idx">'+esc(pad(i+1,3))+'</td>'+
+        '<td class="t"><a href="'+url+'" target="_blank" rel="noopener noreferrer" title="'+esc(x.title)+'">'+esc(x.title)+'</a><div class="mobile">'+esc(x.store)+' · '+esc(x.region)+' '+conditionBadge(x)+'</div>'+extras(x)+'</td>' +
         '<td class="s">'+esc(x.store)+(x.region==="US"?' <span class="mono" style="color:var(--ink-3);font-size:10.5px">US</span>':"")+'</td>'+
         '<td class="c">'+esc(x.category_label||"")+'</td>'+
-        '<td class="num price">'+money(x.price,x.currency)+'</td>'+
-        '<td class="num ref" title="'+esc(basisTxt(x))+'">'+(x.ref_price?money(x.ref_price,x.currency):"—")+'</td>'+
+        '<td class="num price">'+esc(money(x.price,x.currency))+'</td>'+
+        '<td class="num ref" title="'+esc(basisTxt(x))+'">'+(x.ref_price?esc(money(x.ref_price,x.currency)):"—")+'</td>'+
         '<td class="num pct">'+pct(x.discount_pct)+'</td>'+
         '<td class="st">'+statusHtml(x)+'</td>'+
         '<td class="num fs" style="color:var(--ink-3);font-size:11.5px">'+esc(shortDate(x.first_seen))+'</td>'+
         '<td class="go-c"><a class="lnk" href="'+url+'" target="_blank" rel="noopener noreferrer" aria-label="Ver oferta">↗</a></td></tr>';
     }).join("");
+  }
+  function table(list){
+    const rows=rowsHtml(list,0);
     return '<table><thead><tr><th>N.º</th><th>Producto</th><th>Tienda</th><th>Categoría</th><th class="num">Precio</th><th class="num">Referencia</th><th class="num">Desc.</th><th>Estado</th><th class="num">Desde</th><th></th></tr></thead><tbody>'+rows+'</tbody></table>';
   }
 
-  function render(){
+  const defaults={rate:7.75,shippingUsd:0,daiPct:0,iva:true,land:false};
+  function read(key){
+    try{return JSON.parse(localStorage.getItem(key));}catch{return null;}
+  }
+  function persist(key,value){
+    try{localStorage.setItem(key,JSON.stringify(value));}catch{message("No se pudo guardar en este dispositivo");}
+  }
+  const settings={...defaults};
+  const previous=read("cz-cost");
+  for(const [key,value] of Object.entries(defaults)){
+    const el=$(key), prop=typeof value==="boolean"?"checked":"value";
+    if(typeof previous?.[key]===typeof value)settings[key]=previous[key];
+    el[prop]=settings[key];
+    if(!el.validity.valid)el[prop]=settings[key]=value;
+    el.oninput=()=>{
+      if(!el.validity.valid || el[prop]==="")return;
+      settings[key]=prop==="checked"?el.checked:el.valueAsNumber;
+      persist("cz-cost",settings);
+      if(!state.data)return;
+      updatePrices();
+      render(shown);
+    };
+    el.onblur=()=>{el[prop]=settings[key];};
+  }
+  function updatePrices(){
+    for(const x of state.data.deals){
+      const usd=x.currency==="USD";
+      x.cost=usd?CZLanded.estimate({...settings,usd:x.price}):null;
+      x.gtq=usd?(settings.land?x.cost.totalGtq:Math.round(x.price*settings.rate*100)/100):x.price;
+      x.savingQ=x.savings*(usd?settings.rate:1);
+    }
+  }
+  const sorts={
+    score:(a,b)=>b.score-a.score||b.discount_pct-a.discount_pct,
+    disc:(a,b)=>b.discount_pct-a.discount_pct,
+    saving:(a,b)=>b.savingQ-a.savingQ,
+    price:(a,b)=>a.gtq-b.gtq,
+    recent:(a,b)=>Date.parse(b.first_seen)-Date.parse(a.first_seen)||b.new_today-a.new_today||Date.parse(b.last_seen)-Date.parse(a.last_seen)
+  };
+  const presets=new Map([
+    ["low",["Mínimos históricos",x=>x.at_low]],
+    ["disc",["Chollos ≥30%",x=>x.discount_pct>=30]],
+    ["500",["Bajo Q500",x=>x.gtq<500]],
+    ["1500",["Bajo Q1,500",x=>x.gtq<1500]],
+    ["used",["Refurbished / Usado",x=>["refurbished","usado"].includes(x.condition)]],
+    ["GT",["Solo GT",x=>x.region==="GT"]],
+    ["US",["Importación US",x=>x.region==="US"]]
+  ]);
+  const stored=read("cz-saved");
+  const saved=new Set(Array.isArray(stored)?stored:[]);
+  const selected=new Set(),expanded=new Set(),catalog=new Map();
+  const keys={q:"q",region:"origin",cond:"condition",cat:"cat",store:"store",sort:"sort",preset:"preset",min:"min",max:"max",mindisc:"mindisc",saved:"saved",deal:"deal"};
+  function restore(params){
+    for(const [key,field] of Object.entries(keys))state[field]=params.get(key)||"";
+    if(!Object.hasOwn(sorts,state.sort))state.sort="score";
+    if(!presets.has(state.preset))state.preset="";
+    if(!["GT","US"].includes(state.origin))state.origin="";
+    if(!["nuevo","usado","refurbished"].includes(state.condition))state.condition="";
+    if(!Object.hasOwn(CAT_CODE,state.cat))state.cat="";
+    state.saved=["1","true"].includes(state.saved)||params.get("preset")==="saved";
+    for(const key of ["min","max","mindisc","q"]){
+      $(key).value=state[key];
+      if(!$(key).validity.valid)$(key).value="";
+      state[key]=$(key).value;
+    }
+    $("sort").value=state.sort;
+    renderStoreSelect();
+  }
+  function chips(){
+    const count=[...saved].filter(id=>catalog.has(id)).length;
+    const offset=$("presets").scrollLeft;
+    $("presets").innerHTML=[...presets,["saved",["Guardados ("+count+")"]]].map(([key,[label]])=>
+      `<button class="btn" aria-label="${esc(label)}" data-key="${esc(key)}" aria-pressed="${key==="saved"?state.saved:state.preset===key}">${esc(label)}</button>`).join("");
+    $("presets").scrollLeft=offset;
+  }
+  function sync(){
+    chips();
+    if(!state.data)return;
+    const params=new URLSearchParams();
+    for(const [param,key] of Object.entries(keys)){
+      if(state[key]&&!(key==="sort"&&state.sort==="score"))params.set(param,key==="saved"?"1":state[key]);
+    }
+    $("reset").hidden=!params.size;
+    history.replaceState(null,"",location.pathname+(params.size?"?"+params:""));
+  }
+  $("presets").onclick=e=>{
+    const key=e.target.dataset.key;
+    if(!key)return;
+    if(key==="saved")state.saved=!state.saved;
+    else state.preset=state.preset===key?"":key;
+    render();
+  };
+  $("reset").onclick=()=>{restore(new URLSearchParams());$("missing").hidden=true;render();};
+  for(const [button,panel] of [["filters","ranges"],["settings","cost"]]){
+    $(button).onclick=()=>{
+      $(panel).hidden=!$(panel).hidden;
+      $(button).setAttribute("aria-expanded",String(!$(panel).hidden));
+    };
+  }
+  let timer,toastTimer;
+  function message(text){
+    clearTimeout(toastTimer);
+    $("toast").textContent=text;
+    $("toast").hidden=false;
+    toastTimer=setTimeout(()=>$("toast").hidden=true,2500);
+  }
+  async function copy(url){
+    try{await navigator.clipboard.writeText(url);}
+    catch{
+      const input=document.createElement("textarea");
+      input.value=url;
+      document.body.append(input);
+      input.select();
+      let ok=false;
+      try{ok=document.execCommand("copy");}catch{}
+      input.remove();
+      if(!ok)return prompt("Copiá este enlace",url);
+    }
+    message("Enlace copiado");
+  }
+  $("copy").onclick=()=>{sync();copy(location.href);};
+  function spark(x){
+    if(!x.spark?.length)return "";
+    const values=x.spark,min=Math.min(...values),range=Math.max(...values)-min;
+    const points=values.map((v,i)=>[3+i*194/(values.length-1),23-18*(v-min)/(range||1)]);
+    const [cx,cy]=points[values.indexOf(min)];
+    const stats=["Mín","Prom","Máx"].map((label,i)=>label+" "+money([x.hist_min,x.hist_avg,x.hist_max][i],x.currency));
+    return `<svg class="spark" viewBox="0 0 200 28" role="img" aria-label="Cambios de precio y mínimo del tramo">
+      <polyline fill="none" stroke="currentColor" stroke-width="1.5" points="${esc(points.join(" "))}"/>
+      <circle cx="${esc(cx)}" cy="${esc(cy)}" r="3" fill="currentColor"/></svg>
+      ${esc(stats.join(" · "))} · ${esc(x.hist_n)} registros`;
+  }
+  function extras(x){
+    const p=x.score_parts;
+    const tip=`Descuento ${p.depth} · Evidencia ${p.evidence} · Mínimo ${p.low} · Historial ${p.hist} · Ajuste por descuento extremo ${p.sanity}`;
+    const c=x.cost,open=expanded.has(x.id),star=saved.has(x.id);
+    return `<div class="extra">
+      <div class="badges"><span class="${esc(x.quality)}">${esc(x.quality_label)}</span>
+      <b tabindex="0" title="${esc(tip)}">Índice ${esc(x.score)}</b></div>${spark(x)}
+      <div class="actions">
+        <button class="btn" data-act="save" aria-label="Guardar oferta" aria-pressed="${star}">${star?"★":"☆"}</button>
+        <button class="btn" data-act="select" aria-label="Comparar oferta" aria-pressed="${selected.has(x.id)}">Comparar</button>
+        <button class="btn" data-act="share" aria-label="Compartir oferta">Compartir</button>
+        ${c?'<button class="btn" data-act="cost" aria-label="Estimar costo puesto en GT" aria-expanded="'+open+'">Puesto en GT</button>':""}
+      </div>
+      ${c&&open?`<div class="estimate"><strong>${esc(money(c.totalGtq))} estimados</strong> · Cambio Q ${esc(settings.rate)}<br>
+      ${settings.shippingUsd?"Envío "+esc(money(settings.shippingUsd,"USD")):"Envío no incluido"} · DAI ${esc(settings.daiPct)}% (${esc(money(c.daiUsd,"USD"))}) · IVA ${settings.iva?"12%":"desactivado"} (${esc(money(c.ivaUsd,"USD"))})
+      <button class="btn" data-act="adjust">Ajustar</button></div>`:""}
+    </div>`;
+  }
+  let results=[],shown=0;
+  function nextBatch(limit=48){
+    const chunk=results.slice(shown,shown+limit);
+    if(state.view==="grid"){
+      if(!shown)$("results").innerHTML='<div class="grid"></div>';
+      $("results").firstChild.insertAdjacentHTML("beforeend",chunk.map((x,i)=>card(x,shown+i)).join(""));
+    }else if(!shown){
+      $("results").innerHTML='<div class="tablewrap">'+table(chunk)+'</div>';
+    }else{
+      $("results").querySelector("tbody").insertAdjacentHTML("beforeend",rowsHtml(chunk,shown));
+    }
+    shown+=chunk.length;
+    $("more").hidden=shown>=results.length;
+    if(state.deal&&chunk.length)$("results").querySelector("[data-id]").classList.add("highlight");
+  }
+  $("more").onclick=()=>nextBatch();
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries){
+      if(entries.some(function(e){return e.isIntersecting;})&&!$("more").hidden&&shown<results.length)nextBatch();
+    },{rootMargin:"800px 0px"}).observe($("more"));
+  }
+  function render(limit=48){
     var d=state.data;if(!d)return;
     renderTabs();
     var list=baseList().filter(function(x){return !state.cat||x.category===state.cat;});
-    if(state.sort==="disc")list.sort(function(a,b){return b.discount_pct-a.discount_pct;});
-    if(state.sort==="price")list.sort(function(a,b){return (a.currency===b.currency?0:(a.currency==="GTQ"?-1:1))||a.price-b.price;});
-    if(state.sort==="recent")list.sort(function(a,b){return String(b.first_seen||"").localeCompare(String(a.first_seen||""))||(b.new_today-a.new_today)||String(b.last_seen||"").localeCompare(String(a.last_seen||""));});
-    var total=(d.deals||[]).length;
-    $("count").innerHTML='<b>'+list.length+'</b> de '+total+' ofertas'+(state.sort==="price"&&!state.origin?" · quetzales primero, luego dólares":"");
+    list.sort(sorts[state.sort]);
+    sync();
+    $("count").textContent=list.length+" de "+d.deals.length+" ofertas";
+    $("legend").textContent="US$ 1 = Q "+settings.rate+(settings.land?" · Precios ordenados y filtrados con costo puesto en GT":" · Precios de tienda");
     $("empty").hidden=list.length>0;
-    var isTable=state.view==="table";
-    $("results").innerHTML=(state.origin?[state.origin]:["GT","US"]).map(function(region){
-      var rows=list.filter(x=>x.region===region);
-      if(!rows.length&&!state.origin)return "";
-      var name=region==="GT"?"Guatemala":"Estados Unidos";
-      var unit=region==="GT"?"Q":"US$";
-      var content=!rows.length?"":isTable?'<div class="tablewrap">'+table(rows)+'</div>':'<div class="grid">'+rows.map(card).join("")+'</div>';
-      return '<section class="region"><h2 class="region-title">'+name+' <span>· precios en '+unit+'</span></h2>'+content+'</section>';
-    }).join("");
+    results=list;
+    shown=0;
+    $("results").replaceChildren();
+    nextBatch(Math.max(48,limit));
+    if(selected.size)comparison();
     document.querySelectorAll("[data-view]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.view===state.view));});
   }
+
+  function toggle(set,id){
+    if(set.has(id))set.delete(id);
+    else set.add(id);
+  }
+  function comparison(){
+    $("tray").hidden=!selected.size;
+    $("tray").firstChild.textContent=selected.size+" / 3";
+    if(!selected.size)$("dialog").close();
+    $("columns").innerHTML=[...selected].map(id=>{
+      const x=catalog.get(id);
+      const fields=[["Precio",money(x.price,x.currency)],
+        ["Puesto en GT",x.cost?money(x.cost.totalGtq)+(settings.shippingUsd?"":" · sin envío"):"—"],
+        ["Descuento",x.discount_pct+"%"],["Calidad",x.quality_label],["Índice",x.score],
+        ["Condición",(x.condition||"nuevo").replace(/^./,c=>c.toUpperCase())],["Tienda",x.store],["Región",x.region],
+        ["Mínimo",money(x.hist_min,x.currency)],["Promedio",money(x.hist_avg,x.currency)]];
+      return `<article><button class="btn" data-remove="${esc(id)}">Quitar</button>
+        <h3>${esc(x.title)}</h3>
+        ${fields.map(([k,v])=>"<p><small>"+esc(k)+"</small>"+esc(v)+"</p>").join("")}
+        <a class="go" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">Ver oferta ↗</a></article>`;
+    }).join("");
+    $("results").querySelectorAll('[data-act="select"]').forEach(b=>{
+      b.setAttribute("aria-pressed",String(selected.has(b.closest("[data-id]").dataset.id)));
+    });
+  }
+  $("compare").onclick=()=>{comparison();$("dialog").showModal();};
+  $("close").onclick=()=>$("dialog").close();
+  $("clear").onclick=$("clearAll").onclick=()=>{selected.clear();comparison();};
+  $("columns").onclick=e=>{
+    if(e.target.dataset.remove){selected.delete(e.target.dataset.remove);comparison();}
+  };
+  $("results").onclick=e=>{
+    const button=e.target.closest("[data-act]");
+    if(!button)return;
+    const id=button.closest("[data-id]").dataset.id;
+    switch(button.dataset.act){
+      case "share":return copy(new URL("?"+new URLSearchParams({deal:id}),location.href).href);
+      case "select":
+        if(selected.size===3&&!selected.has(id))return message("Podés comparar hasta tres ofertas");
+        toggle(selected,id);
+        return comparison();
+      case "save":
+        toggle(saved,id);
+        persist("cz-saved",[...saved]);
+        if(state.saved)return render();
+        chips();
+        break;
+      case "cost":toggle(expanded,id);break;
+      case "adjust":
+        if($("cost").hidden)$("settings").click();
+        $("cost").scrollIntoView({block:"center"});
+        return $("rate").focus({preventScroll:true});
+    }
+    const container=button.closest("[data-id]");
+    button.closest(".extra").outerHTML=extras(catalog.get(id));
+    container.querySelector('[data-act="'+button.dataset.act+'"]').focus({preventScroll:true});
+  };
 
   ["regions","conditions","tabs"].forEach(function(id){
     var nav=$(id);
@@ -595,7 +926,13 @@ footer p{margin:0}
       nav.querySelector('[aria-selected="true"]').focus();
     });
   });
-  $("q").addEventListener("input",function(e){state.q=e.target.value.trim();render();});
+  for(const key of ["q","min","max","mindisc"]){
+    $(key).oninput=e=>{
+      state[key]=e.target.validity.valid?e.target.value.trim():"";
+      clearTimeout(timer);
+      timer=setTimeout(()=>render(),150);
+    };
+  }
   $("store").addEventListener("change",function(e){state.store=e.target.value;render();});
   $("sort").addEventListener("change",function(e){state.sort=e.target.value;render();});
   document.querySelector(".seg.view").addEventListener("click",function(e){var b=e.target.closest("[data-view]");if(!b)return;state.view=b.dataset.view;try{localStorage.setItem("cz-view",state.view);}catch(err){}render();});
@@ -613,7 +950,21 @@ footer p{margin:0}
       x.category=LEGACY[x.category]||x.category;
       x.category_label=CAT_CODE[x.category]||x.category_label;
     });
-    state.data=d;renderMast(d);renderNotice(d);renderStoreSelect();render();renderFooter(d);
+    state.data=d;
+    updatePrices();
+    for(const x of d.deals)catalog.set(x.id,x);
+    const params=new URLSearchParams(location.search);
+    restore(params.has("deal")?new URLSearchParams({deal:params.get("deal")}):params);
+    if(state.deal&&!catalog.has(state.deal)){
+      $("missing").hidden=false;
+      state.deal="";
+    }
+    if((state.min||state.max||state.mindisc)&&$("ranges").hidden)$("filters").click();
+    renderMast(d);renderNotice(d);render();renderFooter(d);
+    if(params.has("deal")){
+      const target=$("results").querySelector(".highlight")||$("missing");
+      target.scrollIntoView({block:"center"});
+    }
   }).catch(function(err){
     $("liveTxt").textContent="No se pudo cargar data/deals.json ("+err.message+")";
     $("liveDot").className="dot warn";
