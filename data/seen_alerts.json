@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:50:01-06:00",
+ "updated": "2026-12-26T12:47:34-06:00",
  "note": "Sembrado con lo ya enviado al usuario (alertas_4h_pc_seen.json y enviados.csv). Las claves prev: se comparan por tienda+título; las demás por URL.",
  "items": {
   "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi": {
@@ -31365,6 +31365,41 @@
    "title": "Mickey Mouse Scooter de 2 Ruedas",
    "store": "Siman GT",
    "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.amazon.com/dp/B0DSMWJD6M": {
+   "price": 39.99,
+   "currency": "USD",
+   "title": "Aula WIN60 HE - 60% Mechanical Gaming Keyboard Wired, Magnetic Switch Hot Swappable, Adjustable Actuation Rapid Trigger ",
+   "store": "Amazon",
+   "sent": "2026-12-26T12:47:34-06:00"
+  },
+  "https://www.ebay.com/itm/137839209205": {
+   "price": 299.0,
+   "currency": "USD",
+   "title": "Apple Watch Series 12 42mm GPS Light Gold Case w Sand Sport Band S/M MJED4LS/A",
+   "store": "eBay",
+   "sent": "2026-12-26T12:47:34-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/sennheiser-hd6xx-open-back-professional-headphones-black&pid=NGM0YzQ1OD": {
+   "price": 2155.0,
+   "currency": "GTQ",
+   "title": "Sennheiser HD6XX Open Back Professional Headphones - Black",
+   "store": "Pacifiko",
+   "sent": "2026-12-26T12:47:34-06:00"
+  },
+  "https://www.amazon.com/dp/B09HL9MQ64": {
+   "price": 139.99,
+   "currency": "USD",
+   "title": "Bose QuietComfort 45 Bluetooth Wireless Noise Cancelling Headphones - Triple Black (Renewed)",
+   "store": "Amazon",
+   "sent": "2026-12-26T12:47:34-06:00"
+  },
+  "https://www.rech.com.gt/detalle_producto?id=21896": {
+   "price": 399.0,
+   "currency": "GTQ",
+   "title": "Headset Primus ARCUS 390BT Inalámbrico RGB Edición Jujutsu Kaisen",
+   "store": "Rech Gamer",
+   "sent": "2026-12-26T12:47:34-06:00"
   }
  }
 }
