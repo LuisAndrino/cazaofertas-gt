@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:43:31-06:00",
+ "updated": "2026-12-26T11:50:01-06:00",
  "note": "Sembrado con lo ya enviado al usuario (alertas_4h_pc_seen.json y enviados.csv). Las claves prev: se comparan por tienda+título; las demás por URL.",
  "items": {
   "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi": {
@@ -8827,11 +8827,11 @@
    "sent": "2026-12-25T17:20:53-06:00"
   },
   "https://www.max.com.gt/monitor-hisense-27-uhd-60hz-7ms-negro-hisense-27n7q": {
-   "price": 1999.0,
+   "price": 1799.0,
    "currency": "GTQ",
    "title": "MONITOR HISENSE 27\" UHD 60HZ, 7ms, negro",
    "store": "Max",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://www.tecnofacil.com.gt/celular-oppo-a6x-5g-4gb-256gb-color-gris-3c39da7a": {
    "price": 1999.0,
@@ -13545,32 +13545,32 @@
    "sent": "2026-12-25T17:20:53-06:00"
   },
   "https://ishop.gt/products/iphone-air-mg2y4lz-a": {
-   "price": 14999.0,
+   "price": 13999.0,
    "currency": "GTQ",
    "title": "iPhone Air 1 TB Oro claro",
    "store": "iShop",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://ishop.gt/products/iphone-air-mg2w4lz-a": {
-   "price": 14999.0,
+   "price": 13999.0,
    "currency": "GTQ",
    "title": "iPhone Air 1 TB Negro espacial",
    "store": "iShop",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://ishop.gt/products/iphone-air-mg2x4lz-a": {
-   "price": 14999.0,
+   "price": 13999.0,
    "currency": "GTQ",
    "title": "iPhone Air 1 TB Blanco nube",
    "store": "iShop",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://ishop.gt/products/iphone-air-mg304lz-a": {
-   "price": 14999.0,
+   "price": 13999.0,
    "currency": "GTQ",
    "title": "iPhone Air 1 TB Azul cielo",
    "store": "iShop",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://www.cemaco.com/audifonos-tws-sense-lite-ear-hook-beige-1204294b/p": {
    "price": 649.0,
@@ -13776,18 +13776,18 @@
    "sent": "2026-12-25T17:20:53-06:00"
   },
   "https://www.tecnofacil.com.gt/redmi-note-17-pro-5g-6gb-256gb-dual-sim-liberado-negro-xiaomi-note17p5256bk": {
-   "price": 3099.0,
+   "price": 2996.0,
    "currency": "GTQ",
    "title": "Redmi Note 17 Pro 5G, 6GB+256GB, Dual SIM Liberado (Negro)",
    "store": "Tecnofacil",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://www.tecnofacil.com.gt/redmi-note-17-pro-5g-6gb-256gb-dual-sim-liberado-celeste-xiaomi-note17p5256sb": {
-   "price": 3099.0,
+   "price": 2996.0,
    "currency": "GTQ",
    "title": "Redmi Note 17 Pro 5G, 6GB+256GB, Dual SIM Liberado (Celeste)",
    "store": "Tecnofacil",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T11:50:01-06:00"
   },
   "https://www.max.com.gt/bocina-jbl-wifi-con-dolby-atmos-y-sonido-3d-jbl-jblcovex1blkca": {
    "price": 3999.0,
@@ -30476,6 +30476,895 @@
    "title": "Cámara De Acción Epic 85, 4K Ultra HD, Con Control Remoto Y Pantallas Duales",
    "store": "Pacifiko",
    "sent": "2026-12-25T23:43:31-06:00"
+  },
+  "https://www.amazon.com/dp/B08PF2RF76": {
+   "price": 409.0,
+   "currency": "USD",
+   "title": "Apple 2020 Mac Mini with Apple M1 Chip, 8GB RAM, 256GB SSD Storage - Silver (Renewed)",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifonos-sony-wh-ch520-on-ear-inalambricos-con-bluetooth-y-microfono-negro-sony-whch520bzuc": {
+   "price": 286.0,
+   "currency": "GTQ",
+   "title": "Audífonos Sony WH-CH520 On-Ear Inalámbricos con Bluetooth y Micrófono (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifonos-sony-wh-ch520-on-ear-inalambricos-con-bluetooth-y-microfono-azul": {
+   "price": 286.0,
+   "currency": "GTQ",
+   "title": "Audífonos Sony WH-CH520 On-Ear Inalámbricos con Bluetooth y Micrófono (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifonos-sony-wh-ch520-on-ear-inalambricos-con-bluetooth-y-microfono-blanco": {
+   "price": 286.0,
+   "currency": "GTQ",
+   "title": "Audífonos Sony WH-CH520 On-Ear Inalámbricos con Bluetooth y Micrófono (Blanco)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-watch8-40mm-negro-samsung-sml320nda": {
+   "price": 1296.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy Watch8, 40mm (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/samsung-galaxy-watch8-40mm-negro-samsung-sml320nda": {
+   "price": 1296.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy Watch8, 40mm (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/227601695095": {
+   "price": 454.99,
+   "currency": "USD",
+   "title": "Google Pixel 10 Pro 128GB Factory Unlocked - Excellent · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/audifonos-jbl-vibe-buds-2-in-ear-inalambricos-con-resistencia-al-agua-y-polvo-rosado-jbl-jblvbuds2pink": {
+   "price": 346.0,
+   "currency": "GTQ",
+   "title": "Audífonos JBL Vibe Buds 2 In-Ear Inalámbricos con Resistencia al Agua y Polvo (Rosado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/proyector-laser-tv-hasta-200-uhd-4k-hisense-m2pro": {
+   "price": 9999.0,
+   "currency": "GTQ",
+   "title": "PROYECTOR LASER TV HASTA 200\" UHD-4K",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/375991327361": {
+   "price": 56.83,
+   "currency": "USD",
+   "title": "SKULLCANDY PLYR XT Gaming Headset with Mic, Purple-(Certified Refurbished) · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/products/Samsung/Samsung-View-Finity-S50-GC-34-Ultra-WQHD-Monitor/576645.html": {
+   "price": 190.0,
+   "currency": "USD",
+   "title": "Samsung ViewFinity S50GC 34\" Ultra-WQHD Monitor",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/Corsair-iCUE-Link-3500-X-RGB-Mid-Tower-ATX-PC-Case-w-3-Fans-for-70-free-shipping-w-Prime/22539978.html": {
+   "price": 70.0,
+   "currency": "USD",
+   "title": "Corsair iCUE Link 3500X RGB Mid-Tower ATX PC Case w/ 3 Fans",
+   "store": "Woot! An Amazon Company",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/Thermaltake-Toughpower-PT-1200-W-ATX-3-1-Fully-Modular-80-Plus-Platinum-Power-Supply-for-120-shipping-varies/22540002.html": {
+   "price": 120.0,
+   "currency": "USD",
+   "title": "Thermaltake Toughpower PT 1200W ATX 3.1 Fully Modular 80 Plus Platinum Power Supply",
+   "store": "Newegg",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/bocina-inalambrica-portable-con-bluetooth-honor-choice-pro-blanco-honor-honorprowht": {
+   "price": 599.0,
+   "currency": "GTQ",
+   "title": "Bocina inalámbrica Portable Con Bluetooth Honor Choice Pro (Blanco)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/lente-g-zoom-estandar-de-24-50-mm-con-alto-rendimiento-compacto-y-ligero-sony-sel2450g": {
+   "price": 8996.0,
+   "currency": "GTQ",
+   "title": "Lente G, zoom estándar de 24-50 mm con alto rendimiento, compacto y ligero",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/137882346810": {
+   "price": 306.0,
+   "currency": "USD",
+   "title": "VIZIO 75\" Class 4K UHD (2160p) QLED Smart TV (VQD75M-0804)",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/127808243764": {
+   "price": 123.0,
+   "currency": "USD",
+   "title": "Onn 55\" Class 4K (2160p) LCD Smart TV (55S4V1)",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g47-4-128gb-dualsim-liberado-fucsia-motorola-motog47128pk": {
+   "price": 1799.0,
+   "currency": "GTQ",
+   "title": "Motorola G47, 4+128GB, DualSim, Liberado (Fucsia)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g47-4-128gb-dualsim-liberado-gris-motorola-motog47128gr": {
+   "price": 1799.0,
+   "currency": "GTQ",
+   "title": "Motorola G47, 4+128GB, DualSim, Liberado (Gris)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g47-4-128gb-dualsim-liberado-azul-motorola-motog47128bl": {
+   "price": 1799.0,
+   "currency": "GTQ",
+   "title": "Motorola G47, 4+128GB, DualSim, Liberado (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/JLab-Go-Air-Sport-True-Wireless-Earbuds-for-20-free-shipping/22539982.html": {
+   "price": 20.0,
+   "currency": "USD",
+   "title": "JLab Go Air Sport True Wireless Earbuds",
+   "store": "Best Buy",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/televisor-oled-65-uhd-4k-lg-oled65b6": {
+   "price": 9999.0,
+   "currency": "GTQ",
+   "title": "TELEVISOR OLED 65\" UHD-4K",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-tab-a11-8-7-wifi-4-64gb-gris-samsung-smx133nza": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy Tab A11, 8.7\", WiFi, 4+64GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/116776982301": {
+   "price": 143.0,
+   "currency": "USD",
+   "title": "Vizio 55\" Class 4K (2160p) Smart QLED TV (M55Q6-L4)",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/televisor-oled-55-uhd-4k-lg-oled55b6": {
+   "price": 7999.0,
+   "currency": "GTQ",
+   "title": "TELEVISOR OLED 55\" UHD-4K",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifonos-sony-on-ear-negro-con-microfono": {
+   "price": 176.0,
+   "currency": "GTQ",
+   "title": "Audífonos Sony On-Ear Negro con Micrófono",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifonos-sony-mdrzx310ap-on-ear-alambricos-con-microfono-rojo": {
+   "price": 176.0,
+   "currency": "GTQ",
+   "title": "Audífonos Sony MDRZX310AP On-Ear Alámbricos con Micrófono (Rojo)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/audifono-sony-on-ear-mdrzx110-negro-alambricos": {
+   "price": 126.0,
+   "currency": "GTQ",
+   "title": "Audífono Sony On-Ear MDRZX110 Negro Alámbricos",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/camara-fujifilm-instax-mmini-13-azul-fuji-f0000014666": {
+   "price": 1296.0,
+   "currency": "GTQ",
+   "title": "CAMARA FUJIFILM INSTAX MMINI 13 (AZUL)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/tablet-lenovo-tab-con-folio-y-audifonos-e310-10-1-wifi-4gb-128gb-gris-lenovo-zaeh0130pa": {
+   "price": 1799.0,
+   "currency": "GTQ",
+   "title": "Tablet Lenovo Tab Con Folio Y Audífonos E310, 10.1\" WiFi, 4GB, 128GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/tablet-lenovo-tab-con-folio-y-audifonos-e310-10-1-wifi-4gb-128gb-gris-lenovo-zaeh0130pa": {
+   "price": 1799.0,
+   "currency": "GTQ",
+   "title": "Tablet Lenovo Tab Con Folio Y Audífonos E310, 10.1\" WiFi, 4GB, 128GB (Gris)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/products/Logitech/Logitech-G305-Lightspeed-Wireless-Gaming-Mouse/459191.html": {
+   "price": 27.0,
+   "currency": "USD",
+   "title": "Logitech G305 Lightspeed Wireless Gaming Mouse",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/357888273105": {
+   "price": 229.99,
+   "currency": "USD",
+   "title": "Nintendo Switch Gaming Console 32GB + 1 Year Warranty 🛡️ | 2-Day Shipping! 📦✈️ · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-s26-ultra-12-256gb-dual-sim-liberado-negro-samsung-sms948bzkj": {
+   "price": 10199.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy S26 Ultra, 12+256GB, Dual SIM, Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-s26-ultra-12-256gb-dual-sim-liberado-celeste-samsung-sms948blbj": {
+   "price": 10199.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy S26 Ultra, 12+256GB, Dual SIM, Liberado (Celeste)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-s26-ultra-12-256gb-dual-sim-liberado-morado-samsung-sms948bzvj": {
+   "price": 10199.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy S26 Ultra, 12+256GB, Dual SIM, Liberado (Morado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/227465197848": {
+   "price": 697.0,
+   "currency": "USD",
+   "title": "Apple iPhone 17 256GB Unlocked Excellent · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/tablet-honor-pad-x9b-paperlike-11-5-wifi-6-256gb-gris-honor-honorpadx9b": {
+   "price": 3499.0,
+   "currency": "GTQ",
+   "title": "Tablet Honor Pad x9b Paperlike, 11.5\", Wifi, 6 + 256GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/127797129116": {
+   "price": 254.0,
+   "currency": "USD",
+   "title": "VIZIO 65\" Class 4K (2160p) QLED Smart TV (VQM65C-10)",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-a07-128gb-operador-claro-negro-samsung-claroa07b": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Samsung A07, 128GB, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/samsung-a07-128gb-operador-claro-negro-samsung-claroa07b": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Samsung A07, 128GB, Operador Claro (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/xiaomi-redmi-17-liberado-4gb-128gb-negro-xiaomi-redmi17bk": {
+   "price": 1296.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi 17, liberado, 4gb+128gb (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-x5d-4gb-128gb-liberado-azul-honor-honorx5dbl": {
+   "price": 1299.0,
+   "currency": "GTQ",
+   "title": "Honor X5D, 4GB + 128GB, Liberado (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-x5d-4gb-128gb-liberado-negro-honor-honorx5dbk": {
+   "price": 1299.0,
+   "currency": "GTQ",
+   "title": "Honor X5D, 4GB +128GB, Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-x5d-4gb-128gb-liberado-azul-honor-honorx5dbl": {
+   "price": 1299.0,
+   "currency": "GTQ",
+   "title": "Honor X5D, 4GB + 128GB, Liberado (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g47-128gb-operador-claro-negro-motorola-clarog47gr": {
+   "price": 1449.0,
+   "currency": "GTQ",
+   "title": "Motorola G47, 128GB, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-a7-pro-4gb-128gb-operador-tigo-negro-xiaomi-tigoxiaoa7pbk": {
+   "price": 949.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi A7 Pro, 4GB+128GB, Operador Tigo (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/197909557557": {
+   "price": 169.99,
+   "currency": "USD",
+   "title": "Nintendo Switch Lite Gaming Handheld - Pick Your Color! + Free 1 Year Warranty🛡 · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-s25-ultra-12-256gb-dual-sim-liberado-titanium-black-samsung-sms938bzkk15": {
+   "price": 8919.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy S25 Ultra, 12+256GB, DUAL SIM, LIBERADO -Titanium Black",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-s25-ultra-12-256gb-dual-sim-liberado-titanium-black-samsung-sms938bzkk": {
+   "price": 8919.0,
+   "currency": "GTQ",
+   "title": "Samsung, S25 Ultra, 12+256GB, Dual SIM, Liberado (Titanium Black)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/samsung-s25-ultra-12-256gb-dual-sim-liberado-titanium-black-samsung-sms938bzkk": {
+   "price": 8919.0,
+   "currency": "GTQ",
+   "title": "Samsung, S25 Ultra, 12+256GB, Dual SIM, Liberado (Titanium Black)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/samsung-s25-ultra-12-256gb-dual-sim-liberado-titanium-silver-samsung-sms938bzsk": {
+   "price": 8919.0,
+   "currency": "GTQ",
+   "title": "Samsung, S25 Ultra, 12+256GB, Dual SIM, Liberado (Titanium White Silver)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/385697241691": {
+   "price": 299.0,
+   "currency": "USD",
+   "title": "Sonos Beam Gen2 Black Certified Refurbished - Smart Soundbar - Dolby Atmos · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/Amazon-eero-Pro-7-Tri-Band-Wi-Fi-7-Mesh-Router-for-225-free-shipping/22540027.html": {
+   "price": 225.0,
+   "currency": "USD",
+   "title": "Amazon eero Pro 7 Tri-Band Wi-Fi 7 Mesh Router",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/monitor-d-audio-c-luz-nocturna-p-bebe-105107644/p": {
+   "price": 374.25,
+   "currency": "GTQ",
+   "title": "Monitor de audio Premium Baby para bebé",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-pad-20-8-256gb-paperlike-wifi-12-gris-honor-honorpad20pe": {
+   "price": 4499.0,
+   "currency": "GTQ",
+   "title": "HONOR Pad 20, 8+256GB, Paperlike WIFI 12\" (GRIS)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g17-4-128gb-e-sim-sim-liberado-azul-motorola-motog17128bl": {
+   "price": 1499.0,
+   "currency": "GTQ",
+   "title": "Motorola G17, 4+128GB, E-SIM+SIM, Liberado (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g17-4-128gb-e-sim-sim-liberado-morado-motorola-motog17128v": {
+   "price": 1499.0,
+   "currency": "GTQ",
+   "title": "Motorola G17, 4+128GB, E-SIM+SIM, Liberado (Morado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g87-4gb-256gb-rosado-motorola-motog87pk": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "Motorola G87, 4GB + 256GB (Rosado)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g87-4gb-256gb-azul-motorola-motog87bl": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "Motorola G87, 4GB + 256GB (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g87-4gb-256gb-celeste-motorola-motog87sb": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "Motorola G87, 4GB + 256GB (Celeste)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g06-4-128gb-dual-sim-liberado-azul-motorola-motog06128bl": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g06-4-128gb-dual-sim-liberado-terracota-motorola-motog06128tr": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Terracota)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/motorola-g06-4-128gb-dual-sim-liberado-verde-motorola-motog06128gn": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Verde)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/redmi-a7-pro-4gb-128gb-liberado-azul-xiaomi-redmia7pbl": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Redmi A7 Pro, 4Gb+128Gb, liberado (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g06-4-128gb-dual-sim-liberado-verde-motorola-motog06128gn": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Verde)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g06-4-128gb-dual-sim-liberado-azul-motorola-motog06128bl": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/motorola-g06-4-128gb-dual-sim-liberado-terracota-motorola-motog06128tr": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Motorola, G06, 4+128GB, Dual SIM, Liberado (Terracota)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/cubitt-reloj-inteligente-viva-pro-2-rosado-cubitt-ctvivap2r": {
+   "price": 639.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Viva Pro 2 (Rosado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/cubitt-reloj-inteligente-viva-lite-negro-cubitt-ctvivaln": {
+   "price": 299.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Viva Lite (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/cubitt-reloj-inteligente-viva-lite-rosado-cubitt-ctvivalr": {
+   "price": 299.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Viva Lite (Rosado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/cubitt-reloj-inteligente-viva-lite-morado-cubitt-ctvivalm": {
+   "price": 299.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Viva Lite (Morado)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/cubitt-reloj-inteligente-viva-lite-rosado-cubitt-ctvivalr": {
+   "price": 299.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Viva Lite (Rosado)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://slickdeals.net/f/20585838-samsung-galaxy-watch9-40mm-smartwatch-with-two-wireless-fast-chargers-259-99-cream-or-graphite-free-shipping-costco-com": {
+   "price": 259.99,
+   "currency": "USD",
+   "title": "Samsung Galaxy Watch9 40mm Smartwatch with Two Wireless Fast Chargers $259.99 cream or graphite free Shipping Costco.com",
+   "store": "slickdeals",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/belkin-headphones-soundform-surround-wireless-1": {
+   "price": 299.28,
+   "currency": "GTQ",
+   "title": "Audífonos inalámbricos Belkin SoundForm Surround (AUD009fqSA)",
+   "store": "DCI Tech",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/Samsung-Odyssey-G55-C-27-1440-p-165-Hz-IPS-Free-Sync-Curved-Monitor-for-159-free-shipping/22540011.html": {
+   "price": 159.0,
+   "currency": "USD",
+   "title": "Samsung Odyssey G55C 27\" 1440p 165Hz IPS FreeSync Curved Monitor",
+   "store": "Walmart",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/920239984393": {
+   "price": 319.0,
+   "currency": "USD",
+   "title": "New SuperBox S8 Max Official Authorized Dealer 24/7 Phone Support Ships Same Day",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/tablet-honor-pad-x8b-11-lte-4gb-128gb-gris-honor-honorpadx8b": {
+   "price": 1999.0,
+   "currency": "GTQ",
+   "title": "Tablet Honor Pad X8b, 11\", LTE, 4GB, 128GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/tablet-honor-pad-x9b-paperlike-11-5-wifi-6-256gb-gris-honor-honorpadx9b": {
+   "price": 3999.0,
+   "currency": "GTQ",
+   "title": "Tablet Honor Pad x9b Paperlike, 11.5\", Wifi, 6 + 256GB (Gris)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-17-4gb-128-operador-claro-negro-xiaomi-claroredmi17bk": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi 17, 4GB + 128, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/xiaomi-redmi-17-4gb-128-operador-claro-negro-xiaomi-claroredmi17bk": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi 17, 4GB + 128, Operador Claro (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/cubitt-reloj-inteligente-aura-pro-2-negro-cubitt-ctaurap2n": {
+   "price": 799.0,
+   "currency": "GTQ",
+   "title": "Cubitt, Reloj Inteligente, Aura Pro 2 (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.amazon.com/dp/B0HHGXF48Z": {
+   "price": 40.84,
+   "currency": "USD",
+   "title": "Sponsored Ad - Vibes 202MC HiFi USB-C Wired Earbuds, Type-C Headphones with Mic",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-x5d-128gb-operador-claro-negro-honor-clarox5dbk": {
+   "price": 899.0,
+   "currency": "GTQ",
+   "title": "Honor X5d, 128GB, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-x5d-128gb-operador-claro-negro-honor-clarox5dbk": {
+   "price": 899.0,
+   "currency": "GTQ",
+   "title": "Honor X5d, 128GB, Operador Claro (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/audifonos-hyperx-cloud-stinger-2-gaming-alambrico-con-microfono-negro": {
+   "price": 449.0,
+   "currency": "GTQ",
+   "title": "Audífonos HyperX Cloud Stinger 2 Gaming Alámbrico con Micrófono (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.dealnews.com/Insta360-Luna-Pro-8-K-Vlogging-Camera-w-Leica-Lens-for-500-free-shipping/22540264.html": {
+   "price": 500.0,
+   "currency": "USD",
+   "title": "Insta360 Luna Pro 8K Vlogging Camera w/ Leica Lens",
+   "store": "Amazon",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/control-nintendo-switch-2-pro-controller-inalambrico-nintendo-nsw2procontrol": {
+   "price": 996.0,
+   "currency": "GTQ",
+   "title": "Control Nintendo Switch 2 Pro Controller Inalámbrico",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/imac-con-pantalla-retina-4-5k-de-24-pulgadas-m4-mwv03lz-a": {
+   "price": 14999.0,
+   "currency": "GTQ",
+   "title": "iMac con pantalla Retina 4.5K de 24 pulgadas: Chip M4 de Apple con CPU de 10 núcleos y GPU de 10 núcleos, 512 GB SSD - V",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/imac-con-pantalla-retina-4-5k-de-24-pulgadas-m4-mwv53ll-a": {
+   "price": 14999.0,
+   "currency": "GTQ",
+   "title": "iMac con pantalla Retina 4.5K de 24 pulgadas: Chip M4 de Apple con CPU de 10 núcleos y GPU de 10 núcleos, 512 GB SSD - R",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-tab-a11-11-lte-6-128gb-gris-samsung-smx236bza": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy Tab A11+, 11\", LTE, 6+128GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-pad-20-8-256gb-paperlike-wifi-12-gris-honor-honorpad20pe": {
+   "price": 4999.0,
+   "currency": "GTQ",
+   "title": "HONOR Pad 20, 8+256GB, Paperlike WIFI 12\" (GRIS)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-a07s-64gb-operador-claro-negro-samsung-claroa07s64bk": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Samsung A07s, 64GB, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/samsung-a07s-64gb-operador-claro-negro-samsung-claroa07s64bk": {
+   "price": 999.0,
+   "currency": "GTQ",
+   "title": "Samsung A07s, 64GB, Operador Claro (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/camara-insta360-x3-360-insta360-cinsaaq": {
+   "price": 3299.0,
+   "currency": "GTQ",
+   "title": "Cámara Insta360 X3 360°",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/camisa-blanca-con-bordado-de-mickey-mouse-para-bebe-nio-105238326/p": {
+   "price": 169.15,
+   "currency": "GTQ",
+   "title": "Camisa blanca con bordado de Mickey Mouse para bebé niño",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/227051368377": {
+   "price": 339.99,
+   "currency": "USD",
+   "title": "Seagate Exos X18 14TB ST14000NM000J 256MB SATA 6Gb/s 3.5\" Enterprise Hard Drive · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/samsung-galaxy-tab-a11-8-7-lte-4-64gb-gris-samsung-smx135gza": {
+   "price": 1699.0,
+   "currency": "GTQ",
+   "title": "Samsung, Galaxy Tab A11, 8.7\", LTE, 4+64GB (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/iphone-17-pro-mfyv4lz-a": {
+   "price": 14999.0,
+   "currency": "GTQ",
+   "title": "iPhone 17 Pro Max 1 TB Color plata",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/iphone-17-pro-mfyw4lz-a": {
+   "price": 14999.0,
+   "currency": "GTQ",
+   "title": "iPhone 17 Pro Max 1 TB Naranja cósmico",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/iphone-17-pro-mfyx4lz-a": {
+   "price": 14999.0,
+   "currency": "GTQ",
+   "title": "iPhone 17 Pro Max 1 TB Azul intenso",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-play-10-4gb-128gb-liberado-negro-honor-honorplay128bk": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Honor Play 10, 4GB + 128GB, Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-play-10-4gb-128gb-liberado-verde-honor-honorplay128bl": {
+   "price": 1199.0,
+   "currency": "GTQ",
+   "title": "Honor Play 10, 4GB + 128GB, Liberado (Verde)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-note-17-6gb-256gb-operador-claro-negro-xiaomi-claronote17bk": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi Note 17, 6GB + 256GB, Operador Claro (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-note-17-6gb-256gb-operador-claro-azul-xiaomi-claronote17bl": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi Note 17, 6GB + 256GB, Operador Claro (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/xiaomi-redmi-note-17-6gb-256gb-operador-claro-azul-xiaomi-claronote17bl": {
+   "price": 1899.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi Note 17, 6GB + 256GB, Operador Claro (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/redmi-note-17-pro-max-5g-8gb-256gb-dual-sim-liberado-negro-xiaomi-note17pm5256bk": {
+   "price": 3996.0,
+   "currency": "GTQ",
+   "title": "Redmi Note 17 Pro Max 5G, 8GB+256GB, Dual SIM Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-pad2-9-7-lte-4g-128g-gris-xiaomi-redmipad297gr": {
+   "price": 1999.0,
+   "currency": "GTQ",
+   "title": "Xiaomi, Redmi Pad2 9.7\". LTE, 4G, 128G (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://ishop.gt/products/imac-con-pantalla-retina-4-5k-de-24-pulgadas-m4-md3h4ll-a": {
+   "price": 13999.0,
+   "currency": "GTQ",
+   "title": "iMac con pantalla Retina 4.5K de 24 pulgadas: Chip M4 de Apple con CPU de 10 núcleos y GPU de 10 núcleos, 256 GB SSD , V",
+   "store": "iShop",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.rech.com.gt/detalle_producto?id=21692": {
+   "price": 6599.0,
+   "currency": "GTQ",
+   "title": "PC Gamer Ryzen 7 5700G, 16GB Ram (2x8) 3200MT/s, 1tb M.2, Case Cougar MX110",
+   "store": "Rech Gamer",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.rech.com.gt/detalle_producto?id=21716": {
+   "price": 6799.0,
+   "currency": "GTQ",
+   "title": "PC Gamer Ryzen 7 5700G, 16GB RAM (2x8) 3200MT/s, 2TB Sata , Case P300D",
+   "store": "Rech Gamer",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/jbl-go-5-bt-speaker-red-gran-sonido-en-la-palma-de-tu-mano-iluminacion": {
+   "price": 405.7,
+   "currency": "GTQ",
+   "title": "Bocina Bluetooth JBL Go 5 BT Rojo Gran sonido en la palma de tu mano Iluminación",
+   "store": "DCI Tech",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/redmi-pad-2-pro-12-1-wifi-8-256-gris-xiaomi-redmipadp2gr": {
+   "price": 2999.0,
+   "currency": "GTQ",
+   "title": "Redmi Pad 2 Pro, 12.1\", WIFI, 8+256 (Gris)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.ebay.com/itm/313575258433": {
+   "price": 49.49,
+   "currency": "USD",
+   "title": "Netac 512GB SSD 2.5'' SATA III 6 Gb/s Internal Solid State Drive 500MB/s PC/MAC",
+   "store": "eBay",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/honor-play-20a-4gb-128gb-liberado-negro-honor-honorplay20bk": {
+   "price": 1599.0,
+   "currency": "GTQ",
+   "title": "Honor Play 20a, 4GB + 128GB, Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-play-20a-4gb-128gb-liberado-negro-honor-honorplay20bk": {
+   "price": 1599.0,
+   "currency": "GTQ",
+   "title": "Honor Play 20a, 4GB + 128GB, Liberado (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/xiaomi-redmi-pad2-9-7-wifi-4g-128g-gris-xiaomi-mipad297wifigr": {
+   "price": 1599.0,
+   "currency": "GTQ",
+   "title": "Xiaomi, Redmi Pad2 9.7\". WIFI, 4G, 128G (Gris)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.max.com.gt/xiaomi-redmi-a17-operador-claro-3gb-64gb-negro-xiaomi-claroredmia7bk": {
+   "price": 799.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi A17, Operador Claro, 3GB + 64GB (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://www.tecnofacil.com.gt/xiaomi-redmi-a17-operador-claro-3gb-64gb-negro-xiaomi-claroredmia7bk": {
+   "price": 799.0,
+   "currency": "GTQ",
+   "title": "Xiaomi Redmi A17, Operador Claro, 3GB + 64GB (Negro)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/primus-gaming-pglc-wrlss-lavalier-mic-type-c-with-charging-case": {
+   "price": 195.67,
+   "currency": "GTQ",
+   "title": "Micrófono de solapa inalámbrico Primus Gaming PGLC con conector tipo C y estuche de carga negro (PMI-L10BT)",
+   "store": "DCI Tech",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/klip-xtreme-speaker-system-black-tripod-with-2-mics": {
+   "price": 1084.53,
+   "currency": "GTQ",
+   "title": "Sistema de parlantes Klip Xtreme KLS-653 negro con trípode y 2 micrófonos",
+   "store": "DCI Tech",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/ty-disney-minnie-mouse-tamao-regular-105172332/p": {
+   "price": 67.5,
+   "currency": "GTQ",
+   "title": "Ty disney minnie mouse tamaño regular",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/sandalia-de-playa-disney-mickey-mouse-azul-negro-para-nio-105145180/p": {
+   "price": 98.1,
+   "currency": "GTQ",
+   "title": "Sandalia surtida de playa Disney Mickey Mouse multicolor para niño",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/play-doh-set-crea-y-diviertete-apilables-disney-jr-105166637/p": {
+   "price": 121.5,
+   "currency": "GTQ",
+   "title": "Set Play-Doh Mickey Mouse portátil con Moldes y plastilina para niños",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/fisherprice-tablet-aprendizaje-crece-conmigo-azul-bebe-104714084/p": {
+   "price": 179.1,
+   "currency": "GTQ",
+   "title": "FisherPrice Tablet Aprendizaje Crece Conmigo Azul Bebé",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/mickey-wheels-scooter-3-ruedas-105084890/p": {
+   "price": 197.1,
+   "currency": "GTQ",
+   "title": "Mickey Mouse wheels scooter de 3 ruedas",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
+  },
+  "https://gt.siman.com/mickey-2-wheels-scooter-100950972/p": {
+   "price": 238.5,
+   "currency": "GTQ",
+   "title": "Mickey Mouse Scooter de 2 Ruedas",
+   "store": "Siman GT",
+   "sent": "2026-12-26T11:50:01-06:00"
   }
  }
 }
