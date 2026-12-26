@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:47:34-06:00",
+ "updated": "2026-12-26T17:44:41-06:00",
  "note": "Sembrado con lo ya enviado al usuario (alertas_4h_pc_seen.json y enviados.csv). Las claves prev: se comparan por tienda+título; las demás por URL.",
  "items": {
   "prev:newegg us|amd ryzen 5 9600x asus tuf gaming b850m e wifi": {
@@ -8848,11 +8848,11 @@
    "sent": "2026-12-25T17:20:53-06:00"
   },
   "https://www.max.com.gt/impresora-hp-smart-tank-720-multifuncional-inalambrica-con-wifi-hp-hp720": {
-   "price": 2199.0,
+   "price": 1996.0,
    "currency": "GTQ",
    "title": "Impresora HP Smart Tank 720 Multifuncional Inalámbrica con WiFi",
    "store": "Max",
-   "sent": "2026-12-25T17:20:53-06:00"
+   "sent": "2026-12-26T17:44:41-06:00"
   },
   "https://www.max.com.gt/honor-600-smart-6-256gb-liberado-dual-sim-morado-honor-honor600sv": {
    "price": 2999.0,
@@ -31400,6 +31400,216 @@
    "title": "Headset Primus ARCUS 390BT Inalámbrico RGB Edición Jujutsu Kaisen",
    "store": "Rech Gamer",
    "sent": "2026-12-26T12:47:34-06:00"
+  },
+  "https://www.ebay.com/itm/176403154469": {
+   "price": 37.99,
+   "currency": "USD",
+   "title": "8BitDo Pro 2 Controller with Hall Effect Bluetooth Black Wireless Brand New",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/products/Lenovo/Lenovo-Yoga-7-a-16-2-K-LCD-Touchscreen-2-in-1-Laptop/516305.html": {
+   "price": 850.0,
+   "currency": "USD",
+   "title": "Lenovo Yoga 7a 16\" 2K LCD Touchscreen 2-in-1 Laptop",
+   "store": "Best Buy",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.ebay.com/itm/226447947273": {
+   "price": 279.99,
+   "currency": "USD",
+   "title": "Apple iPhone 14 128GB - 5G Fully Unlocked - VERY GOOD Condition · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-G5-G50-F-27-QHD-Monitor/576720.html": {
+   "price": 160.0,
+   "currency": "USD",
+   "title": "Samsung Odyssey G5 G50F 27\" QHD Monitor",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/televisor-55-lg-smart-tv-led-uhd-4k-thinq-ai-lg-55nu850": {
+   "price": 3299.0,
+   "currency": "GTQ",
+   "title": "Televisor 55\" LG Smart TV LED UHD 4K ThinQ AI™",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/Fly-Frost-5-K-48-MP-Digital-Camera-w-16-X-Zoom-Wi-Fi-Autofocus-for-80-free-shipping-w-Prime/22540348.html": {
+   "price": 80.0,
+   "currency": "USD",
+   "title": "FlyFrost 5K 48MP Digital Camera w/ 16X Zoom, WiFi, & Autofocus",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.ebay.com/itm/820393603772": {
+   "price": 209.99,
+   "currency": "USD",
+   "title": "Original Nintendo Switch 32GB Console + RANDOM Mixed JoyCons + 1 Yr Warranty 🛡️ · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/products/Sansui/Sansui-PRO-27-Curved-Gaming-Monitor/576719.html": {
+   "price": 160.0,
+   "currency": "USD",
+   "title": "Sansui PRO 27\" Curved Gaming Monitor",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/Amazon-Echo-Show-15-15-6-Full-HD-Smart-Display-w-Fire-TV-for-230-free-shipping/22540377.html": {
+   "price": 230.0,
+   "currency": "USD",
+   "title": "Amazon Echo Show 15 15.6\" Full HD Smart Display w/ Fire TV",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/products/Logitech/Logitech-MK270-Wireless-Keyboard-and-Mouse-Bundle/515502.html": {
+   "price": 20.0,
+   "currency": "USD",
+   "title": "Logitech MK270 Wireless Keyboard and Mouse Bundle",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.tecnofacil.com.gt/laptop-lenovo-ideapad-slim-3-15-6-fhd-amd-ryzen-3-30-8gb-ram-512gb-ssd-w11-lenovo-82xq014ngj": {
+   "price": 4996.0,
+   "currency": "GTQ",
+   "title": "LAPTOP LENOVO IDEAPAD SLIM 3, 15.6\" FHD, AMD RYZEN 3 30, 8GB RAM, 512GB SSD, W11",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.ebay.com/itm/336181434990": {
+   "price": 708.99,
+   "currency": "USD",
+   "title": "Canon EOS R50 Mirrorless Camera Black + 3 Lens Kit 18-45mm + 32GB + Flash & More · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.ebay.com/itm/357950678927": {
+   "price": 279.99,
+   "currency": "USD",
+   "title": "Nintendo Switch OLED 64GB Game Console + 1 Year🛡️ Warranty | 2-Day Shipping📦✈️ · eBay Refurbished",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.tecnofacil.com.gt/monitor-lg-20u401a-b-19-5-hd-tn-75hz-lg-20u401ab": {
+   "price": 596.0,
+   "currency": "GTQ",
+   "title": "Monitor LG 20U401A-B, 19.5\" HD+, TN, 75Hz",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.ebay.com/itm/128137442543": {
+   "price": 636.86,
+   "currency": "USD",
+   "title": "Samsung Galaxy S26 SM-S942U1 256GB Unlocked Open Box All Colors",
+   "store": "eBay",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://slickdeals.net/f/20582772-85-inch-tcl-qm64l-4k-qd-mini-led-smart-fire-tv-853-38-w-coupon": {
+   "price": 853.0,
+   "currency": "USD",
+   "title": "85\" TCL QM64L 4K QD-Mini LED Smart Fire TV $853 & More + Free S&H",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/impresora-multifuncional-smart-hp581-tank-hp-hp581": {
+   "price": 1699.0,
+   "currency": "GTQ",
+   "title": "Impresora multifuncional, Smart HP581 tank",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/Edifier-M60-66-W-Bluetooth-Multimedia-Speakers-Pair-for-150-free-shipping/22540378.html": {
+   "price": 150.0,
+   "currency": "USD",
+   "title": "Edifier M60 66W Bluetooth Multimedia Speakers (Pair)",
+   "store": "Best Buy",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/redmi-note-17-pro-5g-6gb-256gb-dual-sim-liberado-negro-xiaomi-note17p5256bk": {
+   "price": 2996.0,
+   "currency": "GTQ",
+   "title": "Redmi Note 17 Pro 5G, 6GB+256GB, Dual SIM Liberado (Negro)",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/redmi-note-17-pro-5g-6gb-256gb-dual-sim-liberado-celeste-xiaomi-note17p5256sb": {
+   "price": 2996.0,
+   "currency": "GTQ",
+   "title": "Redmi Note 17 Pro 5G, 6GB+256GB, Dual SIM Liberado (Celeste)",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/Perlesmith-Full-Motion-TV-Wall-Mount-for-32-to-65-TVs-for-33-free-shipping/22540376.html": {
+   "price": 33.0,
+   "currency": "USD",
+   "title": "Perlesmith Full Motion TV Wall Mount for 32\" to 65\" TVs",
+   "store": "Best Buy",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.dealnews.com/Google-Fitbit-Edge-Activity-Tracker-for-149-free-shipping/22540384.html": {
+   "price": 149.0,
+   "currency": "USD",
+   "title": "Google Fitbit Edge Activity Tracker",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.tecnofacil.com.gt/control-nintendo-switch-2-pro-controller-inalambrico-nintendo-nsw2procontrol": {
+   "price": 996.0,
+   "currency": "GTQ",
+   "title": "Control Nintendo Switch 2 Pro Controller Inalámbrico",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.amazon.com/dp/B0DVLX97KF": {
+   "price": 67.59,
+   "currency": "USD",
+   "title": "JBL Live 770NC - Wireless Over-Ear Headphones with True Adaptive Noise Cancelling with Smart Ambient, Up to 65 Hours of ",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.amazon.com/dp/B09NCHTW21": {
+   "price": 144.79,
+   "currency": "USD",
+   "title": "Bose QuietComfort 45 Noise Canceling Bluetooth Headphones (White Smoke) (Renewed)",
+   "store": "Amazon",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/redmi-note-17-pro-max-5g-8gb-256gb-dual-sim-liberado-verde-xiaomi-note17pm5256gn": {
+   "price": 3996.0,
+   "currency": "GTQ",
+   "title": "Redmi Note 17 Pro Max 5G, 8GB+256GB, Dual SIM Liberado (Verde)",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.rech.com.gt/detalle_producto?id=20909": {
+   "price": 399.0,
+   "currency": "GTQ",
+   "title": "Headset Redragon Ire Pro H848B Inalambrico",
+   "store": "Rech Gamer",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.max.com.gt/honor-play-20a-4gb-128gb-liberado-azul-honor-honorplay20bl": {
+   "price": 1599.0,
+   "currency": "GTQ",
+   "title": "Honor Play 20a, 4GB + 128GB, Liberado (Azul)",
+   "store": "Max",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.tecnofacil.com.gt/honor-play-20a-4gb-128gb-liberado-azul-honor-honorplay20bl": {
+   "price": 1599.0,
+   "currency": "GTQ",
+   "title": "Honor Play 20a, 4GB + 128GB, Liberado (Azul)",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T17:44:41-06:00"
+  },
+  "https://www.tecnofacil.com.gt/laptop-lenovo-ideapad-slim-3-15-3-wuxga-touch-intel-core-5-320-8gb-ram-512gb-ssd-w11-lenovo-83rr00d5gj": {
+   "price": 5996.0,
+   "currency": "GTQ",
+   "title": "Laptop Lenovo IdeaPad Slim 3, 15.3\" WUXGA Touch, Intel Core 5 320, 8GB RAM, 512GB SSD, W11",
+   "store": "Tecnofacil",
+   "sent": "2026-12-26T17:44:41-06:00"
   }
  }
 }
