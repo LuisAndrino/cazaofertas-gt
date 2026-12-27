@@ -25,10 +25,17 @@ jobs:
           echo 'fdf7cfbb467ae1dbfd249b7eeff84988f7c2bfdefbbe943948813eef39201bcd  ci/outputs/apk/debug/Cazaofertas-debug.apk' | sha256sum -c
           export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           sdkmanager 'system-images;android-34;default;x86_64' 'emulator' > /tmp/sdk.log
+          export ANDROID_USER_HOME="$HOME/.android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
           echo no | avdmanager create avd -n test -k 'system-images;android-34;default;x86_64'
+          find "$HOME" -name test.ini
+          emulator -list-avds | grep -w test
           sudo setfacl -m u:"$USER":rw /dev/kvm
           emulator @test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none > /tmp/emu.log 2>&1 &
+          pid=$!
           for i in {1..90}; do
+            kill -0 "$pid" || { tail -30 /tmp/emu.log; exit 1; }
             if [[ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" == 1 ]]; then break; fi
             sleep 2
           done
