@@ -19,8 +19,9 @@ data class Item(val url:String,val name:String,val store:String,val category:Str
         (!fresh || current) && (!available || (current && stock==true)) &&
         fold(query).split(" ").all { it in index }
 }
+private val accents = Regex("\\p{M}+")
 fun fold(value:String)=Normalizer.normalize(value.lowercase(),Normalizer.Form.NFD)
-    .replace(Regex("\\p{M}+"),"")
+    .replace(accents,"")
 data class Catalog(val at:String,val items:List<Item>)
 fun safe(s:String)=runCatching { URI(s).run { scheme=="https" && host!=null && userInfo==null } }.getOrDefault(false)
 fun parse(raw:String):Catalog {

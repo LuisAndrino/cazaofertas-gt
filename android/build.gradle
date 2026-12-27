@@ -6,6 +6,7 @@ plugins {
 android {
     namespace 'gt.caza'
     compileSdk 35
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     defaultConfig {
         applicationId 'gt.caza.ofertas'
         minSdk 26
