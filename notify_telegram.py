@@ -4,12 +4,9 @@
 Lee TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID de variables de entorno (GitHub Secrets).
 Nunca se escriben tokens en el código ni en el repo.
 
-    python notify_telegram.py                 # alerta solo ofertas nuevas (silencio total si no hay nada nuevo)
-    python notify_telegram.py --digest        # resumen diario: top 5 por categoría
-    python notify_telegram.py --dry-run       # imprime los mensajes, no envía ni marca nada como enviado
-
-Dedupe: data/seen_alerts.json guarda lo ya avisado. Una oferta ya avisada solo vuelve a salir si bajó
-de precio, o si pasaron 7 días y sigue siendo oferta.
+    python notify_telegram.py --dry-run
+    El workflow guarda la reserva en Git antes de consumir el plan local.
+    seen_alerts.json se conserva sin cambios como historial heredado.
 """
 from __future__ import annotations
 
@@ -30,7 +27,7 @@ DEALS = os.path.join(ROOT, "docs", "data", "deals.json")
 SEEN = os.path.join(ROOT, "data", "seen_alerts.json")
 GT = timezone(timedelta(hours=-6))
 REPEAT_DAYS = 7
-MAX_ALERTS = 25
+MAX_ALERTS = 5
 
 CAT_ORDER = list(CAT_LABEL)
 MONTHS = "ene feb mar abr may jun jul ago sep oct nov dic".split()
@@ -172,7 +169,16 @@ def grouped_messages(data, deals, header, site_url, digest=False, note=""):
 
 
 def build_alerts(data, seen, now, site_url):
-    new = [d for d in data.get("deals", []) if is_new(d, seen, now)]
+    # Conservar la oferta más barata por identificador dentro de esta corrida.
+    unique = {}
+    for d in data.get("deals", []):
+        if LEGACY.get(d["category"], d["category"]) not in CAT_ORDER:
+            continue
+        if d.get("region", "GT") not in ("GT", "US"):
+            continue
+        if d["id"] not in unique or d["price"] < unique[d["id"]]["price"]:
+            unique[d["id"]] = d
+    new = [d for d in unique.values() if is_new(d, seen, now)]
     new.sort(key=lambda d: (0 if d.get("targets") else 1, -d.get("discount_pct", 0)))
     if not new:
         return [], []
@@ -180,20 +186,96 @@ def build_alerts(data, seen, now, site_url):
     plural = "s" if len(new) != 1 else ""
     header = f"<b>Cazaofertas · {len(new)} oferta{plural} nueva{plural}</b>"
     note = f"… y {len(new) - MAX_ALERTS} más." if len(new) > MAX_ALERTS else ""
-    return grouped_messages(data, shown, header, site_url, note=note), new
+    return grouped_messages(data, shown, header, site_url, note=note), shown
 
 
 def build_digest(data, site_url):
     deals = data.get("deals", [])
-    header = f"<b>Cazaofertas · resumen diario</b>\n{len(deals)} ofertas verificadas"
+    header = f"<b>Cazaofertas · resumen diario</b>\n{len(deals)} ofertas del catálogo"
     return grouped_messages(data, deals, header, site_url, digest=True)
 
 
 def send(token, chat_id, text):
-    r = requests.post("https://api.telegram.org/bot{}/sendMessage".format(token),
-                      json={"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}, timeout=30)
-    if r.status_code != 200:
-        raise RuntimeError("Telegram HTTP {}: {}".format(r.status_code, r.text[:200].replace(token, "***")))
+    try:
+        r = requests.post("https://api.telegram.org/bot{}/sendMessage".format(token),
+                          json={"chat_id": chat_id, "text": text, "parse_mode": "HTML",
+                                "disable_web_page_preview": True}, timeout=30)
+        if r.status_code != 200 or r.json().get("ok") is not True:
+            raise RuntimeError(f"Telegram no confirmó el envío (HTTP {r.status_code})")
+    except (requests.RequestException, ValueError, AttributeError):
+        # La URL de la excepción de requests incluye el token.
+        raise RuntimeError("Telegram no confirmó el envío") from None
+
+
+def reserve(data, previous, legacy, state, now, digest=False, site=""):
+    """Only a new verified change since the preceding saved scrape can enter."""
+    from collections import Counter
+    ts = data["generated_at"]
+    when = parse_dt(ts)
+    if not when or not timedelta(0) <= now - when <= timedelta(hours=2):
+        return None, {"expired": len(data["deals"])}
+    if not state:
+        state.update(cutover=ts, through=ts, confirmed={}, uncertain=[], suppressed={})
+        state["suppressed"][ts] = {"baseline": len(data["deals"])}
+        return None, state["suppressed"][ts]
+    if when <= parse_dt(state["through"]):
+        return None, {"already_processed": len(data["deals"])}
+    if state.get("pending"):
+        state["uncertain"].append(state.pop("pending"))
+    prior_ok = previous.get("last_run") == state["through"]
+    state["through"] = ts
+    stores = {s["name"] for s in data["stores"] if s["status"] == "ok"}
+    seen = {**legacy, **state["confirmed"]}
+    blocked = {k for batch in state["uncertain"] for k in batch["prices"]}
+    counts = Counter()
+    rows = []
+    ids = set()
+    for d in sorted(data["deals"], key=lambda x: -x["discount_pct"]):
+        k = d["id"]
+        prior = previous["products"].get(k)
+        if not prior_ok:
+            reason = "gap"
+        elif (LEGACY.get(d["category"], d["category"]) not in CAT_ORDER
+              or d.get("region") not in ("GT", "US")):
+            reason = "unsupported"
+        elif k in ids or k in blocked:
+            reason = "duplicate_or_uncertain"
+        elif d["last_seen"] != ts or d["store"] not in stores or d.get("available") is not True:
+            reason = "stale_or_unconfirmed"
+        elif not prior or prior[3] != d.get("prev_price") or not prior[3] or prior[3] <= d["price"]:
+            reason = "no_new_drop"
+        elif (d.get("ref_basis") != "historial" or not d.get("ref_price")
+              or not 0 < d["price"] <= 0.9 * d["ref_price"] or not d["url"].startswith("https://")):
+            reason = "unverified"
+        elif not is_new(d, seen, now):
+            reason = "cooldown"
+        elif len(rows) >= MAX_ALERTS:
+            reason = "capacity"
+        else:
+            ids.add(k)
+            rows.append(d)
+            continue
+        counts[reason] += 1
+    # One atomic Telegram message. Overflow expires, never becomes a backlog.
+    while rows:
+        subset = dict(data, deals=rows)
+        if digest:
+            messages = build_digest(subset, site)
+        else:
+            messages, _ = build_alerts(subset, {}, now, site)
+        if len(messages) == 1:
+            state["pending"] = dict(at=ts, prices={d["id"]: d["price"] for d in rows})
+            break
+        rows.pop()
+        counts["capacity"] += 1
+    state["suppressed"][ts] = dict(counts)
+    return (dict(at=ts, text=messages[0]) if rows else None), dict(counts)
+
+
+def save(path, doc):
+    with open(path + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    os.replace(path + ".tmp", path)
 
 
 def main(argv=None):
@@ -202,50 +284,46 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--deals", default=DEALS)
     ap.add_argument("--seen", default=SEEN)
+    ap.add_argument("--state", default=os.path.join(ROOT, "data", "delivery.json"))
+    ap.add_argument("--previous", default=os.path.join(ROOT, "data", "precios_history.json"))
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--prepare")
+    mode.add_argument("--deliver")
     args = ap.parse_args(argv)
-
-    data = load_json(args.deals, None)
-    if data is None:
-        print("No existe deals.json; nada que enviar.")
-        return 1
-    site_url = os.environ.get("SITE_URL", "").strip()
     now = datetime.now(GT)
-    seen_doc = load_json(args.seen, {"items": {}})
-    seen = seen_doc.setdefault("items", {})
-
-    if args.digest:
-        msgs, to_mark = build_digest(data, site_url), []
-    else:
-        msgs, to_mark = build_alerts(data, seen, now, site_url)
-        if not msgs:
-            print("Sin ofertas nuevas: no se envía nada (silencio).")
+    state = load_json(args.state, {})
+    if args.deliver:
+        if args.dry_run:
+            ap.error("No combinar --deliver con --dry-run")
+        plan = load_json(args.deliver, None)
+        if not plan:
+            print("Sin novedades elegibles.")
             return 0
-
+        pending = state["pending"]
+        if plan["at"] != pending["at"] or not timedelta(0) <= now - parse_dt(plan["at"]) <= timedelta(hours=2):
+            raise RuntimeError("Reserva vencida o incorrecta")
+        token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+        chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+        if not token or not chat:
+            raise RuntimeError("Falta configuración de Telegram")
+        os.replace(args.deliver, args.deliver + ".consumed")
+        send(token, chat, plan["text"])
+        for k, price in pending["prices"].items():
+            state["confirmed"][k] = dict(price=price, sent=datetime.now(GT).isoformat(timespec="seconds"))
+        del state["pending"]
+        save(args.state, state)
+        return 0
+    if not args.dry_run and not args.prepare:
+        ap.error("Usar --dry-run o reservar antes de enviar con --prepare")
+    plan, reasons = reserve(load_json(args.deals, None), load_json(args.previous, None),
+                            load_json(args.seen, None)["items"], state, now, args.digest,
+                            os.environ.get("SITE_URL", "").strip())
+    print("Suprimidas:", reasons)
     if args.dry_run:
-        print("[dry-run] {} mensaje(s):\n".format(len(msgs)))
-        for m in msgs:
-            print(m)
-            print("-" * 60)
-        return 0
-
-    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    if not token or not chat_id:
-        print("Faltan TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID (GitHub Secrets). No se envió nada.")
-        return 0
-    for m in msgs:
-        send(token, chat_id, m)
-        time.sleep(1)
-    if to_mark:
-        for d in to_mark:
-            seen[d["id"]] = {"price": d["price"], "currency": d["currency"], "title": d["title"][:120], "store": d["store"],
-                             "sent": now.isoformat(timespec="seconds")}
-        seen_doc["updated"] = now.isoformat(timespec="seconds")
-        tmp = args.seen + ".tmp"
-        with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(seen_doc, f, ensure_ascii=False, indent=1)
-        os.replace(tmp, args.seen)
-    print("Enviados {} mensaje(s).".format(len(msgs)))
+        print(plan["text"] if plan else "Sin novedades elegibles.")
+    else:
+        save(args.state, state)
+        save(args.prepare, plan)
     return 0
 
 

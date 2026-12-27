@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       digest:
-        description: "Enviar también el resumen diario (top 5 por categoría)"
+        description: "Usar formato de resumen para las novedades"
         type: boolean
         default: false
 
@@ -38,22 +38,18 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Correr scraper y generar docs/data/deals.json
-        run: python -u scraper/run.py
+        run: |
+          cp data/precios_history.json "$RUNNER_TEMP/before.json"
+          python -u scraper/run.py
 
-      - name: Alertas de Telegram (solo ofertas nuevas)
+      - name: Reservar novedades sin enviar
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SITE_URL: ${{ vars.SITE_URL }}
-        run: python notify_telegram.py
-
-      - name: Resumen diario 8:00 AM GT
-        if: github.event.schedule == '0 14 * * *' || inputs.digest == true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          SITE_URL: ${{ vars.SITE_URL }}
-        run: python notify_telegram.py --digest
+          DIGEST: ${{ github.event.schedule == '0 14 * * *' || inputs.digest == true }}
+        run: |
+          args=()
+          if [[ "$DIGEST" == true ]]; then args+=(--digest); fi
+          python notify_telegram.py --previous "$RUNNER_TEMP/before.json" --prepare "$RUNNER_TEMP/plan.json" "${args[@]}"
 
       - name: Guardar historial y ofertas en el repo
         run: |
@@ -64,9 +60,26 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Cazaofertas: actualización $(TZ=America/Guatemala date '+%Y-%m-%d %H:%M GT')"
-            git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
+
+      - name: Consumir reserva publicada una sola vez
+        id: telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python notify_telegram.py --deliver "$RUNNER_TEMP/plan.json"
+          git add data/delivery.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Cazaofertas: confirmar entrega"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+      - name: Advertir sobre entregas pendientes
+        if: steps.telegram.outcome == 'failure'
+        run: echo "::warning::Revisar reserva pendiente. No reintentar automáticamente."
 
       - name: Publicar en GitHub Pages
         uses: actions/upload-pages-artifact@v3
