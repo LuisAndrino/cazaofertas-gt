@@ -389,6 +389,92 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
+/* Navegación del catálogo */
+.topbar{border:0}
+.headline,.finder,.browse,dialog form{display:flex;align-items:center;gap:16px}
+.headline{padding:24px 0 18px}
+.headline h1{font-size:32px;letter-spacing:-.045em}
+.plain{background:none;border:none;padding:8px 0;cursor:pointer;font-weight:550;color:var(--signal);font-size:13px}
+#sources{margin-left:auto}
+.warning{color:#924900}
+[data-theme=dark] .warning{color:#ffbf74}
+.finder{gap:10px}
+.finder .search{flex:1;margin:0}
+.finder .search input{background:var(--surface);border-radius:14px;padding-left:38px}
+.finder .sel{width:204px}
+.finder select,.finder .btn,.finder .seg{border:0;background:var(--surface);height:44px}
+#openFilters{display:flex;align-items:center;justify-content:center;gap:8px;padding-inline:20px}
+#openFilters.active{background:var(--btn-bg);color:var(--btn-fg)}
+.browse{margin:10px 0 20px}
+.browse #tabs{flex:1;min-width:0;padding:0;margin:0;border:0}
+#tabs .tab{font-size:14px;margin:0 26px 0 0;align-items:center}
+#tabs .n{display:none}
+#allCats{white-space:nowrap}
+.resultbar{padding:0}
+#count{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#drawer,#info{width:min(560px,94vw);max-height:88dvh;padding:22px;background:var(--surface);border-radius:24px;border:none}
+dialog form{justify-content:space-between}
+#info form{justify-content:flex-end}
+#info .wrap{padding:0}
+#drawer>*{margin:0 0 16px}
+#drawer #conditions,#drawer #presets{flex-wrap:wrap;padding:0}
+#drawer select{width:100%;background:var(--surface);border:1px solid var(--rule-strong);border-radius:10px;height:44px;padding-left:10px}
+#drawer .fields input{max-width:100%}
+#drawer form:last-child{margin:0;position:sticky;bottom:0}
+#applyFilters{width:100%;height:44px}
+body:has(dialog[open]){overflow:hidden}
+.grid{align-items:start;gap:20px}
+.card{border:0;border-radius:23px;box-shadow:0 4px 18px #16294308}
+.card .plate{border:0;aspect-ratio:1.52}
+.plate img{padding:16px}
+.plate .flags,.card .meta .cat{display:none}
+.card .body{padding:15px 20px 0}
+.card .meta .store{font-weight:500;color:var(--ink-2)}
+.card .title{font-size:17px;font-weight:650;letter-spacing:-.025em;margin:4px 0}
+.card .sub{min-height:0;margin:0;font-size:12px;color:var(--ink-2)}
+.card .rail{border:0;padding:0 20px;margin-top:12px;align-items:center}
+.rail .ref{display:inline;margin-left:8px}
+.rail .price{font-size:25px;letter-spacing:-.04em}
+.rail .save{font-size:13px;color:var(--ink-2)}
+.card .extra{padding:10px 20px 14px;border:0}
+.proof summary{color:var(--signal);font-size:13px;padding:5px 0}
+.extra>.actions{display:flex;gap:12px;margin:4px 0 0}
+.actions button[title]{border:none;background:none;padding:0;width:40px;height:40px;display:grid;place-items:center;color:var(--ink-2)}
+.actions button[title]:hover,.actions button[aria-pressed=true]{color:var(--signal);background:var(--surface-2)}
+.actions button[aria-pressed=true] svg{fill:currentColor}
+@media(max-width:800px){
+ .headline{flex-wrap:wrap;gap:4px;padding:16px 0 10px}
+ .headline h1{width:100%;font-size:26px}
+ .headline #edition,#sources{font-size:11px}
+ .finder{display:grid;grid-template-columns:1fr auto;gap:8px}
+ .finder .search{grid-row:1;grid-column:1;margin:0;min-width:0}
+ .finder .sel{width:100%;min-width:0;grid-column:1;grid-row:2}
+ .finder .seg{grid-row:2;grid-column:2}
+ #openFilters{grid-row:1;grid-column:2}
+ .browse{gap:8px;margin:3px 0 10px}
+ #allCats{font-size:12px}
+ #tabs .tab{margin-right:16px}
+}
+@media(max-width:600px){
+ .card .plate{aspect-ratio:auto}
+ .card .body{padding:14px 12px 6px 0}
+ .card .title{font-size:16px}
+ .card .rail{padding:0 15px}
+ .card .extra{padding:8px 15px}
+ .card .actions{gap:5px}
+ .finder .seg button{padding:0 6px;font-size:12px}
+ .finder .search input{font-size:16px}
+}
+#allCats{width:122px;max-width:42%;overflow:hidden;text-overflow:ellipsis}
+#tabs{overflow:hidden}
+#drawer .regions button{font-size:13px}
+#drawer .regions .n{display:block;font-size:11px}
+#drawer .actions .btn{min-width:40px}
+#drawer form:last-child{background:var(--surface);padding:5px}
+#drawer .chips{overflow:visible}
+#drawer #conditions{margin:0 0 12px}
+.actions button[title][aria-pressed=true]{color:var(--signal)}
+@media(max-width:360px){.finder .seg button{padding-inline:4px}.card .rail .ref{display:block;margin:0}}
 </style>
 </head>
 <body>
@@ -409,24 +495,46 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
   </div>
 </header>
 
-<section class="wrap mast" aria-labelledby="h1">
-  <div class="mast-grid">
-    <div>
-      <div class="kicker"><span class="lbl" id="edition">Edición —</span></div>
-      <h1 id="h1">Ofertas de tecnología</h1>
-      <p class="lede" id="lede">Compara con el historial. El precio anterior de la tienda por sí solo no confirma una rebaja.</p>
-    </div>
-    <details class="overview"><summary>Resumen del catálogo</summary><div class="stats" id="stats" aria-live="polite"></div></details>
-  </div>
-</section>
-
+<main class="wrap">
+<div class="headline"><h1 id="h1">Ofertas de tecnología</h1><span id="edition"></span>
+<button id="sources" class="plain" aria-haspopup="dialog">Fuentes y método</button></div>
+<dialog id="info" aria-label="Fuentes y metodología"><form method="dialog"><button class="btn">Cerrar</button></form>
 <section class="notice" id="notice" hidden>
   <div class="wrap"><details id="noticeDetails"></details></div>
 </section>
 
-<div class="toolbar">
-  <div class="wrap">
-    <nav class="regions" id="regions" role="tablist" aria-label="Región">
+<details class="overview"><summary>Resumen del catálogo</summary><div class="stats" id="stats" aria-live="polite"></div></details>  <details><summary>¿Cómo se calcula el índice?</summary>
+    <p>Sumamos 0.8 puntos por cada punto porcentual de descuento (máximo 40), 30 por referencia histórica o 12 en los demás casos, 18 por igualar o bajar del mínimo con dos o más registros y un punto por registro desde dos hasta seis.</p>
+    <p>Con precio anterior publicado restamos 12 desde 40% y otros 8 desde 55%. Desde 60% restamos 6 si no es mínimo histórico. Redondeamos a un entero entre 0 y 100. El gráfico muestra hasta 24 cambios y el promedio usa todos los registros disponibles.</p>
+  </details>
+<p id="lede">El precio anterior de la tienda por sí solo no confirma una rebaja.</p></dialog>
+<div class="finder"><label class="search">
+        <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+        <input id="q" type="search" placeholder="Buscar ofertas" autocomplete="off" aria-label="Buscar">
+      </label>
+      <div class="sel sort">
+        <select id="sort" aria-label="Ordenar">
+          <option value="score">Destacadas</option>
+          <option value="disc">Mayor % descuento</option>
+          <option value="saving">Mayor ahorro en Q</option>
+          <option value="price">Menor precio</option>
+          <option value="recent">Más recientes</option>
+        </select>
+        <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.5 8 10.5 12 6.5"/></svg>
+      </div>
+      <button class="btn" id="openFilters" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M1 6h4m4 0h10M1 14h10m4 0h4"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg> Filtros</button><div class="seg view" role="group" aria-label="Vista">
+        <button type="button" data-view="grid" aria-pressed="true" title="Vista cuadrícula">
+          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/></svg>Fotos
+        </button>
+        <button type="button" data-view="table" aria-pressed="false" title="Vista tabla">
+          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>Tabla
+        </button>
+      </div>
+</div>
+<div class="browse"><nav class="tabs" id="tabs" role="tablist" aria-label="Categorías"></nav>
+    <button class="plain" id="allCats">Más categorías</button></div>
+<dialog id="drawer" aria-labelledby="filterTitle"><form method="dialog"><h2 id="filterTitle">Filtros</h2><button class="btn">Cerrar</button></form>
+<nav class="regions" id="regions" role="tablist" aria-label="Región">
       <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="GT">Guatemala <span class="n"></span></button>
       <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="US">Estados Unidos <span class="n"></span></button>
       <button type="button" role="tab" aria-controls="results" aria-selected="true" data-origin="">Todas <span class="n"></span></button>
@@ -438,42 +546,13 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
       <button class="tab" type="button" role="tab" aria-controls="results" data-condition="refurbished">Refurbished<span class="n"></span></button>
       <button class="tab" type="button" role="tab" aria-controls="results" data-condition="usado">Usado<span class="n"></span></button>
     </nav>
-    <nav class="tabs" id="tabs" role="tablist" aria-label="Categorías"></nav>
-    <div class="controls">
-      <label class="search">
-        <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
-        <input id="q" type="search" placeholder="Buscar producto, modelo o tienda" autocomplete="off" aria-label="Buscar">
-      </label>
-      <div class="sel store">
+    <label>Categoría<select id="category"></select></label><div class="sel store">
         <select id="store" aria-label="Tienda"><option value="">Todas las tiendas</option></select>
         <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.5 8 10.5 12 6.5"/></svg>
       </div>
-      <div class="sel sort">
-        <select id="sort" aria-label="Ordenar">
-          <option value="score">Mejor oferta real</option>
-          <option value="disc">Mayor % descuento</option>
-          <option value="saving">Mayor ahorro en Q</option>
-          <option value="price">Menor precio</option>
-          <option value="recent">Más recientes</option>
-        </select>
-        <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6.5 8 10.5 12 6.5"/></svg>
-      </div>
-      <div class="seg view" role="group" aria-label="Vista">
-        <button type="button" data-view="grid" aria-pressed="true" title="Vista cuadrícula">
-          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/></svg>Grid
-        </button>
-        <button type="button" data-view="table" aria-pressed="false" title="Vista tabla">
-          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>Tabla
-        </button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<main class="wrap">
-  <nav id="presets" class="chips" aria-label="Filtros rápidos"></nav>
+      <nav id="presets" class="chips" aria-label="Filtros rápidos"></nav>
   <div class="tools">
-    <button class="btn" id="filters" aria-controls="ranges" aria-expanded="false">Filtros</button>
+    <button class="btn" id="filters" aria-controls="ranges" aria-expanded="false">Precio y descuento</button>
     <button class="btn" id="settings" aria-controls="cost" aria-expanded="false">Puesto en GT</button>
     <button class="btn" id="copy">Copiar enlace</button>
     <button class="btn" hidden id="reset">Limpiar filtros</button>
@@ -493,14 +572,12 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
     </div>
     <small>Estimación: el tipo de cambio y el envío los ajustás vos; no es una cotización en vivo ni una tarifa de courier. El envío no se incluye hasta que ingresés un monto.</small>
   </section>
-  <details><summary>¿Cómo se calcula el índice?</summary>
-    <p>Sumamos 0.8 puntos por cada punto porcentual de descuento (máximo 40), 30 por referencia histórica o 12 en los demás casos, 18 por igualar o bajar del mínimo con dos o más registros y un punto por registro desde dos hasta seis.</p>
-    <p>Con precio anterior publicado restamos 12 desde 40% y otros 8 desde 55%. Desde 60% restamos 6 si no es mínimo histórico. Redondeamos a un entero entre 0 y 100. El gráfico muestra hasta 24 cambios y el promedio usa todos los registros disponibles.</p>
-  </details>
+<span class="legend" id="legend"></span>
+<form method="dialog"><button class="btn primary" id="applyFilters">Ver resultados</button></form></dialog>
   <div id="missing" hidden>La oferta compartida ya no está disponible.</div>
   <div class="resultbar">
     <span class="count" id="count"></span>
-    <span class="legend" id="legend"></span>
+
   </div>
   <div id="results" role="tabpanel" aria-label="Ofertas" tabindex="0"></div>
   <button class="btn" id="more" hidden>Ver más ofertas</button>
@@ -612,6 +689,11 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
       Última ejecución · ${esc(gtTime(d.generated_at))}<div class="src-list">${rows}</div>
       ${failedNames.length?'<div class="note">Algunas fuentes no se actualizaron por completo. El catálogo puede incluir precios de los últimos tres días.</div>':""}`;
     $("notice").hidden=false;
+    $("noticeDetails").open=true;
+    if(failedNames.length){
+      $("sources").textContent=failedNames.length+" fuentes con incidencias ›";
+      $("sources").classList.add("warning");
+    }
   }
 
   function baseList(allRegions,allConditions){
@@ -627,6 +709,10 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
       if(q&&(x.title+" "+x.store+" "+(x.category_label||"")+" "+(x.targets||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;
       return true;});
   }
+  $("sources").onclick=()=>$("info").showModal();
+  $("openFilters").onclick=()=>$("drawer").showModal();
+  $("allCats").onclick=()=>{$("drawer").showModal();$("category").focus()};
+  $("category").onchange=e=>{state.cat=e.target.value;render()};
   function renderTabs(){
     var d=state.data;if(!d)return;
     var eligible=baseList(false,true).filter(x=>!state.cat||x.category===state.cat);
@@ -645,12 +731,25 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
     });
     var base=baseList();
     var cats=[{id:"",label:"Todas"}].concat(d.categories||[]);
+    $("category").replaceChildren(...cats.map(c=>new Option(c.label,c.id,false,c.id===state.cat)));
     $("tabs").innerHTML=cats.map(function(c){
       var n=base.filter(function(x){return !c.id||x.category===c.id;}).length;
       var label=c.label||c.id;
       return '<button type="button" class="tab" role="tab" aria-controls="results" tabindex="'+(state.cat===c.id?0:-1)+'" data-cat="'+esc(c.id)+'" aria-selected="'+(state.cat===c.id)+'">'+esc(label)+'<span class="n">'+esc(n)+'</span></button>';
     }).join("");
   }
+  function fitTabs(){
+    const row=$("tabs");
+    const buttons=[...row.children];
+    buttons.forEach(b=>b.hidden=false);
+    const edge=row.getBoundingClientRect().right;
+    const overflow=buttons.findIndex(b=>b.getBoundingClientRect().right>edge);
+    if(overflow>=0)buttons.slice(overflow).forEach(b=>b.hidden=true);
+    const current=buttons.find(b=>b.getAttribute("aria-selected")==="true");
+    if(buttons.length)buttons[0].tabIndex=current?.hidden||current===buttons[0]?0:-1;
+    $("allCats").textContent=current?.hidden?current.firstChild.textContent+" ›":"Más categorías";
+  }
+  new ResizeObserver(fitTabs).observe($("tabs"));
   function renderStoreSelect(){
     var d=state.data;if(!d)return;
     var stores=Array.from(new Set((d.deals||[]).filter(function(x){return !state.origin||x.region===state.origin||x.store===state.store;}).map(function(x){return x.store;}))).sort(function(a,b){return a.localeCompare(b,"es");});
@@ -692,7 +791,7 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
     var url=esc(safeUrl(x.url));
     return '<article class="card" data-id="'+esc(x.id)+'">'+plate+
       '<div class="body"><div class="meta"><span class="store">'+esc(x.store)+(x.region==="US"?" · US":"")+'</span><span class="cat">'+esc(x.category_label||"")+'</span></div>'+
-      '<h2 class="title"><a href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a></h2>'+
+      '<h2 class="title"><a title="'+esc(x.title)+'" href="'+url+'" target="_blank" rel="noopener noreferrer">'+esc(x.title)+'</a></h2>'+
       '<div class="sub">'+sub.join("")+'</div></div>'+
       '<div class="rail"><div><span class="price">'+esc(money(x.price,x.currency))+'</span>'+(x.ref_price?'<span class="ref" title="Precio de referencia">'+esc(money(x.ref_price,x.currency))+'</span>':"")+'</div>'+
       '<span class="pct">'+pct(x.discount_pct)+'</span>'+
@@ -857,18 +956,21 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
       <circle cx="${esc(cx)}" cy="${esc(cy)}" r="3" fill="currentColor"/></svg>
       ${esc(stats.join(" · "))} · ${esc(x.hist_n)} registros`;
   }
+  function icon(path){
+    return `<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="${path}"/></svg>`;
+  }
   function extras(x){
     const p=x.score_parts;
     const tip=`Descuento ${p.depth} · Evidencia ${p.evidence} · Mínimo ${p.low} · Historial ${p.hist} · Ajuste por descuento extremo ${p.sanity}`;
     const c=x.cost,open=expanded.has(x.id),star=saved.has(x.id);
     return `<div class="extra">
-      ${x.last_seen!==state.data.generated_at?"<div>Sin actualizar en este corte · Confirma precio y stock</div>":x.available!==true?"<div>Stock sin confirmar</div>":""}
-      <div class="badges"><span class="${esc(x.quality)}">${esc(x.quality_label)}</span>
-      <b tabindex="0" title="${esc(tip)}">Índice ${esc(x.score)}</b></div>${spark(x)}
+      ${x.last_seen!==state.data.generated_at?"<div>Precio y stock sin actualizar</div>":x.available!==true?"<div>Stock sin confirmar</div>":"<div>Stock informado en este corte</div>"}
+      <details class="proof"><summary>${esc(x.quality_label)} · Detalles</summary>
+      <p>${esc(x.title)}</p>${x.new_today?"Bajó hoy · ":dropped(x)?"Bajó · ":""}<b>Índice ${esc(x.score)}</b> · ${esc(tip)}${spark(x)}</details>
       <div class="actions">
-        <button class="btn" data-act="save" aria-label="Guardar oferta" aria-pressed="${star}">${star?"★":"☆"}</button>
-        <button class="btn" data-act="select" aria-label="Comparar oferta" aria-pressed="${selected.has(x.id)}">Comparar</button>
-        <button class="btn" data-act="share" aria-label="Compartir oferta">Compartir</button>
+        <button class="btn" data-act="save" title="Guardar" aria-label="Guardar oferta" aria-pressed="${star}">${icon("M6 4h12v17l-6-4-6 4Z")}</button>
+        <button class="btn" data-act="select" title="Comparar" aria-label="Comparar oferta" aria-pressed="${selected.has(x.id)}">${icon("M3 5h7v14H3zM14 5h7v14h-7z")}</button>
+        <button class="btn" data-act="share" title="Compartir" aria-label="Compartir oferta">${icon("M12 15V3m-4 4 4-4 4 4M5 11v10h14V11")}</button>
         ${c?'<button class="btn" data-act="cost" aria-label="Estimar costo puesto en GT" aria-expanded="'+open+'">Puesto en GT</button>':""}
       </div>
       ${c&&open?`<div class="estimate"><strong>${esc(money(c.totalGtq))} estimados</strong> · Simulación sin cotización de courier ni validación de peso · Cambio Q ${esc(settings.rate)}<br>
@@ -900,10 +1002,13 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
   function render(limit=48){
     var d=state.data;if(!d)return;
     renderTabs();
+    fitTabs();
     var list=baseList().filter(function(x){return !state.cat||x.category===state.cat;});
     list.sort(sorts[state.sort]);
     sync();
-    $("count").textContent=list.length+" de "+d.deals.length+" ofertas";
+    $("count").textContent=list.length+" ofertas";
+    $("applyFilters").textContent="Ver "+list.length+" ofertas";
+    $("openFilters").classList.toggle("active",!$("reset").hidden);
     $("legend").textContent="US$ 1 = Q "+settings.rate+(settings.land?" · Precios ordenados y filtrados con costo puesto en GT":" · Precios de tienda");
     $("empty").hidden=list.length>0;
     results=list;
@@ -962,6 +1067,7 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
         break;
       case "cost":toggle(expanded,id);break;
       case "adjust":
+        $("drawer").showModal();
         if($("cost").hidden)$("settings").click();
         $("cost").scrollIntoView({block:"center"});
         return $("rate").focus({preventScroll:true});
@@ -974,7 +1080,7 @@ h1{max-width:none;font-size:clamp(26px,3vw,38px);line-height:1.12;font-weight:72
   ["regions","conditions","tabs"].forEach(function(id){
     var nav=$(id);
     nav.addEventListener("keydown",function(e){
-      var buttons=Array.from(nav.querySelectorAll("button")), i=buttons.indexOf(e.target);
+      var buttons=Array.from(nav.querySelectorAll("button:not([hidden])")), i=buttons.indexOf(e.target);
       if(i<0)return;
       var next={ArrowLeft:(i+buttons.length-1)%buttons.length,ArrowRight:(i+1)%buttons.length,Home:0,End:buttons.length-1}[e.key];
       if(next===undefined)return;
