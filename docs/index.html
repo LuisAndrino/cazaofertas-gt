@@ -475,9 +475,77 @@ body:has(dialog[open]){overflow:hidden}
 #drawer #conditions{margin:0 0 12px}
 .actions button[title][aria-pressed=true]{color:var(--signal)}
 @media(max-width:360px){.finder .seg button{padding-inline:4px}.card .rail .ref{display:block;margin:0}}
+@media(max-width:600px){
+ :root{--pad:12px}
+ .topbar .wrap{height:52px}
+ .wordmark{font-size:19px}
+ .theme button{min-height:40px;padding-inline:10px}
+ .headline h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .headline{padding:0;gap:2px;flex-wrap:nowrap}
+ .headline #edition{font-size:12px}
+ #sources{min-height:44px;font-size:12px}
+ .finder{gap:6px;grid-template-columns:minmax(0,1fr) auto auto}
+ .finder .search{grid-column:1/3}
+ .finder .search input{padding-left:32px}
+ #openFilters{grid-column:3;padding-inline:12px}
+ .finder .sel{grid-column:1/3}
+ .finder .seg{grid-column:3}
+ .finder .seg button{font-size:0;width:46px;justify-content:center}
+ .finder .seg svg{width:17px;height:17px}
+ .finder .sel select{font-size:14px}
+ #allCats{width:86px;min-height:44px}
+ .browse{margin-block:0 8px;gap:2px}
+ #tabs .tab{font-size:13px;margin-right:14px;min-height:44px}
+ .grid{gap:12px}
+ .card{grid-template-columns:30% 1fr;border-radius:18px;position:relative}
+ .card .plate{border-radius:12px;margin:10px 0 0 8px;min-height:108px}
+ .card .plate img{padding:4px}
+ .card .body{padding:12px 12px 0 10px;min-width:0}
+ .card .title{font-size:15px;line-height:1.3;-webkit-line-clamp:4;overflow-wrap:anywhere}
+ .card .sub{margin:0;font-size:12px}
+ .card .rail{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:9px 0 0;padding-inline:14px}
+ .card .rail .price{font-size:22px}
+ .card .rail .ref{display:inline;margin-left:5px;font-size:11px}
+ .card .rail .save{margin-left:auto;font-size:12px}
+ .card .rail .go{position:absolute;right:12px;bottom:10px;min-height:44px;z-index:1}
+ .card .extra{padding:6px 14px 10px}
+ .card .extra>div:first-child{font-weight:550;color:var(--ink)}
+ .proof summary{min-height:44px;padding:11px 0}
+ .card .actions{gap:2px;margin:0;padding-right:115px}
+ .actions button[title]{min-width:44px;height:44px}
+ .card .actions [data-act=cost]{order:-1;flex-basis:100%}
+ .card .extra:has(.estimate){padding-bottom:64px}
+ #drawer,#info{width:100%;max-width:100%;max-height:91dvh;margin:auto 0 0;padding:0 16px;border-radius:24px 24px 0 0;scroll-padding-block:72px}
+ #drawer form,#info form{position:sticky;top:0;z-index:3;background:var(--surface);padding-block:8px;margin:0}
+ #drawer form:last-child{top:auto;bottom:0;padding:10px 0 max(10px,env(safe-area-inset-bottom))}
+ #drawer h2{margin:0;font-size:20px}
+ #drawer .store{margin-top:12px}
+ #drawer .regions button{font-size:12px}
+ #drawer #conditions .tab{margin-right:14px}
+ #drawer input,#drawer select{font-size:16px}
+ #drawer .btn{min-height:44px}
+ #drawer #presets{gap:6px}
+ #info{padding-bottom:24px}
+ .tablewrap .actions{gap:0}
+ body,body:has(#tray:not([hidden])){display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding:0}
+ #catalogPage{flex:1;overflow:auto;scroll-padding-block:8px}
+ body:has(dialog[open]) #catalogPage{overflow:hidden}
+ #tray{position:static;transform:none;flex:none;width:100%;max-width:none;justify-content:space-evenly;padding:8px 8px max(8px,env(safe-area-inset-bottom));border:0;border-top:1px solid var(--rule)}
+ #tray .btn{min-height:44px}
+ #dialog{scroll-padding-block:70px}
+ #allCats{width:58px}
+ #tabs .tab{white-space:normal;text-align:left}
+ #tabs .tab[aria-selected=true]{flex-shrink:0;max-width:65%}
+ #tabs .tab[aria-selected=false]{flex-shrink:0;white-space:nowrap}
+ .card .plate{align-self:start;height:120px}
+ .card .plate .spec{padding-inline:3px}
+ .card .plate .spec .mk{overflow-wrap:anywhere}
+ .card .plate .spec .code{display:none}
+}
 </style>
 </head>
 <body>
+<div id="catalogPage">
 <header class="topbar">
   <div class="wrap">
     <div class="brand">
@@ -532,7 +600,7 @@ body:has(dialog[open]){overflow:hidden}
       </div>
 </div>
 <div class="browse"><nav class="tabs" id="tabs" role="tablist" aria-label="Categorías"></nav>
-    <button class="plain" id="allCats">Más categorías</button></div>
+    <button class="plain" id="allCats" aria-label="Más categorías">Más categorías</button></div>
 <dialog id="drawer" aria-labelledby="filterTitle"><form method="dialog"><h2 id="filterTitle">Filtros</h2><button class="btn">Cerrar</button></form>
 <nav class="regions" id="regions" role="tablist" aria-label="Región">
       <button type="button" role="tab" aria-controls="results" aria-selected="false" tabindex="-1" data-origin="GT">Guatemala <span class="n"></span></button>
@@ -584,6 +652,8 @@ body:has(dialog[open]){overflow:hidden}
   <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas con estos filtros.</div>
 </main>
 
+<footer class="wrap" id="foot"></footer>
+</div>
 <aside id="tray" hidden><b></b><button class="btn primary" id="compare">Comparar</button><button class="btn" id="clear">Vaciar</button></aside>
 <dialog id="dialog" aria-label="Comparación de ofertas">
   <div class="tools"><button class="btn" id="close">Cerrar</button><button class="btn" id="clearAll">Vaciar comparación</button></div>
@@ -591,7 +661,7 @@ body:has(dialog[open]){overflow:hidden}
 </dialog>
 <div id="toast" role="status" hidden></div>
 <script src="./landed.js"></script>
-<footer class="wrap" id="foot"></footer>
+
 
 <script>
 (function(){
@@ -660,7 +730,7 @@ body:has(dialog[open]){overflow:hidden}
     var st=d.stores||[],ok=st.filter(function(s){return s.status==="ok";}).length;
     var total=d.stores_checked||st.length, okN=(d.stores_ok!=null?d.stores_ok:ok);
     var when=gtTime(d.generated_at);
-    $("edition").textContent="Actualizado: "+when;
+    $("edition").textContent=(matchMedia("(max-width:600px)").matches?"":"Actualizado: ")+when;
     $("liveTxt").textContent=(d.total_deals!=null?d.total_deals:(d.deals||[]).length)+" ofertas · "+okN+"/"+total+" fuentes";
     $("liveDot").className="dot"+(okN<total?" warn":"");
     var b=d.biggest_discount, deals=d.deals||[];
@@ -691,7 +761,7 @@ body:has(dialog[open]){overflow:hidden}
     $("notice").hidden=false;
     $("noticeDetails").open=true;
     if(failedNames.length){
-      $("sources").textContent=failedNames.length+" fuentes con incidencias ›";
+      $("sources").textContent=failedNames.length+(matchMedia("(max-width:600px)").matches?" incidencias ›":" fuentes con incidencias ›");
       $("sources").classList.add("warning");
     }
   }
@@ -740,6 +810,10 @@ body:has(dialog[open]){overflow:hidden}
   }
   function fitTabs(){
     const row=$("tabs");
+    if(matchMedia("(max-width:600px)").matches){
+      const active=row.querySelector('[aria-selected="true"]');
+      if(active && active!==row.firstChild && active!==row.children[1])row.firstChild.after(active);
+    }
     const buttons=[...row.children];
     buttons.forEach(b=>b.hidden=false);
     const edge=row.getBoundingClientRect().right;
@@ -747,7 +821,7 @@ body:has(dialog[open]){overflow:hidden}
     if(overflow>=0)buttons.slice(overflow).forEach(b=>b.hidden=true);
     const current=buttons.find(b=>b.getAttribute("aria-selected")==="true");
     if(buttons.length)buttons[0].tabIndex=current?.hidden||current===buttons[0]?0:-1;
-    $("allCats").textContent=current?.hidden?current.firstChild.textContent+" ›":"Más categorías";
+    $("allCats").textContent=current?.hidden?current.firstChild.textContent+" ›":(matchMedia("(max-width:600px)").matches?"Más ▾":"Más categorías");
   }
   new ResizeObserver(fitTabs).observe($("tabs"));
   function renderStoreSelect(){
