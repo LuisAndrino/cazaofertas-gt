@@ -129,8 +129,7 @@ def record(hist: dict, url: str, store: str, title: str, cat: str, price: float,
     p[2] = cat or p[2]
     p[3] = price
     p[4] = compare
-    if avail is not None:
-        p[5] = int(bool(avail))
+    p[5] = None if avail is None else int(bool(avail))
     p[7] = ts
     if not p[8] or p[8][-1][1] != price:
         p[8].append([day, price])
@@ -426,6 +425,7 @@ def evaluate(url: str, p: list, meta: dict, now: datetime) -> dict | None:
     store_clean = store.removeprefix("US: ")
     return {
         "id": url,
+        "available": avail == 1 if avail is not None else None,
         "condition": detect_condition(title, store_clean, url),
         "title": clean_title(title),
         "store": store_clean,
@@ -535,7 +535,7 @@ def main(argv=None):
         json.dump(deals, f, ensure_ascii=False, indent=1)
     if os.path.exists(WORK_DB):
         os.remove(WORK_DB)
-    print(f"deals.json: {deals['total_deals']} ofertas verificadas | tiendas ok {deals['stores_ok']}/{deals['stores_checked']} | fallidas: {deals['stores_failed']} | {time.time()-t0:.0f}s", flush=True)
+    print(f"deals.json: {deals['total_deals']} ofertas del catálogo | tiendas ok {deals['stores_ok']}/{deals['stores_checked']} | fallidas: {deals['stores_failed']} | {time.time()-t0:.0f}s", flush=True)
 
 
 if __name__ == "__main__":

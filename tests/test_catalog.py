@@ -199,3 +199,13 @@ class CatalogTest(unittest.TestCase):
                 self.assertLessEqual(len(msg), 4096)
                 self.assertTrue(msg.endswith("Actualizado: 25 dic 2026, 3:38 PM GT"))
                 self.assertIn("— Audio", msg)
+
+    def test_unknown_stock_and_rebound(self):
+        hist = {"products": {}}
+        for price, available in [(1000, True), (1100, True), (600, True), (700, None)]:
+            run.record(hist, URL, "Example", "Laptop", "", price, None, available, "GTQ", TS)
+        deal = run.build_deals(hist, [], {}, TS)["deals"][0]
+        self.assertIsNone(deal["available"])
+        self.assertEqual(deal["quality_label"], "Bajo la mediana")
+        run.record(hist, URL, "Example", "Laptop", "", 700, None, False, "GTQ", TS)
+        self.assertEqual(run.build_deals(hist, [], {}, TS)["deals"], [])

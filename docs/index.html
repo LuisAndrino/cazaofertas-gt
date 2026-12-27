@@ -353,7 +353,7 @@ dialog::backdrop{background:#0007}
     <div>
       <div class="kicker"><span class="n mono">N.º 01</span><span class="lbl" id="edition">Edición —</span></div>
       <h1 id="h1">Índice de precios <em>de tecnología.</em></h1>
-      <p class="lede" id="lede">Ofertas verificadas con el historial de precios o el precio anterior publicado en tiendas de Guatemala y EE.&nbsp;UU.</p>
+      <p class="lede" id="lede">Compara precios de Guatemala y EE.&nbsp;UU. El precio anterior publicado por la tienda no demuestra una rebaja histórica.</p>
     </div>
     <div class="stats" id="stats" aria-live="polite"></div>
   </div>
@@ -443,7 +443,7 @@ dialog::backdrop{background:#0007}
   </div>
   <div id="results" role="tabpanel" aria-label="Ofertas" tabindex="0"></div>
   <button class="btn" id="more" hidden>Ver más ofertas</button>
-  <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas verificadas con estos filtros.</div>
+  <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas con estos filtros.</div>
 </main>
 
 <aside id="tray" hidden><b></b><button class="btn primary" id="compare">Comparar</button><button class="btn" id="clear">Vaciar</button></aside>
@@ -529,8 +529,8 @@ dialog::backdrop{background:#0007}
     var nuevos=deals.filter(function(x){return x.new_today;}).length;
     var bajaron=deals.filter(dropped).length;
     $("stats").innerHTML=
-      '<div class="stat"><div class="lbl">Ofertas verificadas</div><div class="v">'+esc(d.total_deals!=null?d.total_deals:deals.length)+'</div><div class="s">≥ 10% bajo su referencia real</div></div>'+
-      '<div class="stat"><div class="lbl">Mayor descuento</div><div class="v signal">'+(b?pct(b.pct):"—")+'</div><div class="s">'+(b?esc(b.title)+(b.store?" · "+esc(b.store):""):"")+'</div></div>'+
+      '<div class="stat"><div class="lbl">Ofertas del catálogo</div><div class="v">'+esc(d.total_deals!=null?d.total_deals:deals.length)+'</div><div class="s">Según historial o referencia publicada</div></div>'+
+      '<div class="stat"><div class="lbl">Mayor diferencia</div><div class="v signal">'+(b?pct(b.pct):"—")+'</div><div class="s">'+(b?esc(b.title)+(b.store?" · "+esc(b.store):""):"")+'</div></div>'+
       '<div class="stat"><div class="lbl">Fuentes OK</div><div class="v">'+esc(okN)+'<span style="color:var(--ink-3)"> / '+esc(total)+'</span></div><div class="s">'+(okN<total?esc(total-okN)+' con fallas o datos parciales':"todas respondieron")+'</div></div>'+
       '<div class="stat"><div class="lbl">Nuevas hoy · Bajaron</div><div class="v">'+esc(nuevos)+'<span style="color:var(--ink-3)"> · </span>'+esc(bajaron)+'</div><div class="s">nuevas en el índice · bajo su precio previo</div></div>';
   }
@@ -635,7 +635,7 @@ dialog::backdrop{background:#0007}
       '<div class="sub">'+sub.join("")+'</div></div>'+
       '<div class="rail"><div><span class="price">'+esc(money(x.price,x.currency))+'</span>'+(x.ref_price?'<span class="ref" title="Precio de referencia">'+esc(money(x.ref_price,x.currency))+'</span>':"")+'</div>'+
       '<span class="pct">'+pct(x.discount_pct)+'</span>'+
-      '<span class="save">'+(x.savings?'Ahorrás '+esc(money(x.savings,x.currency)):"&nbsp;")+'</span>'+
+      '<span class="save">'+(x.savings?'Diferencia '+esc(money(x.savings,x.currency)):"&nbsp;")+'</span>'+
       '<a class="go" href="'+url+'" target="_blank" rel="noopener noreferrer">Ver oferta <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10"/></svg></a></div>'+
       extras(x)+'</article>';
   }
@@ -798,6 +798,7 @@ dialog::backdrop{background:#0007}
     const tip=`Descuento ${p.depth} · Evidencia ${p.evidence} · Mínimo ${p.low} · Historial ${p.hist} · Ajuste por descuento extremo ${p.sanity}`;
     const c=x.cost,open=expanded.has(x.id),star=saved.has(x.id);
     return `<div class="extra">
+      ${x.last_seen!==state.data.generated_at?"<div>Sin actualizar en este corte · Confirma precio y stock</div>":x.available!==true?"<div>Stock sin confirmar</div>":""}
       <div class="badges"><span class="${esc(x.quality)}">${esc(x.quality_label)}</span>
       <b tabindex="0" title="${esc(tip)}">Índice ${esc(x.score)}</b></div>${spark(x)}
       <div class="actions">
@@ -806,7 +807,7 @@ dialog::backdrop{background:#0007}
         <button class="btn" data-act="share" aria-label="Compartir oferta">Compartir</button>
         ${c?'<button class="btn" data-act="cost" aria-label="Estimar costo puesto en GT" aria-expanded="'+open+'">Puesto en GT</button>':""}
       </div>
-      ${c&&open?`<div class="estimate"><strong>${esc(money(c.totalGtq))} estimados</strong> · Cambio Q ${esc(settings.rate)}<br>
+      ${c&&open?`<div class="estimate"><strong>${esc(money(c.totalGtq))} estimados</strong> · Simulación sin cotización de courier ni validación de peso · Cambio Q ${esc(settings.rate)}<br>
       ${settings.shippingUsd?"Envío "+esc(money(settings.shippingUsd,"USD")):"Envío no incluido"} · DAI ${esc(settings.daiPct)}% (${esc(money(c.daiUsd,"USD"))}) · IVA ${settings.iva?"12%":"desactivado"} (${esc(money(c.ivaUsd,"USD"))})
       <button class="btn" data-act="adjust">Ajustar</button></div>`:""}
     </div>`;
@@ -860,7 +861,7 @@ dialog::backdrop{background:#0007}
     $("columns").innerHTML=[...selected].map(id=>{
       const x=catalog.get(id);
       const fields=[["Precio",money(x.price,x.currency)],
-        ["Puesto en GT",x.cost?money(x.cost.totalGtq)+(settings.shippingUsd?"":" · sin envío"):"—"],
+        ["Estimación GT sin cotizar",x.cost?money(x.cost.totalGtq)+(settings.shippingUsd?"":" · sin envío"):"—"],
         ["Descuento",x.discount_pct+"%"],["Calidad",x.quality_label],["Índice",x.score],
         ["Condición",(x.condition||"nuevo").replace(/^./,c=>c.toUpperCase())],["Tienda",x.store],["Región",x.region],
         ["Mínimo",money(x.hist_min,x.currency)],["Promedio",money(x.hist_avg,x.currency)]];
@@ -947,6 +948,8 @@ dialog::backdrop{background:#0007}
   fetch("./data/deals.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(d){
     d.categories=Object.entries(CAT_CODE).map(([id,label])=>({id,label}));
     d.deals.forEach(function(x){
+      // También funciona con cortes anteriores que aún usan la etiqueta original.
+      if(x.quality==="bajada_verificada"&&!dropped(x))x.quality_label="Bajo la mediana";
       x.category=LEGACY[x.category]||x.category;
       x.category_label=CAT_CODE[x.category]||x.category_label;
     });

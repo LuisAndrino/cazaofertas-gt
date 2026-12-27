@@ -32,6 +32,8 @@ def indicators(prices, price, basis, discount):
     result = dict(hist_obs=n, quality=quality, quality_label=LABELS[quality],
                   at_low=low, score=max(0, min(100, round(sum(parts.values())))),
                   score_parts={k: round(v, 1) for k, v in parts.items()})
+    if quality == "bajada_verificada" and n >= 2 and prices[-2] <= price:
+        result["quality_label"] = "Bajo la mediana"
     if n >= 2:
         result.update(hist_min=min(prices), hist_avg=round(sum(prices) / n, 2),
                       hist_max=max(prices), hist_n=n,
