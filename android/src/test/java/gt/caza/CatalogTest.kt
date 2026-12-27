@@ -2,8 +2,8 @@ package gt.caza
 
 import android.graphics.Bitmap
 import androidx.compose.ui.test.*
-import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.activity.ComponentActivity
 import org.junit.*
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -15,7 +15,7 @@ import java.io.File
 @Config(sdk=[34],qualifiers="w412dp-h915dp-xxhdpi")
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class CatalogTest{
-    @get:Rule val ui=createComposeRule()
+    @get:Rule val ui=createAndroidComposeRule<ComponentActivity>()
     val raw="""{"generated_at":"2026-01-01T08:00:00-06:00","total_deals":1,"deals":[{"title":"Audífonos","price":99,"url":"https://example.org/1","currency":"GTQ","region":"GT","category_label":"Audio","store":"Ejemplo","last_seen":"2026-01-01T08:00:00-06:00","available":true}]}"""
     @Test fun filter(){
         val d=parse(raw).items.single()
@@ -41,10 +41,17 @@ class CatalogTest{
         val data=real.copy(items=real.items.take(15).map{it.copy(image=null)})
         ui.setContent{Store(data,""){}}
         ui.onNodeWithText("Cazaofertas").assertIsDisplayed()
-        File("build/screen.png").outputStream().use{
-            ui.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG,100,it)
+        fun capture(name:String) = ui.runOnIdle {
+            val view=ui.activity.window.decorView
+            val image=Bitmap.createBitmap(view.width,view.height,Bitmap.Config.ARGB_8888)
+            view.draw(android.graphics.Canvas(image))
+            File("build/screen$name.png").outputStream().use{
+                image.compress(Bitmap.CompressFormat.PNG,100,it)
+            }
         }
+        capture("Catalog")
         ui.onAllNodesWithText("Detalles")[0].performClick()
+        capture("Detail")
         ui.onNodeWithText("‹ Volver").performClick()
         ui.onNodeWithText("Filtros").performClick()
         ui.onNodeWithText("Listo").performClick()
