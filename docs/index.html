@@ -647,6 +647,10 @@ body:has(dialog[open]){overflow:hidden}
     <span class="count" id="count"></span>
 
   </div>
+  <div class="empty" id="loadState">
+    <p id="loadMessage" role="status">Cargando ofertas…</p>
+    <button class="btn primary" id="retry" hidden>Reintentar</button>
+  </div>
   <div id="results" role="tabpanel" aria-label="Ofertas" tabindex="0"></div>
   <button class="btn" id="more" hidden>Ver más ofertas</button>
   <div class="empty" id="empty" hidden><span class="lbl">Sin resultados</span>No hay ofertas con estos filtros.</div>
@@ -1189,7 +1193,30 @@ body:has(dialog[open]){overflow:hidden}
       '<div><span class="lbl">Alcance</span><p>'+(ex.length?"Excluido: "+esc(ex.join(", "))+". ":"")+'Cada precio enlaza a la tienda de origen. Horas en hora de Guatemala.</p></div>';
   }
 
-  fetch("./data/deals.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(d){
+  async function loadCatalog(){
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),30000);
+    $("loadMessage").textContent="Cargando ofertas…";
+    $("retry").hidden=true;
+    $("results").setAttribute("aria-busy","true");
+    let d;
+    try{
+      const response=await fetch("./data/deals.json",{cache:"no-store",signal:controller.signal});
+      if(!response.ok)throw new Error();
+      d=await response.json();
+      if(!Array.isArray(d.deals))throw new Error();
+    }catch{
+      $("liveTxt").textContent="Catálogo no disponible";
+      $("liveDot").className="dot warn";
+      $("loadMessage").textContent="No se pudo cargar el catálogo. Revisa tu conexión.";
+      $("retry").hidden=false;
+      return;
+    }finally{
+      clearTimeout(timeout);
+      $("results").removeAttribute("aria-busy");
+    }
+    $("loadState").hidden=true;
+    const typed=$("q").value.trim();
     d.categories=Object.entries(CAT_CODE).map(([id,label])=>({id,label}));
     d.deals.forEach(function(x){
       // También funciona con cortes anteriores que aún usan la etiqueta original.
@@ -1203,6 +1230,7 @@ body:has(dialog[open]){overflow:hidden}
     for(const x of d.deals)catalog.set(x.id,x);
     const params=new URLSearchParams(location.search);
     restore(params.has("deal")?new URLSearchParams({deal:params.get("deal")}):params);
+    if(typed&&!params.has("deal"))state.q=typed;
     if(state.deal&&!catalog.has(state.deal)){
       $("missing").hidden=false;
       state.deal="";
@@ -1213,11 +1241,9 @@ body:has(dialog[open]){overflow:hidden}
       const target=$("results").querySelector(".highlight")||$("missing");
       target.scrollIntoView({block:"center"});
     }
-  }).catch(function(err){
-    $("liveTxt").textContent="No se pudo cargar data/deals.json ("+err.message+")";
-    $("liveDot").className="dot warn";
-    $("empty").hidden=false;
-  });
+  }
+  $("retry").onclick=loadCatalog;
+  loadCatalog();
 })();
 </script>
 </body>
