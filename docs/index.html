@@ -700,7 +700,10 @@ dialog::backdrop{background:#0007}
     price:(a,b)=>a.gtq-b.gtq,
     recent:(a,b)=>Date.parse(b.first_seen)-Date.parse(a.first_seen)||b.new_today-a.new_today||Date.parse(b.last_seen)-Date.parse(a.last_seen)
   };
+  const fresh=x=>!!x.last_seen&&x.last_seen===state.data.generated_at;
   const presets=new Map([
+    ["fresh",["Actualizadas en este corte",fresh]],
+    ["stock",["Actualizadas con stock",x=>fresh(x)&&x.available===true]],
     ["low",["Mínimos históricos",x=>x.at_low]],
     ["disc",["Chollos ≥30%",x=>x.discount_pct>=30]],
     ["500",["Bajo Q500",x=>x.gtq<500]],
@@ -954,6 +957,7 @@ dialog::backdrop{background:#0007}
       x.category_label=CAT_CODE[x.category]||x.category_label;
     });
     state.data=d;
+    if(!d.deals.some(x=>"available" in x))presets.delete("stock");
     updatePrices();
     for(const x of d.deals)catalog.set(x.id,x);
     const params=new URLSearchParams(location.search);
