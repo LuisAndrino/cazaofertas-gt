@@ -1,0 +1,47 @@
+name: Android device
+on:
+  push:
+    branches: [android-device-test]
+    paths: ['.github/workflows/device.yml','android/device.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v6
+        with:
+          github-token: ${{ github.token }}
+          name: Android
+          run-id: 52050377782
+          path: ci
+      - name: Boot disposable Android emulator
+        run: |
+          echo 'fdf7cfbb467ae1dbfd249b7eeff84988f7c2bfdefbbe943948813eef39201bcd  ci/outputs/apk/debug/Cazaofertas-debug.apk' | sha256sum -c
+          export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          sdkmanager 'system-images;android-34;default;x86_64' 'emulator' > /tmp/sdk.log
+          echo no | avdmanager create avd -n test -k 'system-images;android-34;default;x86_64'
+          sudo setfacl -m u:"$USER":rw /dev/kvm
+          emulator @test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none > /tmp/emu.log 2>&1 &
+          for i in {1..90}; do
+            if [[ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" == 1 ]]; then break; fi
+            sleep 2
+          done
+          tail -10 /tmp/emu.log
+          adb shell wm size 1080x2400
+          adb shell wm density 420
+          adb shell input keyevent 82
+          adb install ci/outputs/apk/debug/Cazaofertas-debug.apk
+          mkdir shots
+          python android/device.py
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          retention-days: 1
+          name: screens
+          path: shots/
