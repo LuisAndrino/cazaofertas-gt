@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-27T17:39:55-06:00",
+ "through": "2026-12-27T23:55:27-06:00",
  "confirmed": {},
  "uncertain": [],
  "suppressed": {
@@ -19,6 +19,10 @@
    "no_new_drop": 2056,
    "stale_or_unconfirmed": 2022,
    "unverified": 2
+  },
+  "2026-12-27T23:55:27-06:00": {
+   "no_new_drop": 2038,
+   "stale_or_unconfirmed": 2043
   }
  }
 }
