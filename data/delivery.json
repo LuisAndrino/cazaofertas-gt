@@ -1,7 +1,20 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
  "through": "2026-12-28T16:17:48-06:00",
- "confirmed": {},
+ "confirmed": {
+  "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
+   "price": 4239.0,
+   "sent": "2026-12-28T16:31:32-06:00"
+  },
+  "https://www.elektra.com.gt/laptop-lenovo-ideapad-slim-28012081/p": {
+   "price": 3995.0,
+   "sent": "2026-12-28T16:31:32-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/mouse-logitech-mobi-fold-ultra-portable-travel-small-inalambrico-910-007615": {
+   "price": 1469.0,
+   "sent": "2026-12-28T16:31:32-06:00"
+  }
+ },
  "uncertain": [],
  "suppressed": {
   "2026-12-26T23:26:49-06:00": {
@@ -28,14 +41,6 @@
    "no_new_drop": 1722,
    "stale_or_unconfirmed": 1903,
    "unverified": 48
-  }
- },
- "pending": {
-  "at": "2026-12-28T16:17:48-06:00",
-  "prices": {
-   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": 4239.0,
-   "https://www.elektra.com.gt/laptop-lenovo-ideapad-slim-28012081/p": 3995.0,
-   "https://shop.dcitech.com.gt/products/mouse-logitech-mobi-fold-ultra-portable-travel-small-inalambrico-910-007615": 1469.0
   }
  }
 }
