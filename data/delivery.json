@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-29T00:54:16-06:00",
+ "through": "2026-12-29T13:50:59-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -51,6 +51,17 @@
    "no_new_drop": 1861,
    "stale_or_unconfirmed": 1742,
    "unverified": 2
+  },
+  "2026-12-29T13:50:59-06:00": {
+   "no_new_drop": 1872,
+   "stale_or_unconfirmed": 1755,
+   "unverified": 3
+  }
+ },
+ "pending": {
+  "at": "2026-12-29T13:50:59-06:00",
+  "prices": {
+   "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-negro-32011661/p": 2199.0
   }
  }
 }
