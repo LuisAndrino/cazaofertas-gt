@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-29T13:50:59-06:00",
+ "through": "2026-12-29T15:03:31-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -60,6 +60,11 @@
    "no_new_drop": 1872,
    "stale_or_unconfirmed": 1755,
    "unverified": 3
+  },
+  "2026-12-29T15:03:31-06:00": {
+   "no_new_drop": 1755,
+   "stale_or_unconfirmed": 1885,
+   "unverified": 6
   }
  }
 }
