@@ -13,6 +13,10 @@
   "https://shop.dcitech.com.gt/products/mouse-logitech-mobi-fold-ultra-portable-travel-small-inalambrico-910-007615": {
    "price": 1469.0,
    "sent": "2026-12-28T16:31:32-06:00"
+  },
+  "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-negro-32011661/p": {
+   "price": 2199.0,
+   "sent": "2026-12-29T14:05:01-06:00"
   }
  },
  "uncertain": [],
@@ -56,12 +60,6 @@
    "no_new_drop": 1872,
    "stale_or_unconfirmed": 1755,
    "unverified": 3
-  }
- },
- "pending": {
-  "at": "2026-12-29T13:50:59-06:00",
-  "prices": {
-   "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-negro-32011661/p": 2199.0
   }
  }
 }
