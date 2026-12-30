@@ -17,6 +17,22 @@
   "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-negro-32011661/p": {
    "price": 2199.0,
    "sent": "2026-12-29T14:05:01-06:00"
+  },
+  "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-verde-32011634/p": {
+   "price": 2199.0,
+   "sent": "2026-12-29T19:21:45-06:00"
+  },
+  "https://www.elektra.com.gt/laptop-hp-omnibook-3-ryzen-ai-5-28012084/p": {
+   "price": 7999.0,
+   "sent": "2026-12-29T19:21:45-06:00"
+  },
+  "https://www.elektra.com.gt/samsung-galaxy-a07s-negro-64gb-31064368/p": {
+   "price": 999.0,
+   "sent": "2026-12-29T19:21:45-06:00"
+  },
+  "https://www.elektra.com.gt/laptop-hp-15-6-ryzen-7-28012091/p": {
+   "price": 7699.0,
+   "sent": "2026-12-29T19:21:45-06:00"
   }
  },
  "uncertain": [],
@@ -70,15 +86,6 @@
    "no_new_drop": 1870,
    "stale_or_unconfirmed": 1776,
    "unverified": 5
-  }
- },
- "pending": {
-  "at": "2026-12-29T19:17:05-06:00",
-  "prices": {
-   "https://www.elektra.com.gt/smartwatch-xiaomi-watch-5-verde-32011634/p": 2199.0,
-   "https://www.elektra.com.gt/laptop-hp-omnibook-3-ryzen-ai-5-28012084/p": 7999.0,
-   "https://www.elektra.com.gt/samsung-galaxy-a07s-negro-64gb-31064368/p": 999.0,
-   "https://www.elektra.com.gt/laptop-hp-15-6-ryzen-7-28012091/p": 7699.0
   }
  }
 }
