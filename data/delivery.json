@@ -37,6 +37,14 @@
   "https://shop.dcitech.com.gt/products/lenovo-tab-plus-11-5-2k-2000-x-1200": {
    "price": 3744.85,
    "sent": "2026-12-30T05:55:10-06:00"
+  },
+  "https://www.elektra.com.gt/samsung-galaxy-buds-4-bateria-de-515-mah-32011568/p": {
+   "price": 999.0,
+   "sent": "2026-12-30T13:35:54-06:00"
+  },
+  "https://www.tera.com.gt/products/logitech-k250-compact-bluetooth-wireless-keyboard-spanish-off-white": {
+   "price": 181.0,
+   "sent": "2026-12-30T13:35:54-06:00"
   }
  },
  "uncertain": [],
@@ -100,13 +108,6 @@
    "no_new_drop": 1801,
    "stale_or_unconfirmed": 1766,
    "unverified": 3
-  }
- },
- "pending": {
-  "at": "2026-12-30T13:22:13-06:00",
-  "prices": {
-   "https://www.elektra.com.gt/samsung-galaxy-buds-4-bateria-de-515-mah-32011568/p": 999.0,
-   "https://www.tera.com.gt/products/logitech-k250-compact-bluetooth-wireless-keyboard-spanish-off-white": 181.0
   }
  }
 }
