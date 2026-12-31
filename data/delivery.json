@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-30T14:32:01-06:00",
+ "through": "2026-12-30T18:58:12-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -112,6 +112,16 @@
   "2026-12-30T14:32:01-06:00": {
    "no_new_drop": 1810,
    "stale_or_unconfirmed": 1774
+  },
+  "2026-12-30T18:58:12-06:00": {
+   "no_new_drop": 1811,
+   "stale_or_unconfirmed": 1775
+  }
+ },
+ "pending": {
+  "at": "2026-12-30T18:58:12-06:00",
+  "prices": {
+   "https://shop.dcitech.com.gt/products/mouse-gaming-logitech-g-pro-x-superlight-2-inalambrico-910-006628": 2399.0
   }
  }
 }
