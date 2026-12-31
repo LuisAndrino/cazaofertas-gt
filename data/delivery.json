@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-30T18:58:12-06:00",
+ "through": "2026-12-31T06:07:03-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -120,6 +120,20 @@
   "2026-12-30T18:58:12-06:00": {
    "no_new_drop": 1811,
    "stale_or_unconfirmed": 1775
+  },
+  "2026-12-31T06:07:03-06:00": {
+   "no_new_drop": 1716,
+   "stale_or_unconfirmed": 1760,
+   "unverified": 50
+  }
+ },
+ "pending": {
+  "at": "2026-12-31T06:07:03-06:00",
+  "prices": {
+   "https://www.tera.com.gt/products/jabra-headphones-evolve2-30-se-ms-stereo-usb-c": 865.0,
+   "https://shop.dcitech.com.gt/products/jabra-headphones-evolve2-30-se-ms-stereo-usb-c": 800.76,
+   "https://www.cemaco.com/audifonos-inalambricos-tune-680nc-on-ear-con-cancelacion-de-ruido-azul-1227479/p": 549.99,
+   "https://www.cemaco.com/audifonos-inalambricos-tune-680nc-on-ear-con-cancelacion-de-ruido-negro-1227478/p": 549.99
   }
  }
 }
