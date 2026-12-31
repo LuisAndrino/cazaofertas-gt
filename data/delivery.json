@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2026-12-31T06:07:03-06:00",
+ "through": "2026-12-31T14:46:41-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -141,6 +141,17 @@
    "no_new_drop": 1716,
    "stale_or_unconfirmed": 1760,
    "unverified": 50
+  },
+  "2026-12-31T14:46:41-06:00": {
+   "no_new_drop": 1772,
+   "stale_or_unconfirmed": 1780,
+   "unverified": 1
+  }
+ },
+ "pending": {
+  "at": "2026-12-31T14:46:41-06:00",
+  "prices": {
+   "https://www.maxidespensa.com.gt/parlante-durabrand-bluetooth-flame-lights-dual-8-4/p": 1015.75
   }
  }
 }
