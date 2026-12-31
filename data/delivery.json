@@ -65,6 +65,10 @@
   "https://www.cemaco.com/audifonos-inalambricos-tune-680nc-on-ear-con-cancelacion-de-ruido-negro-1227478/p": {
    "price": 549.99,
    "sent": "2026-12-31T06:18:29-06:00"
+  },
+  "https://www.maxidespensa.com.gt/parlante-durabrand-bluetooth-flame-lights-dual-8-4/p": {
+   "price": 1015.75,
+   "sent": "2026-12-31T15:00:16-06:00"
   }
  },
  "uncertain": [],
@@ -146,12 +150,6 @@
    "no_new_drop": 1772,
    "stale_or_unconfirmed": 1780,
    "unverified": 1
-  }
- },
- "pending": {
-  "at": "2026-12-31T14:46:41-06:00",
-  "prices": {
-   "https://www.maxidespensa.com.gt/parlante-durabrand-bluetooth-flame-lights-dual-8-4/p": 1015.75
   }
  }
 }
