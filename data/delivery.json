@@ -45,6 +45,10 @@
   "https://www.tera.com.gt/products/logitech-k250-compact-bluetooth-wireless-keyboard-spanish-off-white": {
    "price": 181.0,
    "sent": "2026-12-30T13:35:54-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/mouse-gaming-logitech-g-pro-x-superlight-2-inalambrico-910-006628": {
+   "price": 2399.0,
+   "sent": "2026-12-30T19:02:52-06:00"
   }
  },
  "uncertain": [],
@@ -116,12 +120,6 @@
   "2026-12-30T18:58:12-06:00": {
    "no_new_drop": 1811,
    "stale_or_unconfirmed": 1775
-  }
- },
- "pending": {
-  "at": "2026-12-30T18:58:12-06:00",
-  "prices": {
-   "https://shop.dcitech.com.gt/products/mouse-gaming-logitech-g-pro-x-superlight-2-inalambrico-910-006628": 2399.0
   }
  }
 }
