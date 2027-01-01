@@ -69,6 +69,18 @@
   "https://www.maxidespensa.com.gt/parlante-durabrand-bluetooth-flame-lights-dual-8-4/p": {
    "price": 1015.75,
    "sent": "2026-12-31T15:00:16-06:00"
+  },
+  "https://www.elektra.com.gt/samsung-galaxy-buds-3-fe-negro-32011505/p": {
+   "price": 499.0,
+   "sent": "2027-01-01T00:37:57-06:00"
+  },
+  "https://gt.siman.com/camisa-blanca-con-bordado-de-mickey-mouse-para-bebe-nio-105238326/p": {
+   "price": 119.0,
+   "sent": "2027-01-01T00:37:57-06:00"
+  },
+  "https://www.elektra.com.gt/xiaomi-redmi-watch-5-gray-32011394/p": {
+   "price": 499.0,
+   "sent": "2027-01-01T00:37:57-06:00"
   }
  },
  "uncertain": [],
@@ -159,14 +171,6 @@
    "no_new_drop": 1115,
    "stale_or_unconfirmed": 2165,
    "unverified": 5
-  }
- },
- "pending": {
-  "at": "2027-01-01T00:28:10-06:00",
-  "prices": {
-   "https://www.elektra.com.gt/samsung-galaxy-buds-3-fe-negro-32011505/p": 499.0,
-   "https://gt.siman.com/camisa-blanca-con-bordado-de-mickey-mouse-para-bebe-nio-105238326/p": 119.0,
-   "https://www.elektra.com.gt/xiaomi-redmi-watch-5-gray-32011394/p": 499.0
   }
  }
 }
