@@ -81,6 +81,22 @@
   "https://www.elektra.com.gt/xiaomi-redmi-watch-5-gray-32011394/p": {
    "price": 499.0,
    "sent": "2027-01-01T00:37:57-06:00"
+  },
+  "https://www.tera.com.gt/products/klip-xtreme-headset-para-conference-para-home-audio-wireless-kch-910": {
+   "price": 427.0,
+   "sent": "2027-01-01T13:56:51-06:00"
+  },
+  "https://www.maxidespensa.com.gt/bocina-stf-8-tower-fest-gt3630-4-4/p": {
+   "price": 372.4,
+   "sent": "2027-01-01T13:56:51-06:00"
+  },
+  "https://www.tera.com.gt/products/klip-xtreme-keyboard-and-mouse-set-spanish-latin-american-wireless-2-4-ghz-bluetooth-black-ultraergonomic": {
+   "price": 383.0,
+   "sent": "2027-01-01T13:56:51-06:00"
+  },
+  "https://www.cemaco.com/celular-xiaomi-15-black-12e512gb-1174265b/p": {
+   "price": 6399.0,
+   "sent": "2027-01-01T13:56:51-06:00"
   }
  },
  "uncertain": [],
@@ -176,15 +192,6 @@
    "no_new_drop": 1465,
    "stale_or_unconfirmed": 1777,
    "unverified": 6
-  }
- },
- "pending": {
-  "at": "2027-01-01T13:43:18-06:00",
-  "prices": {
-   "https://www.tera.com.gt/products/klip-xtreme-headset-para-conference-para-home-audio-wireless-kch-910": 427.0,
-   "https://www.maxidespensa.com.gt/bocina-stf-8-tower-fest-gt3630-4-4/p": 372.4,
-   "https://www.tera.com.gt/products/klip-xtreme-keyboard-and-mouse-set-spanish-latin-american-wireless-2-4-ghz-bluetooth-black-ultraergonomic": 383.0,
-   "https://www.cemaco.com/celular-xiaomi-15-black-12e512gb-1174265b/p": 6399.0
   }
  }
 }
