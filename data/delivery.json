@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2027-01-01T00:28:10-06:00",
+ "through": "2027-01-01T13:43:18-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -171,6 +171,20 @@
    "no_new_drop": 1115,
    "stale_or_unconfirmed": 2165,
    "unverified": 5
+  },
+  "2027-01-01T13:43:18-06:00": {
+   "no_new_drop": 1465,
+   "stale_or_unconfirmed": 1777,
+   "unverified": 6
+  }
+ },
+ "pending": {
+  "at": "2027-01-01T13:43:18-06:00",
+  "prices": {
+   "https://www.tera.com.gt/products/klip-xtreme-headset-para-conference-para-home-audio-wireless-kch-910": 427.0,
+   "https://www.maxidespensa.com.gt/bocina-stf-8-tower-fest-gt3630-4-4/p": 372.4,
+   "https://www.tera.com.gt/products/klip-xtreme-keyboard-and-mouse-set-spanish-latin-american-wireless-2-4-ghz-bluetooth-black-ultraergonomic": 383.0,
+   "https://www.cemaco.com/celular-xiaomi-15-black-12e512gb-1174265b/p": 6399.0
   }
  }
 }
