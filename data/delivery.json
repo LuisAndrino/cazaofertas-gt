@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2027-01-01T19:09:51-06:00",
+ "through": "2027-01-02T05:16:47-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -213,6 +213,16 @@
    "no_new_drop": 1342,
    "stale_or_unconfirmed": 1641,
    "unverified": 5
+  },
+  "2027-01-02T05:16:47-06:00": {
+   "no_new_drop": 1461,
+   "stale_or_unconfirmed": 1505
+  }
+ },
+ "pending": {
+  "at": "2027-01-02T05:16:47-06:00",
+  "prices": {
+   "https://gt.siman.com/play-doh-set-crea-y-diviertete-apilables-disney-jr-105166637/p": 108.0
   }
  }
 }
