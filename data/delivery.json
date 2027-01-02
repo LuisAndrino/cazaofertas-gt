@@ -1,6 +1,6 @@
 {
  "cutover": "2026-12-26T23:26:49-06:00",
- "through": "2027-01-01T15:08:38-06:00",
+ "through": "2027-01-01T19:09:51-06:00",
  "confirmed": {
   "https://shop.dcitech.com.gt/products/impresora-multifuncional-laser-hp-laserjet-m234sdw-monocromatica-6gx01f-bgj": {
    "price": 4239.0,
@@ -196,6 +196,19 @@
   "2027-01-01T15:08:38-06:00": {
    "no_new_drop": 1475,
    "stale_or_unconfirmed": 353
+  },
+  "2027-01-01T19:09:51-06:00": {
+   "no_new_drop": 1342,
+   "stale_or_unconfirmed": 1641,
+   "unverified": 5
+  }
+ },
+ "pending": {
+  "at": "2027-01-01T19:09:51-06:00",
+  "prices": {
+   "https://www.intelaf.com/precios_stock_detallado/amd-ryzn7-8700g": 2640.0,
+   "https://shop.dcitech.com.gt/products/switch-poe-administrable-netgear-business-gs108epp-8-puertos-gigabit-gs108epp-100nas": 2229.0,
+   "https://www.pacifiko.com/compras-en-linea/nokia-105-4g-2024-dual-sim-gsm-unlocked-mobile-phone-volte-black-international-version-not-att-cricket-verizon-compatible&pid=ZDQ3MzcyYm": 520.0
   }
  }
 }
