@@ -97,6 +97,18 @@
   "https://www.cemaco.com/celular-xiaomi-15-black-12e512gb-1174265b/p": {
    "price": 6399.0,
    "sent": "2027-01-01T13:56:51-06:00"
+  },
+  "https://www.intelaf.com/precios_stock_detallado/amd-ryzn7-8700g": {
+   "price": 2640.0,
+   "sent": "2027-01-01T19:28:27-06:00"
+  },
+  "https://shop.dcitech.com.gt/products/switch-poe-administrable-netgear-business-gs108epp-8-puertos-gigabit-gs108epp-100nas": {
+   "price": 2229.0,
+   "sent": "2027-01-01T19:28:27-06:00"
+  },
+  "https://www.pacifiko.com/compras-en-linea/nokia-105-4g-2024-dual-sim-gsm-unlocked-mobile-phone-volte-black-international-version-not-att-cricket-verizon-compatible&pid=ZDQ3MzcyYm": {
+   "price": 520.0,
+   "sent": "2027-01-01T19:28:27-06:00"
   }
  },
  "uncertain": [],
@@ -201,14 +213,6 @@
    "no_new_drop": 1342,
    "stale_or_unconfirmed": 1641,
    "unverified": 5
-  }
- },
- "pending": {
-  "at": "2027-01-01T19:09:51-06:00",
-  "prices": {
-   "https://www.intelaf.com/precios_stock_detallado/amd-ryzn7-8700g": 2640.0,
-   "https://shop.dcitech.com.gt/products/switch-poe-administrable-netgear-business-gs108epp-8-puertos-gigabit-gs108epp-100nas": 2229.0,
-   "https://www.pacifiko.com/compras-en-linea/nokia-105-4g-2024-dual-sim-gsm-unlocked-mobile-phone-volte-black-international-version-not-att-cricket-verizon-compatible&pid=ZDQ3MzcyYm": 520.0
   }
  }
 }
